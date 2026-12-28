@@ -193,8 +193,10 @@ modified: 2022-01-15T14:06
 > Benjamin Franklin
 ---
 > Always focus on what you want, rather than the absence of what you want.
+> 
 ---
 > The ego loves nothing more than to get "busy".
+> 
 ---
 > Where you want to be is always in control, never wishing, always trading,
 > and always, first and foremost, protecting your butt.
@@ -312,6 +314,7 @@ modified: 2022-01-15T14:06
 > John Salak
 ---
 > They are great because they work hard on the things that come easy to them.
+> 
 ---
 > So, who really is the free man? In my eyes, the ultimately free man is not really a warrior, but an explorer, one that tries new paths and finds what he/she is best at doing. This person works hard to achieve their goals and when work meets passion, freedom is born.
 >
