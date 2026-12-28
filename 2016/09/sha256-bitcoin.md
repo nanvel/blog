@@ -296,9 +296,9 @@ if __name__ == '__main__':
 
 In the image:
 
-- <span style="color: #ccde44">green</span>: fixed data
-- <span style="color: #ffef6e">yellow</span>: changes slowly (for each new block)
-- <span style="color: #ffa791">red</span>: changes frequently
+- <span style="color: light-dark(#5c6b00, #ccde44)">green</span>: fixed data
+- <span style="color: light-dark(#856200, #ffef6e)">yellow</span>: changes slowly (for each new block)
+- <span style="color: light-dark(#c2371b, #ffa791)">red</span>: changes frequently
 
 One may notice that if we manipulate only the nonce, we may reuse results of the first computation.
 

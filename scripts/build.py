@@ -5,6 +5,7 @@ Usage:
     uv run python build.py
 """
 
+import hashlib
 import re
 import shutil
 from dataclasses import dataclass
@@ -19,7 +20,7 @@ from pygments.formatters import HtmlFormatter
 BLOG_ROOT = Path(__file__).parent.parent
 OUT = BLOG_ROOT / "_site"
 TEMPLATES_DIR = BLOG_ROOT / "templates"
-SKIP_DIRS = {".git", "templates", "_site", ".github", ".idea", "__pycache__", "scripts"}
+SKIP_DIRS = {".git", ".venv", "templates", "_site", ".github", ".idea", "__pycache__", "scripts"}
 SKIP_SUFFIXES = {".py", ".toml", ".txt", ".cfg", ".ini"}
 # Asset extensions copied alongside pages
 ASSET_SUFFIXES = {".pdf", ".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".mp4", ".zip", ".ico"}
@@ -37,7 +38,8 @@ class Page:
     tags: list[str]
     created: datetime
     modified: datetime
-    html: str
+    heading_html: str  # the leading <h1>
+    html: str          # everything after it
     place: str = ""
     comments: bool = False
     description: str = ""
@@ -116,10 +118,35 @@ def _absolutize_assets(text: str, dir_uri: str) -> str:
 _MD = markdown.Markdown(
     extensions=["toc", "fenced_code", "tables", "attr_list", "admonition", "codehilite"],
     extension_configs={
-        "toc": {"anchorlink": True},
+        "toc": {"anchorlink": True, "toc_depth": "2-3"},
         "codehilite": {"guess_lang": False, "css_class": "highlight"},
     },
 )
+
+
+# Contents lists longer than this start collapsed
+TOC_OPEN_MAX = 12
+
+
+def _collapsible_toc(html: str) -> str:
+    """Turn the [TOC] output into <details>; drop it when it has no entries."""
+    def replace(m: re.Match) -> str:
+        entries = m.group(1).count("<li>")
+        if not entries:
+            return ""
+        open_ = " open" if entries <= TOC_OPEN_MAX else ""
+        return f'<details class="toc"{open_}><summary>Contents</summary>{m.group(1)}</details>'
+    return re.sub(r'<div class="toc">(.*?)</div>', replace, html, count=1, flags=re.DOTALL)
+
+
+def _highlight_css() -> str:
+    """Pygments rules for light and dark; both keep code at 4.5:1 contrast."""
+    return "\n".join(
+        f"@media (prefers-color-scheme: {scheme}) {{\n"
+        + HtmlFormatter(style=style, nobackground=True).get_style_defs(".highlight")
+        + "\n}"
+        for scheme, style in (("light", "default"), ("dark", "github-dark"))
+    )
 
 
 def parse_page(path: Path) -> Page | None:
@@ -155,10 +182,14 @@ def parse_page(path: Path) -> Page | None:
         body = body.rstrip() + "\n```\n"
 
     _MD.reset()
-    html = _MD.convert(body)
+    html = _collapsible_toc(_MD.convert(body))
 
     title_m = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.DOTALL)
     title = re.sub(r"<[^>]+>", "", title_m.group(1)) if title_m else path.stem
+    # Split off the title so the template can put the dates under it
+    heading_html = ""
+    if title_m and not html[:title_m.start()].strip():
+        heading_html, html = title_m.group(0), html[title_m.end():]
 
     created_raw = fm.get("created", "2000-01-01")
     modified_raw = fm.get("modified", created_raw)
@@ -170,6 +201,7 @@ def parse_page(path: Path) -> Page | None:
         tags=tags,
         created=_parse_dt(created_raw),
         modified=_parse_dt(modified_raw),
+        heading_html=heading_html,
         html=html,
         place=fm.get("place", ""),
         comments=str(fm.get("comments", "false")).lower() == "true",
@@ -213,15 +245,16 @@ def build() -> None:
         shutil.copy2(path, dest)
 
     # Copy static template assets, appending Pygments CSS to style.css
-    highlight_css = HtmlFormatter(style="friendly").get_style_defs(".highlight")
-    combined_css = (TEMPLATES_DIR / "style.css").read_text() + "\n" + highlight_css
+    combined_css = (TEMPLATES_DIR / "style.css").read_text() + "\n" + _highlight_css() + "\n"
     (OUT / "style.css").write_text(combined_css, encoding="utf-8")
+    # Changes with the content, so browsers never pair new HTML with cached CSS
+    css_version = hashlib.sha256(combined_css.encode()).hexdigest()[:8]
     shutil.copy2(TEMPLATES_DIR / "favicon.ico", OUT / "favicon.ico")
 
     # --- Jinja2 environment ----------------------------------------------
     env = Environment(loader=FileSystemLoader(str(TEMPLATES_DIR)), autoescape=False)
     year = datetime.now().year
-    base_ctx = {"all_tags": all_tags, "year": year}
+    base_ctx = {"all_tags": all_tags, "year": year, "css_version": css_version}
 
     page_tmpl = env.get_template("page.html")
     index_tmpl = env.get_template("index.html")
@@ -254,13 +287,8 @@ def build() -> None:
     (OUT / "sitemap.xml").write_text(xml, encoding="utf-8")
 
     # --- 404 -------------------------------------------------------------
-    (OUT / "404.html").write_text(
-        '<!DOCTYPE html><html><head><meta charset="utf-8">'
-        '<title>404 Not Found</title>'
-        '<link rel="stylesheet" href="/style.css"/></head>'
-        '<body><h1>404 Not Found</h1><p><a href="/">Home</a></p></body></html>',
-        encoding="utf-8",
-    )
+    html = env.get_template("404.html").render(**base_ctx)
+    (OUT / "404.html").write_text(html, encoding="utf-8")
 
     print(f"Built {len(all_pages)} pages · {len(all_tags)} tags → _site/")
 
