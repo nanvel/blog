@@ -70,7 +70,9 @@ def _resolve_obsidian_links(text: str) -> str:
             path, display = inner.split("|", 1)
         else:
             path = display = inner
-        return f"[{display}](/{path}/)"
+        # The slash belongs before the anchor: /page/#heading
+        path, hash_, anchor = path.partition("#")
+        return f"[{display}](/{path}/{hash_}{anchor})"
     return re.sub(r"\[\[([^\]]+)\]\]", replace, text)
 
 
