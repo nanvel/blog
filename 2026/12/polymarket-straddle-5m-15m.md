@@ -183,3 +183,14 @@ The delay was not new: it had been 150ms since September. But a cheap pair has t
 
 The margins had always been thin. Even in the good weeks, a typical entry left 2-3c per share, and fees had to come out of that.
 Now most of those entries were gone too.
+
+## December: the price of the price
+
+Then the strike became a problem again.
+
+The free socket with Chainlink prices was retired, and Polymarket's new one, PolyBolt, took its place.
+Since November 30, it [requires](https://docs.polymarket.com/changelog/predictions) your own Chainlink API key for these prices.
+The key is a paid subscription: $150 a month per stream, or $2500 a month for all the streams Polymarket uses.
+
+What is left for free is Polymarket's own API. It returns the exact strike, so there is nothing to estimate anymore.
+But it does so only 20-30 seconds after the window opens.
