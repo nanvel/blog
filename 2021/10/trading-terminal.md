@@ -7,7 +7,7 @@ place: Phuket, Thailand
 
 # Trading terminal
 
-- Automates trading with multiple entries and exists
+- Automates trading with multiple entries and exits
 - Fixed price, ladder and trailing stops
 - Trade logs
 - Trade risk calculation

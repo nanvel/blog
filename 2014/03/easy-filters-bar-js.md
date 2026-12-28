@@ -8,7 +8,7 @@ place: Starobilsk, Ukraine
 
 ![Easy filter buttons](easyfilters.png)
 
-I have a view available at ```/instances/```. I can specify status of items to view, order by, some flags, etc. as GET params:
+I have a view available at ```/instances/```. I can specify the status of items to view, order by, some flags, etc. as GET params:
 
 ```text
 /instances/?order=created
@@ -17,7 +17,7 @@ I have a view available at ```/instances/```. I can specify status of items to v
 ...
 ```
 
-Let's create filter buttons allow to apply filters.
+Let's create filter buttons that apply the filters.
 
 Sort by:
 
@@ -37,7 +37,7 @@ Is mine:
 - true
 - false
 
-Only URI.js is required, no jQuery and similar libraries.
+Only URI.js is required, no jQuery or similar libraries.
 
 ```html
 <!DOCTYPE html>

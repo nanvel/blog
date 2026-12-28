@@ -6,7 +6,7 @@ place: Rim Ping, Lamphun, Thailand
 
 # DynamoDB in examples, Example 4: Tweets. Throttled reads and caching
 
-Usually, more recent tweets (or frequently retweeted) are more popular than other. So, we may have high reads level on few tweets and comparatively small reads rate on other. This may cause problem known as throttled reads - read latency will increase for item if we will do too much read request simultaneously (DynamoDB handle a lot of simultaneous read requests great if items we trying to read has different hash keys). Obvious resolution of this problem is to use caching, if we will cache the most popular tweets, we will walk around throttled reads problem and significantly decrease provisioned throughput.
+Usually, more recent tweets (or frequently retweeted ones) are more popular than others. So, we may have a high level of reads on a few tweets and a comparatively low read rate on others. This may cause a problem known as throttled reads - read latency will increase for an item if we make too many read requests simultaneously (DynamoDB handles a lot of simultaneous read requests well if the items we are trying to read have different hash keys). The obvious solution to this problem is to use caching: if we cache the most popular tweets, we will work around the throttled reads problem and significantly decrease the provisioned throughput.
 
 ```python
 import datetime

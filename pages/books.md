@@ -57,12 +57,12 @@ modified: 2023-01-14T19:09
 - The New Digital Age: Reshaping the Future of People, Nations and Business by Eric Schmidt and Jared Cohen
 - Get Going! Life is Short!: How to motivate yourself and achieve your goals. Seven easy steps for long-term change by Fred Juliusson
 - **The China Study by T. Colin Campbell, Thomas M. Campbell II**
-- ClosureScript: Up and Running by Stuart Sierra and Luke VanderHart
+- ClojureScript: Up and Running by Stuart Sierra and Luke VanderHart
 - The Swift Programming Language by Apple Inc.
 
 ## 2016
 
-- **The Monk Who Sold his Ferrari by Robin Sharma**
+- **The Monk Who Sold His Ferrari by Robin Sharma**
 - Eight Lessons I learnt From Losing 30k in My Quest by Ken Chong
 - IOS 8 APP Development Essentials - Second Edition: Learn to Develop iOS 8 Apps using Xcode and Swift 1.2 by Neil Smyth
 - Australia: A Very Short Introduction by Kenneth Morgan
@@ -76,7 +76,7 @@ modified: 2023-01-14T19:09
 - A Brief History of Time: From Big Bang To Black Holes by Stephen Hawking
 - Chiang Mai Bucket List by Antonio Araujo (top places in Chiang Mai, Thailand)
 - How to make a Living with Your Writing by Joanna Penn
-- Bautiful Fighting Girl by Sait Tamaki
+- Beautiful Fighting Girl by Sait Tamaki
 - **The Art of Startup Fundraising by Alejandro Cremades**
 - **The 7 Day Startup: You Don't Learn Until You Launch by Dan Norris and Rob Walling**
 - Node.js: JavaScript based framework. Easy Guide Book by Rick L.
@@ -113,7 +113,7 @@ modified: 2023-01-14T19:09
 - Investing in Ethereum: Understanding Cryptocurrencies for the Smart Investor by Michael K. Nungesser
 - Top 10 Trading Setups: How to Find them, When to Trade them, How to Make Money with them by Ivaylo Ivanov
 - Charting and Technical Analysis by Fred McAllen
-- **The Internet of Money Volume Two by Andress M. Antonopoulus**
+- **The Internet of Money Volume Two by Andreas M. Antonopoulos**
 - Evidence-Based Technical Analysis by David Aronson
 
 ## 2018
@@ -126,7 +126,7 @@ modified: 2023-01-14T19:09
 - **Mastering Bitcoin: Programming the Open Blockchain by Andreas M. Antonopoulos**
 - Reinforcement learning by Richard S. Sutton and Andrew G. Barto
 - **An Altcoin Trader's Handbook by Nik Patel**
-- **The Roard to learn React by Robin Wieruch**
+- **The Road to Learn React by Robin Wieruch**
 - **How to Win Friends & Influence People by Dale Carnegie**
 
 ## 2019
@@ -156,7 +156,7 @@ modified: 2023-01-14T19:09
 - Elliott Waves Made Simple by Steve Sinclair
 - Electron Projects by Denys Vuika
 - **Learn Algorithmic Trading by Sebastien Donadio and Sourav Ghosh**
-- **Pandas for Everyone by Chen Naniel Y.**
+- **Pandas for Everyone by Daniel Y. Chen**
 - Jupyter Notebook 101 by Michael Driscoll
 - Chart Logic by R.S. Varnes J.D.
 - Hands-On Financial Trading with Python by Jiri Pik, Sourav Ghosh
@@ -184,7 +184,7 @@ modified: 2023-01-14T19:09
 - Trading with the Trendlines by David Carli
 - Working with the Thais by Henry Holmes, Suchada Tangtongtavy, Roy Tomizawa
 - Clean Architecture by Robert C. Martin
-- **Extreme Programming Exaplained by Kent Back, Cynthia Andres**
+- **Extreme Programming Explained by Kent Beck, Cynthia Andres**
 - The Parts Of Us That Still Remain by Atsuyuki Katsuyama, Iain White
 - **Learning Domain-Driven Design by Vlad Khononov**
 - Programming Rust (2nd edition) by Jim Blandy, Jason Orendorff, and Leonora F. S. Tindall
@@ -193,7 +193,7 @@ modified: 2023-01-14T19:09
 
 ## 2024
 
-- Implementing Domain-Driven Design by Vernon Vaughn
+- Implementing Domain-Driven Design by Vaughn Vernon
 - **The Clean Coder by Robert C. Martin**
 - Algorithmic Trading: Winning Strategies and Their Rationale by Ernie Chan
 - [Refactoring UI](https://www.refactoringui.com/) by Adam Wathan, Steve Schoger
@@ -227,7 +227,7 @@ modified: 2023-01-14T19:09
 - Wool by Hugh Howey
 - Design It! by Michael Keeling
 - https://developers.google.com/tech-writing/one/clear-sentences
-- Grocking Simplicity by Eric Normand
+- Grokking Simplicity by Eric Normand
 - Reinforcement Learning, second edition by Andrew G. Barto, Richard S. Sutton
 - Deep Reinforcement Learning Hands-On by Maxim Lapan
 - Effective TypeScript by Dan Vanderkam
@@ -243,7 +243,7 @@ modified: 2023-01-14T19:09
 - Data Science from Scratch: First Principles with Python by Joel Grus
 - Data Science for Business by Foster Provost and Tom Fawcett
 - The art of clean code: https://www.amazon.com/Art-Clean-Code-Practices-Complexity/dp/1718502184
-- 99 bottle of oop: https://sandimetz.com/99bottles
+- 99 Bottles of OOP: https://sandimetz.com/99bottles
 - software architecture the hard parts: https://www.amazon.com/Software-Architecture-Trade-Off-Distributed-Architectures/dp/1492086894
 - Trade Like a Casino by Richard L. Weissman
 
@@ -257,16 +257,16 @@ modified: 2023-01-14T19:09
 - Algorithms Illuminated: Part 1: The Basics by Tim Roughgarden
 - Extreme programming explained by Beck
 - Surviving Object Oriented Projects by Cockburn
-- Architects of Intelligence by Matin Ford
+- Architects of Intelligence by Martin Ford
 - The Art and Science of Trading by Adam Grimes
-- Candelsticks by John Martin
-- Chiang Mai 55 Secrets Bcket List by Antonio Araujo and Natcha Pongsuriyakarn
+- Candlesticks by John Martin
+- Chiang Mai 55 Secrets Bucket List by Antonio Araujo and Natcha Pongsuriyakarn
 - Cryptocurrency Passive Income by Steve Logan
 - Culture & Empire: Digital Revolution by Pieter Hintjens
 - Data Science for Executives by Nir Kaldero
 - Designing Bots by Amir Shevat
 - Developing Brilliant Writing Skills by Roy Horn
-- Elements if Style by William Strunk Jr.
+- Elements of Style by William Strunk Jr.
 - Forex for Beginners by James Stuart
 - Forex Made Simple by Alpha Balde
 - Forex: Trading Successfully for Beginners by F.R. Commerce
@@ -275,7 +275,7 @@ modified: 2023-01-14T19:09
 - How to Day Trade for a Living by Andrew Aziz
 - Instant PostgreSQL Starter by Daniel K. Lyons
 - Instant Thai by Stuart Robson and Prateep Changchit
-- Introduction to Algorithms by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Stein Clifford
+- Introduction to Algorithms by Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest and Clifford Stein
 - Jesse Livermore's Methods of Trading in Stocks by Richard Wyckoff
 - Landing Page Optimization by Tim Ash
 - Learn D3.js by Helder Da Rocha

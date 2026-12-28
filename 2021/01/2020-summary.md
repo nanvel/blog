@@ -11,7 +11,7 @@ place: Phuket, Thailand
 
 ## The place
 
-Another year on Phuket.
+Another year in Phuket.
 
 Kathu / Bang Wad -> Phuket town.
 

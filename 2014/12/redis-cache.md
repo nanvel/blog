@@ -6,9 +6,9 @@ place: Kyiv, Ukraine
 
 # Caching using redis get/setex issue
 
-Let's imagine that we have a function that returns results that changes very slow comparatively to requests to show them. This is a place where caching can help a lot.
+Let's imagine that we have a function that returns results that change very slowly compared to how often they are requested. This is a place where caching can help a lot.
 
-Take a look at from_cache_simple, it have to be very straightforward. It works great while we have only few app instances. Few instances may found that the key is not exists in redis and run the function almost same time. If we have hundreds requests per second and a function that takes about second to finish, it may cause a problem.
+Take a look at from_cache_simple, it should be very straightforward. It works great while we have only a few app instances. A few instances may find that the key does not exist in redis and run the function at almost the same time. If we have hundreds of requests per second and a function that takes about a second to finish, it may cause a problem.
 
 ```python
 import datetime

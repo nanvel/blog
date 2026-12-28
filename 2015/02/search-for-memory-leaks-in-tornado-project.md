@@ -7,14 +7,14 @@ place: Phuket, Thailand
 
 # Search for memory leaks in a tornado project
 
-Guppy doesn't work with Python 3 (for February 2015).
+Guppy doesn't work with Python 3 (as of February 2015).
 
 requirements.txt:
 ```text
 guppy
 ```
 
-Use MemoryHandler to inspect memory usage:
+Use a MemoryHandler to inspect memory usage:
 ```python
 from guppy import hpy
 from tornado import web, ioloop, gen, options

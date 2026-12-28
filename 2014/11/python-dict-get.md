@@ -6,7 +6,7 @@ place: Kyiv, Ukraine
 
 # Python dict.get()
 
-I am amazed how I did this mistake for 2 days in row.
+I am amazed that I made this mistake 2 days in a row.
 
 ```python
 >>> isinstance(a, dict)

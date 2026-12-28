@@ -15,9 +15,9 @@ It’s just the economic miracle of mathematics, cryptography and computer scien
 
 ## To consider
 
-Trading agains bots ([How Bots Trick You Into Paying Higher Coin Prices](https://blog.coinfi.com/how-bots-trick-you-into-paying-higher-coin-prices/)).
+Trading against bots ([How Bots Trick You Into Paying Higher Coin Prices](https://blog.coinfi.com/how-bots-trick-you-into-paying-higher-coin-prices/)).
 
-The markets are really nothing but the shared hallucination of our collective unconscious, the projection of our our hopes, dreams and fears.
+The markets are really nothing but the shared hallucination of our collective unconscious, the projection of our hopes, dreams and fears.
 
 People buy on payday.
 
@@ -39,14 +39,14 @@ One up on wall street by Peter Lynch
 
 ## Events
 
-[Coins clendar – Crypto currency events](http://www.coinscalendar.com/)
+[Coins calendar – Crypto currency events](http://www.coinscalendar.com/)
 
 - Bitcoin SegWit2x
 - CME and CBOE to launch bitcoin futures exchanges by the end of 2017
 
 ## Trading
 
-The greatest traders make their money on 20% of their trades. The rest of our trades make only modest gains or loses.
+The greatest traders make their money on 20% of their trades. The rest of our trades make only modest gains or losses.
 
 ![Crypto trader cheat sheet](./trader_cheat_sheet.jpg)
 The image is taken from [hackernoon.com](https://hackernoon.com/the-cryptocurrency-trading-bible-43d0c57e3fe6).
@@ -56,7 +56,7 @@ The image is taken from [hackernoon.com](https://hackernoon.com/the-cryptocurren
 https://www.cryptocompare.com/
 CryptoCompare is an interactive platform where you can discuss the latest Crypto trends and monitor all markets streaming in real time.
 API: https://www.cryptocompare.com/api/
-Has web socket api: https://www.cryptocompare.com/api/#-api-web-socket-
+Has a web socket api: https://www.cryptocompare.com/api/#-api-web-socket-
 wss://streamer.cryptocompare.com
 
 ## Withdrawal
@@ -71,7 +71,7 @@ Arbitrage – The act of purchasing coins on one exchange and selling them on an
 
 ## Blockchain
 
-Suddenly, we have a way to make the world better and our lives safer, with a global system of confirmation of events' existance.
+Suddenly, we have a way to make the world better and our lives safer, with a global system of confirmation of events' existence.
 
 ### Projects powered by blockchain
 
@@ -97,7 +97,7 @@ Casper - The Proof of Stake algorithm that Ethereum will implement with the rele
 
 ### Cold Storage
 
-Cold Storage – Storing crypto away from the internet. Meaning on a paper wallet, in a hardware wallet, or on an air-gapped machine.
+Cold Storage – Storing crypto away from the internet. Meaning, on a paper wallet, in a hardware wallet, or on an air-gapped machine.
 
 ### ICO
 

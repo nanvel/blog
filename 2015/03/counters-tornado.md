@@ -4,16 +4,16 @@ created: 2015-03-08T20:55
 place: Phuket, Thailand
 ---
 
-# Efficient actions counter using tornado IOLoop.add_timeout
+# An efficient action counter using tornado IOLoop.add_timeout
 
-Redis used as temporary storage and sqlite3 as persistent storage for counters.
+Redis is used as temporary storage and sqlite3 as persistent storage for the counters.
 
 ```bash
 pip install tornado==4.1
 pip install redis
 ```
 
-Create sqlite table:
+Create an sqlite table:
 ```bash
 (.env)nanvel-air:tornado_counter nanvel$ sqlite3 actions.sqlite3
 SQLite version 3.8.5 2014-08-15 22:37:57

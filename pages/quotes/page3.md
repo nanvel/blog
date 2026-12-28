@@ -86,7 +86,7 @@ modified: 2023-12-22T11:41
 >
 > Jim Rohn
 ---
-> The stock market is a device for transfering money from the impatient to the patient.
+> The stock market is a device for transferring money from the impatient to the patient.
 >
 > Warren Buffett
 ---
@@ -105,5 +105,12 @@ modified: 2023-12-22T11:41
 > What the human being is best at doing,
 > is interpreting all new information so that their prior conclusions remain intact.
 >
-> Warren Buffet
+> Warren Buffett
 ---
+> Probability is common sense reduced to calculation.
+> 
+> Laplace
+---
+> Action without study is fatal. Study without action is futile.
+> 
+> Mary Ritter Beard

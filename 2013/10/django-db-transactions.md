@@ -6,10 +6,10 @@ place: Starobilsk, Ukraine
 
 # [Django] Database transactions
 
-Today I found that Django database transactions feature may be very useful in some applications:
+Today I found that the Django database transactions feature may be very useful in some applications:
 
-- change/add many records in one place of code
-- skip changes on exception
+- change/add many records in one place in the code
+- skip changes on an exception
 - add all records or nothing - atomic behavior
 
 Example:
@@ -64,9 +64,9 @@ def my_view(request):
 
 See more examples in [the documentation](https://docs.djangoproject.com/en/1.5/topics/db/transactions/).
 
-My fail: It appears that MySQL MyISAM does not support transcations (or, maybe this feature should be enable somehow, anyway, seems like InnoDB is a better choice).
+My mistake: It appears that MySQL MyISAM does not support transactions (or maybe this feature should be enabled somehow; anyway, it seems like InnoDB is a better choice).
 
-If You use MySQL, enable InnoDB:
+If you use MySQL, enable InnoDB:
 
 ```python
 DATABASES = {

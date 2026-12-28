@@ -55,7 +55,7 @@ View file history:
 git log my_file
 ```
 
-View commits differences:
+View differences between commits:
 ```bash
 git diff xxxxxxx..xxxxxxx # xxxxxxx - commit hash
 git diff master..my_branch
@@ -63,7 +63,7 @@ git diff master..my_branch
 git diff
 ```
 
-Diff for specified user:
+Diff for a specified user:
 ```bash
 git diff master..my_branch --author 'User Name'
 ```
@@ -75,20 +75,20 @@ git diff --name-only SHA1 SHA2
 git diff --name-only HEAD~10 HEAD~5
 ```
 
-Show list of commits:
+Show a list of commits:
 ```bash
 git log
 # for user
 got log --author 'User Name'
 ```
 
-Show file from specified revision:
+Show a file from a specified revision:
 ```bash
 git show <treeish>:<file>
 git show HEAD~4:tests.py
 ```
 
-Show changes history for specified line of code:
+Show the change history for a specified line of code:
 ```bash
 git blame path/to/file -L <line number>
 ```
@@ -103,12 +103,12 @@ git checkout my_branch_name
 git checkout -b my_branch_name
 ```
 
-Pull the latest branch code from remote repository:
+Pull the latest branch code from a remote repository:
 ```bash
 git pull origin my_branch
 ```
 
-Pull latest changes from remote repository and ignore local changes:
+Pull the latest changes from a remote repository and ignore local changes:
 ```bash
 git fetch
 git reset --hard origin/mybranch
@@ -124,7 +124,7 @@ Delete a remote branch:
 git push origin --delete branch_to_remove
 ```
 
-Copy branch from origin:
+Copy branch from the origin:
 ```bash
 git fetch
 git checkout -b new_branch origin/new_branch
@@ -139,7 +139,7 @@ git merge my_branch --no-ff
 
 ## Work with codebase
 
-Push change to remote repository:
+Push changes to a remote repository:
 ```bash
 # some changes
 git commit -a -m 'Something was changed'
@@ -157,7 +157,7 @@ Restore deleted files:
 git checkout deleted_file.c
 ```
 
-Extend latest commit:
+Extend the latest commit:
 ```bash
 # changes
 git commit -a -m 'Something was changed'
@@ -180,12 +180,12 @@ git checkout HEAD -- filename
 git checkout HEAD^ -- filename
 ```
 
-Copy commit from one branch to another (cherry-pick):
+Copy a commit from one branch to another (cherry-pick):
 ```bash
 git cherry-pick xxxxxxx # xxxxxxx - commit hash
 ```
 
-Hide/restore not commited changes (stashing):
+Hide/restore not committed changes (stashing):
 ```bash
 # move uncommented changes to stack
 git stash

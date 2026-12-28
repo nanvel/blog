@@ -6,11 +6,11 @@ place: Phuket, Thailand
 
 # DynamoDB in examples, Example 1.3: DynamoDB local and testing
 
-May be useful for:
+This may be useful for:
 
-- development without steady internet connection
+- development without a steady internet connection
 - testing
-- reduce ddb usage costs
+- reducing ddb usage costs
 
 See [DynamoDB local documentation](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html).
 
@@ -20,10 +20,10 @@ dynamodb:
 	java -Djava.library.path=./bin/DynamoDBLocal_lib -jar ./bin/DynamoDBLocal.jar -port 8010 -inMemory # -dbPath ./bin/db.bin
 ```
 
-And usually I run it with ```inMemory``` key, that allows to have a clean database after restart.
+And usually I run it with the ```inMemory``` key, which gives a clean database after a restart.
 
-You can download DynamoDB local binaries from [DynamoDB local documentation page](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html).
-I place binaries in ./bin folder of the project:
+You can download the DynamoDB local binaries from the [DynamoDB local documentation page](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Tools.DynamoDBLocal.html).
+I place the binaries in the ./bin folder of the project:
 ```
 - project
     - bin
@@ -32,7 +32,7 @@ I place binaries in ./bin folder of the project:
     - Makefile
 ```
 
-To use DynamoDB local instead of amazon service, we need to set endpoint url to our DynamoDB local server url:
+To use DynamoDB local instead of amazon service, we need to set the endpoint url to our DynamoDB local server url:
 ```
 http://localhost:8010
 ```
@@ -72,7 +72,7 @@ if __name__ == '__main__':
     # OK
 ```
 
-You also may use decorator like this instead ```@mock.patch```:
+You may also use a decorator like this instead of ```@mock.patch```:
 ```python
 import functools
 

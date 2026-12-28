@@ -14,7 +14,7 @@ place: Phuket, Thailand
 `Project folder` - everything we have under version control, including `README`, `docs`, `setup.py`, etc.
 `Source folder` - subfolder of the project folder, contains source code mainly.
 
-Best practice is to keep `Project folder` == `Source folder`.
+The best practice is to keep `Project folder` == `Source folder`.
 
 ```
 myproject
@@ -27,7 +27,7 @@ myproject
 
 ## Tests folder
 
-`tests` project must be on the same level with the project modules, or inside each module. Not outside source folder.
+The `tests` project must be on the same level with the project modules, or inside each module. Not outside the source folder.
 
 Bad:
 ```
@@ -48,7 +48,7 @@ myproject
 -- tests
 ```
 
-And tests per module is even better idea as we can distribute module together with tests.
+And tests per module is an even better idea, as we can distribute the module together with tests.
 
 ## Code style guide enforcement
 

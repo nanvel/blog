@@ -4,9 +4,9 @@ created: 2012-08-23T00:00
 place: Alchevs'k, Ukraine
 ---
 
-# HTML/CSS best practice
+# HTML/CSS best practices
 
-## 1. Hold styles inside .css file
+## 1. Keep styles inside a .css file
 
 ```html
 <link href="/styles/style.css" rel="stylesheet">
@@ -14,7 +14,7 @@ place: Alchevs'k, Ukraine
 
 ## 2. Class selectors for styles
 
-## 3. Readable and clear names. Use hyphen instead of underscore
+## 3. Readable and clear names. Use hyphens instead of underscores
 
 ```css
 .comment-body
@@ -32,9 +32,9 @@ place: Alchevs'k, Ukraine
 background: url(//www.site.com/static/img/bg.png);
 ```
 
-## 6. Divide blocks by one empty line and section - by 2 lines
+## 6. Divide blocks by one empty line and sections by 2 lines
 
-## 7. 2 chars length spaces
+## 7. Two-space indentation
 ```html
 <ul>
   <li>One Piece</li>
@@ -42,7 +42,7 @@ background: url(//www.site.com/static/img/bg.png);
 </ul>
 ```
 
-## 8. Only lower case for classes/ids
+## 8. Only lowercase for classes/ids
 
 ## 9. utf-8
 
@@ -50,7 +50,7 @@ background: url(//www.site.com/static/img/bg.png);
 <meta charset="utf-8">
 ```
 
-## 10. Comments inside css
+## 10. Comments inside CSS
 
 ```css
 {# TODO(Developer Name): What to do #}
@@ -58,7 +58,7 @@ background: url(//www.site.com/static/img/bg.png);
 
 ## 11. HTML5
 
-## 12. Set 'alt' attribute
+## 12. Set the 'alt' attribute
 
 ```html
 <img src="image.png" alt="Image title">
@@ -72,17 +72,17 @@ background: url(//www.site.com/static/img/bg.png);
 
 ## 14. Ordering - alphabetically
 
-## 15. Split css files into sections, add comment at the top of the section with section name
+## 15. Split CSS files into sections, add a comment at the top of the section with the section name
 
-## 16. Start section name from '$'
+## 16. Start section names with '$'
 
 ## 17. Don't use measurement units for line-height
 
 ## 18. Use '.8em' instead of '0.8em'
 
-## 19. '#fff' better than '#ffffff'
+## 19. '#fff' is better than '#ffffff'
 
-## 20. New line for every selector
+## 20. A new line for every selector
 
 ```css
 h1,

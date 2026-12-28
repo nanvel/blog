@@ -8,7 +8,7 @@ place: Alchevs'k, Ukraine
 
 ![South](south_logo.png)
 
-Documentation and tutorials available at [http://south.aeracode.org/](http://south.aeracode.org/).
+Documentation and tutorials are available at [http://south.aeracode.org/](http://south.aeracode.org/).
 
 Task: User profile application.
 
@@ -18,7 +18,7 @@ django==1.4.3
 south==0.7.6
 ```
 
-Create project, add users application, add ```users``` and ```south``` to INSTALLED_APPS, configure DATABASES.
+Create a project, add a users application, add ```users``` and ```south``` to INSTALLED_APPS, configure DATABASES.
 ```bash
 python manage.py syncdb
 ```
@@ -31,7 +31,7 @@ Creating __init__.py in '../project/users/migrations'...
 Created 0001_initial.py. You can now apply this migration with: ./manage.py migrate users
 ```
 
-Create initial migrations for each app You created.
+Create initial migrations for each app you created.
 
 Create the model:
 ```python
@@ -51,7 +51,7 @@ python manage.py schemamigration users --auto
 Created 0002_auto__add_userprofile.py. You can now apply this migration with: ./manage.py migrate users
 ```
 
-Don't forget to add ```0002_auto__add_userprofile.py``` to git index, execute migrations:
+Don't forget to add ```0002_auto__add_userprofile.py``` to the git index, execute the migrations:
 ```bash
 python manage.py migrate users
 Running migrations for users:
@@ -62,7 +62,7 @@ Running migrations for users:
 Installed 0 object(s) from 0 fixture(s)
 ```
 
-What if requirements were updated and we need to store phone number additionally?
+What if requirements were updated and we need to store a phone number additionally?
 
 **Add `phone` field to the model:**
 ```python
@@ -73,7 +73,7 @@ class UserProfile(models.Model):
     phone = models.CharField(max_length=20, blank=True, null=True)
 ```
 
-Create schema-migration and execute it:
+Create a schema-migration and execute it:
 ```bash
 python manage.py schemamigration users --auto
  + Added field phone on users.UserProfile
@@ -119,9 +119,9 @@ Installed 0 object(s) from 0 fixture(s)
 
 **Increase complexity:**
 
-instead ```name```, we need to use ```fname``` and ```lname```, and we already have some data in the table.
+instead of ```name```, we need to use ```fname``` and ```lname```, and we already have some data in the table.
 
-We can accomplish this with two schema- and one data-migration. In data-migration we need to copy data from ```name``` field to ```fname``` and ```lname``` fields, for example:
+We can accomplish this with two schema- and one data-migration. In the data-migration, we need to copy data from the ```name``` field to ```fname``` and ```lname``` fields, for example:
 ```text
 (name == 'Mikuru Asahina') -> (fname == 'Mikuru', lname == 'Asahina')
 ```
@@ -129,8 +129,8 @@ We can accomplish this with two schema- and one data-migration. In data-migratio
 Roadmap:
 
 - add ```fname``` and ```lname``` fields
-- copy data from ```name``` field to ```fname``` and ```lname```
-- remove ```name``` field
+- copy data from the ```name``` field to ```fname``` and ```lname```
+- remove the ```name``` field
 
 ```python
 class UserProfile(models.Model):
@@ -157,13 +157,13 @@ Running migrations for users:
 Installed 0 object(s) from 0 fixture(s)
 ```
 
-Create data-migration:
+Create a data-migration:
 ```bash
 python manage.py datamigration users split_name
 Created 0006_split_name.py.
 ```
 
-Edit automatically created ```project/users/migrations/0006_split_name.py``` file.
+Edit the automatically created ```project/users/migrations/0006_split_name.py``` file.
 
 ```python
 class Migration(DataMigration):
@@ -186,7 +186,7 @@ class Migration(DataMigration):
             up.save()
 ```
 
-Migration execution looks the same as for schema-migration:
+The migration execution looks the same as for schema-migration:
 ```bash
 python manage.py migrate users
 Running migrations for users:
@@ -197,7 +197,7 @@ Running migrations for users:
 Installed 0 object(s) from 0 fixture(s)
 ```
 
-Finally remove ```name``` field:
+Finally, remove the ```name``` field:
 ```python
 class UserProfile(models.Model):
     fname = models.CharField(max_length=100, blank=True, null=True)
@@ -231,7 +231,7 @@ Running migrations for users:
 Installed 0 object(s) from 0 fixture(s)
 ```
 
-If you want to use South in project that already has tables in database: [read about converting an app](http://south.readthedocs.org/en/latest/convertinganapp.html#converting-an-app).
+If you want to use South in a project that already has tables in the database: [read about converting an app](http://south.readthedocs.org/en/latest/convertinganapp.html#converting-an-app).
 
 Links:
 

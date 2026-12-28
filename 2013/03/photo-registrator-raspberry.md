@@ -8,23 +8,23 @@ place: Starobilsk, Ukraine
 
 ![Photo registrator on RaspberryPi](raspberry1.JPG)
 
-This weekend I decide to do something with my raspberry.
+This weekend I decided to do something with my Raspberry.
 
-And this something now watching me :)
+And this something is now watching me :)
 
 ![Photo made by the photo registrator](raspberry2.png)
 
-I decide, that it should work immediately, I have only give it power, no other actions. I use simple web server allows me to view saved photos in browser:
+I decided that it should work immediately: I only have to give it power, no other actions. I use a simple web server that allows me to view the saved photos in a browser:
 
 ![Web interface for the photo registrator](raspberry3.png)
 
-What I done to make it works:
+What I did to make it work:
 
 [TOC]
 
-## 1. Script for making photos on usb webcam
+## 1. Script for making photos with a USB webcam
 
-```fswebcam``` utility was used. It can be installed using package manager.
+The ```fswebcam``` utility was used. It can be installed using a package manager.
 ```bash
 #!/bin/sh
 
@@ -83,7 +83,7 @@ http {
 }
 ```
 
-## 3. FastCGI server for files list page
+## 3. FastCGI server for the file list page
 
 ```python
 #!/usr/bin/env python
@@ -170,7 +170,7 @@ esac
 exit $?
 ```
 
-## 4. Periadically remove old photos
+## 4. Periodically remove old photos
 
 ```python
 #!/usr/bin/env python
@@ -208,7 +208,7 @@ if __name__ == '__main__':
     remove_old_photos()
 ```
 
-Code and instructions how to install scripts available at [bitbucket](https://bitbucket.org/nanvel/cameraman/overview).
+The code and instructions on how to install the scripts are available at [bitbucket](https://bitbucket.org/nanvel/cameraman/overview).
 
 Links:
 

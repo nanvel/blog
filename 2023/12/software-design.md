@@ -22,7 +22,7 @@ Projects have to make pragmatic trade-offs.
 >
 > Implementing Domain-Driven Design by Vernon Vaughn
 
-## Layered achitecture
+## Layered architecture
 
 - Data access layer (infrastructure layer) - also includes integration with the various external information providers
 - Business logic layer (domain layer, model layer, core layer)
@@ -47,7 +47,7 @@ There are adapters for each of the outside types. The outside reaches the inside
 
 Abstract ports are resolved into concrete adapters in the infrastructure layer either through dependency injection or by bootstrapping.
 
-Port is the interface between our application and whatever it is we wish to abstract away, and the adapter is the implementation behind that interface or abstraction.
+A port is the interface between our application and whatever it is we wish to abstract away, and the adapter is the implementation behind that interface or abstraction.
 
 If you're using an abstract base class, that's the port.
 
@@ -65,7 +65,7 @@ Each operation should either succeed or fail but can never result in an invalid 
 >
 > Martin Fowler
 
-There is nothing wrong using active records when the business logic is simple.
+There is nothing wrong with using active records when the business logic is simple.
 
 When the business logic is simple but operates on complicated data structures.
 
@@ -97,17 +97,17 @@ The accepted name for the database that is used for persisting events is event s
 
 [Versioning in an Event Sourced System](https://leanpub.com/esversioning/read) by Greg Young.
 
-Difference between event-driven achitecture and event sourcing
+Difference between event-driven architecture and event sourcing:
 - event sourcing is a method of capturing changes in state as a series of events
-- event-drive architecture refers to the communication between services, event sourcing happens inside a service
+- event-driven architecture refers to the communication between services; event sourcing happens inside a service
 
 ## Event-driven architecture
 
-Pipes and filters, Sagas (long running processes).
+Pipes and filters, Sagas (long-running processes).
 
 Events, commands, and messages.
 
-An event is a message, but a message is not necessary and event.
+An event is a message, but a message is not necessarily an event.
 
 Types of messages:
 
@@ -154,17 +154,17 @@ Events can help with the single responsibility principle.
 A message bus routes messages to handlers.
 
 Options:
-- Service layer raises events and passes them to message bus.
-- Domain model raises events, service later passes them to message bus.
-- UoW collects events from aggregates and passes them to message bus
+- Service layer raises events and passes them to the message bus.
+- Domain model raises events, the service later passes them to the message bus.
+- UoW collects events from aggregates and passes them to the message bus
 
-Move from imperative to event-based flow control changes what used to be orchestration into choreography.
+Moving from imperative to event-based flow control changes what used to be orchestration into choreography.
 >
 > Ed Jung
 
 Commands are sent by one actor to another specific actor with the expectation that a particular thing will happen as a result.
 
-Name commands with imperative mood verb phrases like "allocate stock" or "delay shipment".
+Name commands with imperative-mood verb phrases like "allocate stock" or "delay shipment".
 
 Commands capture intent.
 
@@ -201,13 +201,13 @@ The guiding principle for dealing with growth-driven complexity is to identify a
 
 ## Other patterns
 
-### Forgetable payload
+### Forgettable payload
 
-Sensetive information is encrypted, when has to be deleted - only the encryption ckey is being deleted.
+Sensitive information is encrypted; when it has to be deleted, only the encryption key is deleted.
 
 ### Polyglot modeling
 
-OLTP (online transaction processing) and OLAP (online analytical processing) may require different representation of system data.
+OLTP (online transaction processing) and OLAP (online analytical processing) may require different representations of system data.
 
 > All databases are flawed, each in its own way.
 >
@@ -219,21 +219,21 @@ An alternative to finding a perfect database is the polyglot persistence model: 
 
 If one of the execution steps fails, the saga is in charge of issuing relevant compensating actions to ensure the system state remains consistent.
 
-The saga pattern if often confused with process amanger pattern.
-The saga patern manages simple, linear flow.
+The saga pattern is often confused with the process manager pattern.
+The saga pattern manages simple, linear flow.
 A saga is instantiated implicitly when a particular event is observed.
-A process manager can not be bound to a single source event.
+A process manager cannot be bound to a single source event.
 
-The saga pattern can be used to implement simple cross-component business process. More complex business process can be implemented using the process manager pattern.
+The saga pattern can be used to implement simple cross-component business processes. More complex business processes can be implemented using the process manager pattern.
 
 ## Tests
 
-Transaction script -> reversed testing pyramid (ice-creame cone).
+Transaction script -> reversed testing pyramid (ice-cream cone).
 Active record -> testing diamond.
 Domain model -> testing pyramid.
 Event-sourced domain model -> testing pyramid.
 
-Testing pyramid (top to bottom): ene-to-end, integration, unit.
+Testing pyramid (top to bottom): end-to-end, integration, unit.
 
 ## Microservices
 
@@ -249,15 +249,15 @@ Models have to be optimized to support real-time business transactions.
 
 Online analytical processing.
 
-Fact table - business activities that already happened.
+Fact table - business activities that have already happened.
 
-Dimention table - represents business process or action (verb), a dimention describes the fact (adjective).
+Dimension table - represents a business process or action (verb); a dimension describes the fact (adjective).
 
-Analytical data us append-only data.
+Analytical data is append-only data.
 
 Schemas:
 
-- star (many-to-one relationship between the facts and their dimensions, each dimension record is used by many facts).
+- star (many-to-one relationship between the facts and their dimensions; each dimension record is used by many facts).
 - snowflake
 
 Analytical data architectures:
@@ -266,12 +266,12 @@ Analytical data architectures:
 - data lake
 - data mesh
 
-Data wirehouse - based primarily on the extract-transform-load (ETL) scripts.
+Data warehouse - based primarily on extract-transform-load (ETL) scripts.
 The transformation steps may include operations such as removing sensitive data, deduplicating records, reordering events, etc.
 
 Data lake - instead of being transformed right away into an analytical model, the data is persisted in its raw form.
 
-Data mesh - domain-driven design for analytical data. Principles: decompose data around domains, data is aproduct, enable autonomy, build an ecosystem. Analytical data should be treated the same as any public API.
+Data mesh - domain-driven design for analytical data. Principles: decompose data around domains, data is a product, enable autonomy, build an ecosystem. Analytical data should be treated the same as any public API.
 
 ## Functional Core and Imperative Shell
 
@@ -289,7 +289,7 @@ Think about code in terms of behavior, rather than in terms of data or algorithm
 
 ## API
 
-Pastel's law or robustness principle: be liberal in what you accept, and conservative in what you emit.
+Postel's law or the robustness principle: be liberal in what you accept, and conservative in what you emit.
 
 Validate as little as possible. Read only the fields you need, and don't overspecify their contents.
 
@@ -297,11 +297,11 @@ Validate as little as possible. Read only the fields you need, and don't overspe
 
 ## Vocabulary
 
-Automation policy - scnario in which an event triggers the execution of a command.
+Automation policy - a scenario in which an event triggers the execution of a command.
 
-Brownfield projects - already proved their business viability and need a shake up to fight accumulated technical debt and design entropy.
+Brownfield projects - ones that have already proved their business viability and need a shake up to fight accumulated technical debt and design entropy.
 
-REST - Representational State Transfer (Roy T. Fielding coined the term). Is a means of exchanging and modifying resources that are uniquely identified using a distinct URI.
+REST - Representational State Transfer (Roy T. Fielding coined the term). It is a means of exchanging and modifying resources that are uniquely identified using a distinct URI.
 
 ## Links
 

@@ -32,9 +32,9 @@ Default: 10
 
 Number of trees in the forest.
 
-Random forest does not overfit, and you can use as much trees as you want.
+Random forest does not overfit, and you can use as many trees as you want.
 
-Number of trees between 64-128 trees. Min - 10.
+Number of trees between 64 and 128. Min - 10.
 
 ### criterion
 
@@ -54,7 +54,7 @@ Default: None
 
 The maximum depth of the tree. If None, then nodes are expanded until all leaves are pure or until all leaves contain less than min_samples_split samples.
 
-Max depth is usually only a technical parameter to avoid recursion overflows while min sample in leaf is mainly for smoothing votes for regression.
+Max depth is usually only a technical parameter to avoid recursion overflows, while min sample in leaf is mainly for smoothing votes for regression.
 
 The default values for the parameters controlling the size of the trees (e.g. max_depth, min_samples_leaf, etc.) lead to fully grown and unpruned trees which can potentially be very large on some data sets. To reduce memory consumption, the complexity and size of the trees should be controlled by setting those parameter values.
 
@@ -128,25 +128,25 @@ Default: None (balanced_subsample)
 
 Goal: Building systems that can adapt to their environments and learn from their experience.
 
-Reinforcement learning is learning how to map situations to actions so that maximize reward signal.
+Reinforcement learning is learning how to map situations to actions so as to maximize the reward signal.
 
-Is not supervised learning, learns only by it's own interraction.
+It is not supervised learning; it learns only by its own interaction.
 
-Has to both exploit and explore. Exploit - use what it knows in order to obtain reward. Explore - find and use better actions in future.
+It has to both exploit and explore. Exploit - use what it knows in order to obtain a reward. Explore - find and use better actions in the future.
 
-Subelements of a reinforcement learning system: a policy, a reward function, a value function, a model of the environment (optionally).
+Subelements of a reinforcement learning system: a policy, a reward function, a value function, a model of the environment (optional).
 
 ## Neural network
 
 Activation functions:
 
-- linear/identity (for output layer)
+- linear/identity (for the output layer)
 - rectifier/ReLU (for inner/hidden layers, speeds up the learning process)
-- sigmoid (for output layer, converts into range 0 to 1)
+- sigmoid (for the output layer, converts into the range 0 to 1)
 
 ### Definitions
 
-Works with late gratification.
+Works with delayed gratification.
 
 Mouse in a maze:
 
@@ -170,13 +170,13 @@ Artificial Intelligence (AI) - the effort to automate intellectual tasks normall
 
 TensorFlow is an infrastructure layer for differentiable programming, a framework for manipulating N-dimensional arrays (tensors).
 
-Tensor - n-dimentional array.
+Tensor - n-dimensional array.
 
 Machine Learning (ML) - a part of AI. Figures out rules for us by looking at input and output data.
 
 Neural Networks - a form of ML. Uses a layered representation of data.
 
-Markov decision process - the process has no memory (next step does not depend on the previou steps).
+Markov decision process - the process has no memory (the next step does not depend on the previous steps).
 
 Stochastic vs deterministic: "0.3 probability of a, 0.7 probability of b" vs "is a".
 

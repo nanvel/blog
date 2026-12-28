@@ -6,15 +6,15 @@ place: Starobilsk, Ukraine
 
 # [Django] Session. Control and testing
 
-Before use ```request.session.session_key``` in view, check that it exists first:
+Before using ```request.session.session_key``` in a view, check that it exists first:
 ```python
 if request.session.session_key is None:
     request.session.save()
 ```
 
-Session saves by middleware, if ```session.modified == True```, before response will be sent. If ```settings.SESSION_SAVE_EVERY_REQUEST == True```, session will be saved to the database on every request, and ```session.modified``` doesn't matter.
+The session is saved by middleware, if ```session.modified == True```, before the response is sent. If ```settings.SESSION_SAVE_EVERY_REQUEST == True```, the session will be saved to the database on every request, and ```session.modified``` doesn't matter.
 
-If we need to control session manually, we can do like this:
+If we need to control the session manually, we can do it like this:
 ```python
 def my_view(request):
     # do something, change session 1
@@ -25,7 +25,7 @@ def my_view(request):
     # the first changes will be saved and the second - no
 ```
 
-As for testing, ```TestCase.client``` doesn't has session, but we can add it:
+As for testing, ```TestCase.client``` doesn't have a session, but we can add it:
 ```python
 from django.conf import settings
 from django.test import TestCase

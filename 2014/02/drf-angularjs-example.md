@@ -8,11 +8,11 @@ place: Starobilsk, Ukraine
 
 ![Edit profile](profileedit.png)
 
-The task is to edit user profile without page reload using REST api and AngularJS. I am a newbie in AngularJS, so my js code may have some wrong and unpopular decisions. I'll be appreciate for comments about how to make it better.
+The task is to edit a user profile without a page reload using a REST API and AngularJS. I am a newbie in AngularJS, so my js code may have some wrong and unpopular decisions. I would appreciate comments about how to make it better.
 
 [TOC]
 
-## 1. Init django project
+## 1. Init the Django project
 
 ```bash
 source somemyotherproject/.env/bin/activate
@@ -36,7 +36,7 @@ pip install djangorestframework
 INSTALLED_APPS += ('rest_framework',)
 ```
 
-## 3. Create accounts app and models
+## 3. Create the accounts app and models
 
 ```python
 # models.py
@@ -121,7 +121,7 @@ handler500 = 'profileedit.apps.core.views.handler500'
 handler404 = 'profileedit.apps.core.views.handler404'
 ```
 
-Check it:
+Check it out:
 ```bash
 make run
 firefox http://127.0.0.1:8000/api/
@@ -301,7 +301,7 @@ profileEditApp.controller('profileEditCtrl', function ($scope, $http) {
 });
 ```
 
-## 8. Upload new photo
+## 8. Upload a new photo
 
 ```html
 <!-- profile.html -->

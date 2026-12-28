@@ -12,7 +12,7 @@ place: Bangkok, Thailand
 ## A trade that can't lose
 
 Polymarket has "up or down" markets for crypto: will BTC be higher at the end of the window than at the start?
-There is a 5 minute version and a 15 minute version.
+There is a 5-minute version and a 15-minute version.
 The price at the start of the window is the strike.
 
 Every 15 minutes, the last 5m window and the 15m window close at the same moment.
@@ -46,7 +46,7 @@ By the end of the month this one had Redis, a Flask dashboard, retries and pre-s
 
 Then trades began to disappear.
 
-Polymarket matches orders off-chain, and settles them on Polygon a few seconds later.
+Polymarket matches orders off-chain and settles them on Polygon a few seconds later.
 The API says "matched", the bot moves on, and then the transaction fails.
 People call these ghost fills.
 
@@ -129,7 +129,7 @@ The Rust part only had to be fast and careful, and most of its rules came from e
 The Rust bot had been trading for just over a week when Polymarket changed how the markets settle.
 On August 7, a time-weighted average (TWAP) [replaced](https://docs.polymarket.com/changelog/predictions) the single price snapshot, for both the strike and the close.
 
-It looked like a gift. One second is a small part of a 60 second average, so a skipped message suddenly mattered much less.
+It looked like a gift. One second is a small part of a 60-second average, so a skipped message suddenly mattered much less.
 
 But something was off: the two markets did not use the same average.
 The 5m markets used the last 30 seconds, and the 15m markets used the last 60.

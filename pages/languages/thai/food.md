@@ -23,7 +23,7 @@ Khao khron - brown rice.
 
 ### Fried rice
 
-Khao Pat Tha Lei - fried rice seafood.
+Khao Pat Tha Lei - seafood fried rice.
 Khao Pat Phak - fried rice with vegetables.
 Khao Pat G(k)ai - fried rice with chicken.
 
@@ -34,24 +34,24 @@ Yam phak - vegetable salad.
 
 ### Tea and coffee
 
-Chaa yen - Thai milk ice tea (milk and sugar are included by defaul).
-Chaa yen khai mook - booble tea.
+Chaa yen - Thai milk iced tea (milk and sugar are included by default).
+Chaa yen khai mook - bubble tea.
 Chaa kheu - green tea.
-Cafe yen - ice coffee.
+Cafe yen - iced coffee.
 Cafe ron - hot coffee.
 
-### Sea food
+### Seafood
 
 Kunt - shrimp.
 
 ## Order
 
-Phom au khao pat tha lei - I want fried rice seafood (fried rice seafood please).
+Phom au khao pat tha lei - I want seafood fried rice (seafood fried rice, please).
 
 Khap - and (with).
 Re (le) - and.
 
-Mai tong thon - keep change.
+Mai tong thon - keep the change.
 
 Take away:
 

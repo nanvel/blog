@@ -6,32 +6,32 @@ place: Phuket, Thailand
 
 # DynamoDB in examples, Example 1: User wallet table
 
-Finally I decide that I spent enough time and made enough mistakes using dynamodb to write my small tutorial for it. I am going to show few examples of dynamodb usage because of I didn't find good enough 'close to real life' examples. If You haven't any experience with dynamodb, I recommend to start from [dynamodb documentation](http://aws.amazon.com/documentation/dynamodb/), or these books:
+Finally, I decided that I had spent enough time and made enough mistakes using DynamoDB to write my own small tutorial for it. I am going to show a few examples of DynamoDB usage because I didn't find good enough 'close to real life' examples. If you don't have any experience with DynamoDB, I recommend starting with the [DynamoDB documentation](http://aws.amazon.com/documentation/dynamodb/), or these books:
 
 - [Mastering DynamoDB](http://www.amazon.com/Mastering-DynamoDB-Tanmay-Deshpande-ebook/dp/B00N1X691W/)
 - [DynamoDB Applied Design Patterns](http://www.amazon.com/DynamoDB-Applied-Design-Patterns-Uchit-ebook/dp/B00NVDAWSS/)
 
-and use these posts as source of examples.
+and use these posts as a source of examples.
 
-To run examples code locally, You need to install botocore and place your amazon access keys to ```~/.boto file```:
+To run the example code locally, you need to install botocore and place your amazon access keys to ```~/.boto file```:
 ```conf
 [Credentials]
 aws_access_key_id=AK...
 aws_secret_access_key=6t...
 ```
 
-In the first example I use amazon dynamodb api service, but later I'll show how to use local dynamodb instead. It may be useful for local development, tests.
+In the first example I use the Amazon DynamoDB API service, but later I'll show how to use a local DynamoDB instead. It may be useful for local development and tests.
 
-Setup virtual environment and install [botocore](https://github.com/boto/botocore):
+Set up a virtual environment and install [botocore](https://github.com/boto/botocore):
 ```bash
 virtualenv .env --no-site-packages -p /usr/local/bin/python3.3
 source .env/bin/activate
 pip install botocore
 ```
 
-Don't forget to remove tables after finish experiments with them, Amazon may charge You unexpectedly after few months service usage (even if You did not use them, we pay for throughput and storage, not usage).
+Don't forget to remove the tables after you finish experimenting with them; Amazon may charge you unexpectedly after a few months of service usage (even if you did not use them: we pay for throughput and storage, not usage).
 
-This is the simplest example of dynamodb usage I was able to invent: key/value user wallet table. We will have only one table with two columns: user_id and balance.
+This is the simplest example of DynamoDB usage I was able to come up with: a key/value user wallet table. We will have only one table with two columns: user_id and balance.
 
 ![First DynamoDB table item](first_table_row.png)
 
@@ -150,28 +150,28 @@ if __name__ == '__main__':
         """
 ```
 
-If You wonder how I know what arguments to pass to ```call``` method, check out [API reference](http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_Operations.html).
+If you wonder how I know what arguments to pass to the ```call``` method, check out the [API reference](http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_Operations.html).
 
-Brief description of arguments I passed to CreateTable request:
+A brief description of the arguments I passed to the CreateTable request:
 
-- KeySchema: specify list of fields which will be used as keys
-- AttributeDefinitions: specify types of required fields (ones used as key)
+- KeySchema: specify the list of fields that will be used as keys
+- AttributeDefinitions: specify the types of the required fields (the ones used as keys)
 - ProvisionedThroughput: see below
 
 ## Provisioned throughput [[Documentation](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/ProvisionedThroughputIntro.html)]
 
-You should specify how many read/write requests You expect. Don't bother about value You need on table creation, set it to 1, You always can edit throughput using [dynamodb console](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/ConsoleDynamoDB.html) or using [API](http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_UpdateTable.html), it requires only few minutes to update.
+You should specify how many read/write requests you expect. Don't worry about the value you need on table creation; set it to 1. You can always edit the throughput using the [DynamoDB console](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/ConsoleDynamoDB.html) or using the [API](http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_UpdateTable.html); it takes only a few minutes to update.
 
-You pay for throughput, so better keep it as small as possible:
+You pay for throughput, so it is better to keep it as small as possible:
 
 - use caching
-- increase throughput when You expected high activity
-- if You haven't permanent high load or your database is small and not growing - think about another storage
+- increase throughput when you expect high activity
+- if you don't have a permanent high load or your database is small and not growing - think about another storage
 - use indexes wisely
 
-I'll talk about all these more detailed later.
+I'll talk about all of these in more detail later.
 
 For now, remember:
 
-- read throughput 1 == one read request with response up to 4KB per second
-- write throughput 1 == one write request with items size up to 1KB per second
+- read throughput 1 == one read request with a response up to 4KB per second
+- write throughput 1 == one write request with an item size up to 1KB per second

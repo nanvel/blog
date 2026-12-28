@@ -9,9 +9,9 @@ place: Phuket, Thailand
 The simplest case:
 
 - store user/page views
-- allow to check user already viewed specified page
+- allow checking whether a user has already viewed a specified page
 
-This example is similar to UserWallet example, the only trick is to use HASH keys like ```{page_id}_{user_id}```.
+This example is similar to the UserWallet example; the only trick is to use HASH keys like ```{page_id}_{user_id}```.
 ```python
 import re
 import uuid
@@ -93,12 +93,12 @@ if __name__ == '__main__':
     # False
 ```
 
-But what it we need also:
+But what if we also need to:
 
-- get particular page views count
-- get list of pages particular user viewed
-- get list of users who viewed particular page
+- get a particular page's view count
+- get a list of pages a particular user viewed
+- get a list of users who viewed a particular page
 
 ?
 
-These tasks require counters and indexes to be used.
+These tasks require counters and indexes.

@@ -7,7 +7,7 @@ place: Phuket, Thailand
 
 # React native notes
 
-Build fully featured mobile applications for both iOS and Android that trully render natively.
+Build fully featured mobile applications for both iOS and Android that truly render natively.
 
 ## Installation
 
@@ -35,11 +35,11 @@ To run your app on Android:
 
 ## Xcode project configuration
 
-Devide info > Device set to universal.
+Device info > Device set to universal.
 
 ## To learn
 
-Chrome react native development tools.
+Chrome React Native development tools.
 
 ## Links
 

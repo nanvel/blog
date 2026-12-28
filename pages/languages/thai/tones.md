@@ -10,7 +10,7 @@ created: 2022-11-13T23:22
 	<tr><td>Long vowel</td><td>Short vowel</td></tr>
 	<tr><td>High</td><td style="background-color: #d8e2dc;">Rising</td><td style="background-color: #d8e2dc;">Rising</td><td style="background-color: #fec89a;">Low</td><td style="background-color: #d8e2dc;">Rising</td><td colspan="2" style="background-color: #fec89a;">Low</td></tr>
 	<tr><td>Middle</td><td style="background-color: #d8e2dc;">Middle</td><td style="background-color: #d8e2dc;">Middle</td><td style="background-color: #fec89a;">Low</td><td style="background-color: #d8e2dc;">Middle</td><td colspan="2" style="background-color: #fec89a;">Low</td></tr>
-	<tr><td>Low</td><td style="background-color: #d8e2dc;">Middle</td><td style="background-color: #d8e2dc;">Middle</td><td style="background-color: #fec89a;">High</td><td style="background-color: #d8e2dc;">Middle</td><td style="background-color: #fcd5ce;">Failing</td><td style="background-color: #fec89a;">High</td></tr>
+	<tr><td>Low</td><td style="background-color: #d8e2dc;">Middle</td><td style="background-color: #d8e2dc;">Middle</td><td style="background-color: #fec89a;">High</td><td style="background-color: #d8e2dc;">Middle</td><td style="background-color: #fcd5ce;">Falling</td><td style="background-color: #fec89a;">High</td></tr>
 </table>
 
 ## Tone marks

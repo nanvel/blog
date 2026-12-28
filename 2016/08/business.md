@@ -21,11 +21,11 @@ place: Phuket, Thailand
 >
 > The 7 Day Startup by Dan Norris
 
-According to [Cynefin framework](https://en.wikipedia.org/wiki/Cynefin_Framework), in chaotic systems (like business) we need to act first.
+According to the [Cynefin framework](https://en.wikipedia.org/wiki/Cynefin_Framework), in chaotic systems (like business) we need to act first.
 
 ### Business success components
 
-Business success components:
+The business success components:
 
 - The idea
 - Execution
@@ -37,7 +37,7 @@ Business success components:
 
 ### 1. The idea
 
-Collect all ideas you have (go for quantity, not quality) into a list.
+Collect all the ideas you have (go for quantity, not quality) into a list.
 
 > Nothing is more dangerous than an idea when it is the only one you have.
 >
@@ -52,11 +52,11 @@ The idea must be passionate, profitable, scalable.
 Questions:
 
 - Is it enjoyable?
-- Is it much me?
+- Does it match me?
 - Is it scalable?
-- Does it has potential to make a significant impact in its field?
-- Is there any original/effective ideas (viral?) to bring leads and convert them to customers?
-- How many time it would take to lunch?
+- Does it have the potential to make a significant impact in its field?
+- Are there any original/effective ideas (viral?) to bring leads and convert them to customers?
+- How much time would it take to launch?
 - Do you have enough knowledge/talent/passion in the field?
 - Related phrases on [Google Trends](https://www.google.com/trends/)
 
@@ -64,7 +64,7 @@ Questions:
 
 The [Long Tail](http://www.longtail.com/about.html) is getting fatter, longer, and more accessible (the internet has changed the rules, revealing new markets and business every day).
 
-#### See what other doing
+#### See what others are doing
 
 [#7daystartup on Twitter](https://twitter.com/search?q=%237daystartup)
 [Techcrunch](https://techcrunch.com)
@@ -81,7 +81,7 @@ The [Long Tail](http://www.longtail.com/about.html) is getting fatter, longer, a
 
 ### 2. Minimum Viable Product
 
-> The first step is to enter the Build phase as a quickly as possible with a minimum viable product (MVP). The MVP is that version of the product that enables a full turn of the Build-Measure-Learn loop with a minimum amount of effort and the least amount of development time.
+> The first step is to enter the Build phase as quickly as possible with a minimum viable product (MVP). The MVP is that version of the product that enables a full turn of the Build-Measure-Learn loop with a minimum amount of effort and the least amount of development time.
 >
 > Eric Ries
 
@@ -95,10 +95,10 @@ Tricks:
 - Borrow from your favourite movie/book/comics
 - Combine words
 - Use an acronym
-- Look into dictionary
-- Check `.com` domain is available
+- Look in a dictionary
+- Check that the `.com` domain is available
 - Is it simple enough to be spread via word-of-mouth (is it easy to pronounce)?
-- Does it has any sense, can you explain it in a few words?
+- Does it make any sense; can you explain it in a few words?
 
 ### 4. Build
 

@@ -9,21 +9,21 @@ place: Phuket, Thailand
 
 ![Workspace](workspace.png)
 
-I worked from a lot of different places: home, hostels, student dorms, coffee houses, airports, trains, coworkings, rented houses. Some workspaces included armchair and table, sometimes I worked on the floor (about 1 month). Sometimes it was hot and sometimes I worked in shoes and hat. I used a big screens and few laptops, gprs and high speed internet connections. Sometimes it was quiet places and sometimes was a lot of noise.
+I have worked from a lot of different places: home, hostels, student dorms, coffee houses, airports, trains, coworking spaces, rented houses. Some workspaces included an armchair and a table; sometimes I worked on the floor (about 1 month). Sometimes it was hot and sometimes I worked in shoes and a hat. I used big screens and a few laptops, GPRS and high speed internet connections. Sometimes the places were quiet and sometimes there was a lot of noise.
 
-The conclusion I made:
+The conclusions I made:
 
-- developer performance mainly related on ability to focus on his work
+- developer performance depends mainly on the ability to focus on work
 - headphones and ambient music (try sky.fm) sometimes help a lot
-- macbook air 13 is not worse than laptop 15' + HD1080 display
+- macbook air 13 is not worse than a 15" laptop + HD1080 display
 - battery capacity is valued
-- work at table (armchair is plus) is more comfortable than on floor
-- get up early allows to work in quiet and have more time to rest in daytime and evening
-- don't plan to do programming on road
-- the view outside table doesn't matter, wallpaper even more valued
-- surrounding people, maybe the most important
+- working at a table (an armchair is a plus) is more comfortable than on the floor
+- getting up early allows working in quiet and having more time to rest in the daytime and evening
+- don't plan to do programming on the road
+- the view beyond the table doesn't matter; the wallpaper matters even more
+- the people around you are maybe the most important
 
-How to focus on work:
+How to focus on your work:
 
 - Прибери з робочого столу все
 - Скажи "ні" безцільному інтернет-серфінгу
@@ -43,7 +43,7 @@ How to focus on work:
 
 > Location, location, location is overrated.
 
-About work in travel:
+About working while traveling:
 
 - [http://blogerator.ru/page/programmist-intervju-sergei-kishhenko-puteshestvija-daunshifting-tilarids-backpacker](http://blogerator.ru/page/programmist-intervju-sergei-kishhenko-puteshestvija-daunshifting-tilarids-backpacker)
 - [http://putevoedelo.podster.fm/1](http://putevoedelo.podster.fm/1)
@@ -64,7 +64,7 @@ Siri homestay, Lamphun
 
 **UPD: 2015-10-22**
 
-Coworking in Batumi, Georgia.
+A coworking space in Batumi, Georgia.
 
 ![Georgia, Fan Fan](georgia_fanfan.jpg)
 

@@ -8,10 +8,10 @@ place: Starobilsk, Ukraine
 
 HTML5 defines over a dozen new input types!
 
-But not all of them works even in modern browsers.
+But not all of them work even in modern browsers.
 In Firefox they all look like they have type == "text".
 
-In chromium I got following result:
+In Chromium I got the following result:
 
 ![HTML5 inputs](html5inputs.png)
 

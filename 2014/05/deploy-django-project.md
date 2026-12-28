@@ -4,21 +4,21 @@ created: 2014-05-04T00:00
 place: Starobilsk, Ukraine
 ---
 
-# A way to deploy a django project, detailed instruction
+# A way to deploy a django project, detailed instructions
 
 ![Deploy a Django project](djangodeploy.jpg)
 
-I am going to show how to deploy [hello world django project](https://bitbucket.org/nanvel/helloworld) on VPS.
+I am going to show how to deploy a [hello world Django project](https://bitbucket.org/nanvel/helloworld) on a VPS.
 
 [TOC]
 
-## Step 1 - Get VPS
+## Step 1 - Get a VPS
 
-Go to [digitalocean.com](http://digitalocean.com) and create new droplet (vps).
+Go to [digitalocean.com](http://digitalocean.com) and create a new droplet (VPS).
 
 In this example I'll use Ubuntu 14.04 x64.
 
-After droplet will be created (few minutes), you'll receive a letter similar to this:
+After the droplet is created (few minutes), you'll receive a letter similar to this:
 ```text
 Your new droplet has been created!
 
@@ -28,7 +28,7 @@ Username: root
 Password: xxxxxxxxxxxx
 ```
 
-## Step 2 - Update system
+## Step 2 - Update the system
 
 ```bash
 ssh root@xxx.xxx.xxx.xxx
@@ -36,7 +36,7 @@ apt-get update
 apt-get upgrade
 ```
 
-## Step 3 - Create user
+## Step 3 - Create a user
 
 ```bash
 useradd -m deploy
@@ -48,7 +48,7 @@ usermod deploy -s /bin/bash
 exit
 ```
 
-## Step 4 - Use ssh key to access the server instead of enter password
+## Step 4 - Use an ssh key to access the server instead of entering a password
 
 ```bash
 # on development machine
@@ -56,7 +56,7 @@ ssh-copy-id deploy@xxx.xxx.xxx.xxx
 ssh deploy@xxx.xxx.xxx.xxx
 ```
 
-## Step 5 - Install necessary packages
+## Step 5 - Install the necessary packages
 
 ```bash
 sudo apt-get install git nginx python-dev python-virtualenv postgresql postgresql-server-dev-9.3
@@ -93,7 +93,7 @@ Result:
 -- conf
 ```
 
-## Step 8 - Create virtual environment and install necessary python packages
+## Step 8 - Create a virtual environment and install the necessary python packages
 
 ```bash
 cd helloworld/
@@ -103,7 +103,7 @@ pip install -r requirements.txt
 pip install psycopg2 flup
 ```
 
-## Step 9 - Create database, configure postgresql
+## Step 9 - Create a database, configure postgresql
 
 ```bash
 sudo su - postgres
@@ -277,7 +277,7 @@ server {
 }
 ```
 
-! change ```mydomain.com``` to proper name.
+! change ```mydomain.com``` to the proper name.
 
 ## Step 12 - Configure fastcgi
 
@@ -346,5 +346,5 @@ sudo /etc/init.d/fastcgi_helloworld start
 sudo /etc/init.d/nginx restart
 ```
 
-**This is not the best configuration, even not preferred one, this one is just 'works for me'.
-If You use it, keep in mind that only you responsible for possible damage caused by using this material.**
+**This is not the best configuration, not even the preferred one; this one just 'works for me'.
+If you use it, keep in mind that only you are responsible for possible damage caused by using this material.**

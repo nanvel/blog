@@ -8,7 +8,7 @@ place: Starobilsk, Ukraine
 
 ![Multiprocessing](multiprocessing.png)
 
-Multiprocessing is great because it allows to decrease wasting of most expensive thing in our life - time. This is just a little example of using python multiprocessing module. In real projects it can be much more useful.
+Multiprocessing is great because it allows us to waste less of the most expensive thing in our life - time. This is just a little example of using the python multiprocessing module. In real projects it can be much more useful.
 
 ```python
 import datetime
@@ -36,4 +36,4 @@ if __name__ == '__main__':
     main()
 ```
 
-Just try to change ```PROCESSES``` value.
+Just try to change the ```PROCESSES``` value.

@@ -11,7 +11,7 @@ place: Phuket, Thailand
 
 Amazon Route 53 - a highly available and scalable cloud Domain Name System (DNS) web service.
 AWS EC2 instance - virtual computing environment.
-AWS AMI - preconfigured templates for instances (operation system and additional software). You can launch different types of instances from a single AMI.
+AWS AMI - preconfigured templates for instances (operating system and additional software). You can launch different types of instances from a single AMI.
 
 ## AWS
 
@@ -27,7 +27,7 @@ Terraform - a tool to help manage infrastructure declaratively.
 >
 > [Terraform Gotchas And How We Work Around Them](http://heap.engineering/terraform-gotchas/) by Kamal Marhubi
 
-Entry level is lower for new team members, and anyone in the team can find a great understanding of the infrastructure just looking into terraform files.
+The entry level is lower for new team members, and anyone on the team can find a great understanding of the infrastructure just by looking at terraform files.
 
 Articles:
 
@@ -35,12 +35,12 @@ Articles:
 
 Best practices:
 
-- run terraform plan -out planfile, Terraform will write the plan to planfile. You can then get exactly that plan to run by running terraform apply planfile
-- When you run terraform plan, Terraform refreshes its view of your infrastructure. To do this it only needs read access to your cloud provider ([Read Only Access](http://docs.aws.amazon.com/directoryservice/latest/admin-guide/role_readonly.html))
+- run terraform plan -out planfile, Terraform will write the plan to planfile. You can then get Terraform to run exactly that plan by running terraform apply planfile
+- When you run terraform plan, Terraform refreshes its view of your infrastructure. To do this, it only needs read access to your cloud provider ([Read Only Access](http://docs.aws.amazon.com/directoryservice/latest/admin-guide/role_readonly.html))
 
 ## AWS ECS
 
-ECS is a set of APIs that turn EC2 instances into compute cluster for container management.
+ECS is a set of APIs that turn EC2 instances into a compute cluster for container management.
 
 [Our Nightmare2 on Amazon ECS](http://www.appuri.com/blog/-our-docker-nightmare-on-amazon-ecs/) by Bilal Aslam at appuri blog.
 [Rebuilding Our Infrastructure with Docker, ECS, and Terraform](https://segment.com/blog/rebuilding-our-infrastructure/) by Calvin French-Owen at segment.
@@ -51,7 +51,7 @@ ECS is a set of APIs that turn EC2 instances into compute cluster for container 
 !!! caution "Leaking environment variables to CloudTrail"
     See [Our Nightmare2 on Amazon ECS](http://www.appuri.com/blog/-our-docker-nightmare-on-amazon-ecs/). When you start a new service, it logs the service definition including environment variables to CloudTrail!
 
-Alternatives to ECS web console:
+Alternatives to the ECS web console:
 
 - [Convox rack](https://github.com/convox/rack)
 - [Empire](https://github.com/remind101/empire)
@@ -71,7 +71,7 @@ VPC is a software-defined network (SDN) optimized for moving massive amounts of 
 
 ### Subnets
 
-> Ensure that no backend EC2 instances are provisioned in public subnets in order to protect them from exposure to the Internet. In this context, backend instances are EC2 instances that do not require direct access to the public internet such as database, API or caching servers. As best practice, all EC2 instances that are not Internet-facing should run within a private subnet, behind a NAT gateway that allows downloading software updates and implementing security patches or accessing other AWS resources like SQS and SNS.
+> Ensure that no backend EC2 instances are provisioned in public subnets in order to protect them from exposure to the Internet. In this context, backend instances are EC2 instances that do not require direct access to the public internet such as database, API or caching servers. As a best practice, all EC2 instances that are not Internet-facing should run within a private subnet, behind a NAT gateway that allows downloading software updates and implementing security patches or accessing other AWS resources like SQS and SNS.
 >
 > [Cloud Conformity](https://www.cloudconformity.com/conformity-rules/EC2/instance-not-in-public-subnet.html)
 
@@ -98,9 +98,9 @@ Log management:
 
 Local development:
 
-- Vagrant - a tool for managing local virtual machinese to mimic real-world infrastructure locally (or in the cloud). A server provisioning tool.
+- Vagrant - a tool for managing local virtual machines to mimic real-world infrastructure locally (or in the cloud). A server provisioning tool.
 
-Resources monitoring:
+Resource monitoring:
 
 - Nagios
 - Munin
@@ -116,9 +116,9 @@ Deployment strategies:
 
 ## Security
 
-Your infrastructure as weak as the weakest server.
+Your infrastructure is as weak as the weakest server.
 
-Use secure and encrypten communication.
+Use secure and encrypted communication.
 Disable root login and use sudo.
 Remove unused software, open only required ports.
 Use the principle of least privilege.
@@ -126,7 +126,7 @@ Update the OS and installed software.
 Use a properly configured firewall.
 Make sure log files are populated and rotated.
 Monitor logins and block suspect ip addresses.
-Disable password based ssh authentication.
+Disable password-based ssh authentication.
 Use a nonstandard port for ssh.
 
 ## Bash
@@ -175,7 +175,7 @@ sudo openssl dhparam -out /etc/nginx/ssl/dhparam4096.pem 4096
 
 ### Credentials
 
-Credentials, private keys must be passed through env variables.
+Credentials and private keys must be passed through env variables.
 
 To check: [credstash](https://github.com/fugue/credstash).
 
@@ -183,7 +183,7 @@ To check: [credstash](https://github.com/fugue/credstash).
 
 ### Cowboy coding
 
-Cowboy coding - working directly in a production environment, not documenting or incapsulating changes in code, and not having a way to roll back to a previous version.
+Cowboy coding - working directly in a production environment, not documenting or encapsulating changes in code, and not having a way to roll back to a previous version.
 
 ### Subnet masks
 
@@ -208,9 +208,9 @@ https://en.wikipedia.org/wiki/Private_network
 
 Private network: the shared [private networking on DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-set-up-and-use-digitalocean-private-networking) droplets is represented by a second interface on each server that has no internet access.
 
-### Viartual machine vs Container
+### Virtual machine vs Container
 
-Viartual machine (VM) emulates an entire computer system, including hardware. Example: ViartualBox.
+A virtual machine (VM) emulates an entire computer system, including hardware. Example: VirtualBox.
 
 A container emulates the user space of an operating system. Examples: Docker, CoreOS.
 

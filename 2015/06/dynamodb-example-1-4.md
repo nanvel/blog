@@ -6,9 +6,9 @@ place: Dream Story, Kyiv, Ukraine
 
 # DynamoDB in examples, Example 1.4: DynamoDB and Celery using green threads
 
-Usually we set concurrency [equal to number of processors](http://celery.readthedocs.org/en/latest/configuration.html#concurrency-settings).
-But if we using eventlet, we able to set much bigger value, like ~ 1000.
-To enable [eventlet pool](http://celery.readthedocs.org/en/latest/userguide/concurrency/eventlet.html) use ```-P``` option to celery worker.
+Usually we set concurrency [equal to the number of processors](http://celery.readthedocs.org/en/latest/configuration.html#concurrency-settings).
+But if we are using eventlet, we are able to set a much bigger value, like ~ 1000.
+To enable the [eventlet pool](http://celery.readthedocs.org/en/latest/userguide/concurrency/eventlet.html), use the ```-P``` option of the celery worker.
 
 ```bash
 $ pip install celery

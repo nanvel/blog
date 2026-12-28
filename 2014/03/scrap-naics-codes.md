@@ -4,16 +4,16 @@ created: 2014-03-29T00:00
 place: Starobilsk, Ukraine
 ---
 
-# Scrap NAICS codes and save them to sqlite database
+# Scrape NAICS codes and save them to an sqlite database
 
-The task is to get all NAICS codes with titles from [http://www.naics.com/search/](http://www.naics.com/search/) and save them to sqlite database.
+The task is to get all NAICS codes with titles from [http://www.naics.com/search/](http://www.naics.com/search/) and save them to an sqlite database.
 
-I'll use [Beautifu](http://www.crummy.com/software/BeautifulSoup/) soup for scraping. See also:
+I'll use [Beautiful Soup](http://www.crummy.com/software/BeautifulSoup/) soup for scraping. See also:
 
 - [scrapy](http://scrapy.org/)
 - [mechanize](http://wwwsearch.sourceforge.net/mechanize/)
 
-Install requirements:
+Install the requirements:
 ```bash
 pip install beautifulsoup4
 ```

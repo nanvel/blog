@@ -8,7 +8,7 @@ place: Starobilsk, Ukraine
 
 ![Error 404 page](django_error_404.png)
 
-Snippets error pages implementation for django project: ```404.html``` and ```500.html``` templates, custom error views, urls configs, test.
+An error pages implementation for a Django project: ```404.html``` and ```500.html``` templates, custom error views, url configs, tests.
 
 ```project/apps/core/tests/test_views.py```:
 ```python

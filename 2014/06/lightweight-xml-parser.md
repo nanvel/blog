@@ -4,9 +4,9 @@ created: 2014-06-22T00:00
 place: Kyiv, Ukraine
 ---
 
-# Lightweight xml parser
+# A lightweight xml parser
 
-Dom parsers may consume over gigabytes of memory while parsing big amounts of xml data, sax parser works more effectively. This is an example how to use sax to transform xml into python data object.
+DOM parsers may consume gigabytes of memory while parsing big amounts of xml data; a SAX parser works more efficiently. This is an example of how to use SAX to transform xml into a python data object.
 
 ```python
 TEST_DATASET = [{

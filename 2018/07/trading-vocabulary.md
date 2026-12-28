@@ -48,16 +48,16 @@ A bear market is characterized by falling prices and typically shrouded in pessi
 ## Circulating, total, and maximum supply
 
 Circulating supply - the amount of a coin currently available for transactions.
-Total supply - the amount of a coin currently in existance.
+Total supply - the amount of a coin currently in existence.
 Maximum supply - the maximum amount of a coin that can ever come into existence.
 
 ## Climax
 
-Selling and buying climax: fireworks (more volatile) in prices, high or extremely high volumes. Could be any time frame.
+Selling and buying climax: fireworks (more volatile) in prices, high or extremely high volumes. It could be on any time frame.
 
 ## Coin and Token
 
-Coin - a crypto with it's own native blockchain.
+Coin - a crypto with its own native blockchain.
 
 Token - issued on a blockchain but is not a native coin of that blockchain.
 
@@ -82,7 +82,7 @@ A correction is a reverse movement, usually negative, of at least 10% in a stock
 ## Day traders vs position traders vs buy-and-hold traders
 
 Day traders - those people who are in and out of a trade during a single day.
-Day traders is also known as an active traders.
+Day traders are also known as active traders.
 
 Position traders - those who hold the trade longer than a day but not forever.
 
@@ -92,7 +92,7 @@ Decentralized exchange, example: [Bitshares](http://docs.bitshares.org/integrati
 
 ## Distribution
 
-The process by which one reduces one's position in coin.
+The process by which one reduces one's position in a coin.
 
 ## Fiat money
 
@@ -104,7 +104,7 @@ This is a term used to describe the act of purchasing a commodity while it is on
 
 ## Fractal
 
-A pattern of price-action that is observed to be repeating (or have repeated) on any scale.
+A pattern of price-action that is observed to be repeating (or to have repeated) on any scale.
 
 ## FUD - Fear, Uncertainty and Doubt
 
@@ -128,15 +128,15 @@ Futures are financial contracts obligating the buyer to purchase an asset or the
 
 ## Hodl
 
-The act of buying and holding. A play on the world hold
+The act of buying and holding. A play on the word "hold".
 
 ## Indicators
 
-Helps to se the large story the market is telling.
+Helps to see the larger story the market is telling.
 
 ## Insiders
 
-Insiders are simply playing on the emotions of the markets which are driven by fear and greed.
+Insiders are simply playing on the emotions of the markets, which are driven by fear and greed.
 
 ## Long Position
 
@@ -148,7 +148,7 @@ This is the act of selling something that you’ve borrowed with the hope of bei
 
 ## Margin trading
 
-Margin trading refers to the practice of using borrowed funds from a broker to trade a financial asset. Since such use of financial leverage can potentially magnify gains but could also saddle the trader with devastating losses.
+Margin trading refers to the practice of using borrowed funds from a broker to trade a financial asset. Such use of financial leverage can potentially magnify gains but could also saddle the trader with devastating losses.
 
 ## Market
 
@@ -171,7 +171,7 @@ Market phases or stages of a trend:
 Accumulation: insiders actively buying.
 Public participation: technically oriented investors begin buying.
 Distribution: uninformed investors and novices believe the market will continue going up.
-The smart money and the dumb money swapping hands.
+The smart money and the dumb money are swapping hands.
 
 ## Options
 
@@ -205,7 +205,7 @@ Pump and dump is a scheme that attempts to boost the price of a stock through re
 
 ## Price
 
-When demand is greater than supply, then prices will rise to meet this demand, and conversely, when supply is greater then demand, then prices will fall.
+When demand is greater than supply, then prices will rise to meet this demand, and conversely, when supply is greater than demand, prices will fall.
 
 ## Rich-List
 
@@ -228,13 +228,13 @@ Large limit orders are often placed to advertise intention and to affect the dis
 
 ## Short selling the trend
 
-Is one of the strategies to make money in a declining market.
+One of the strategies to make money in a declining market.
 
 Selling at the highs, buying back at the lows.
 
-Margin account is required.
+A margin account is required.
 
-Land n shares -> return the same number later. But the price of them will be less.
+Borrow n shares -> return the same number later. But the price of them will be less.
 
 ## Stop Losses
 
@@ -242,13 +242,13 @@ If the price drops more than 6% to 8% then there is a valid reason for that much
 
 ## Support and Resistance
 
-These terms are used by traders to refer to price levels on charts that tend to act as barriers from preventing the price of an asset from getting pushed in a certain direction.
+These terms are used by traders to refer to price levels on charts that tend to act as barriers, preventing the price of an asset from getting pushed in a certain direction.
 
 Price levels simply represent the "extreme" psychological levels of fear and greed.
 Price consolidation creates invisible barriers which are then densely populated with both weak and strong groups of traders,
 and which then become platforms either of support or resistance during future market activity.
 
-Price levels those have historically been reliable points at which market participants have heavily bought or sold.
+Price levels are those that have historically been reliable points at which market participants have heavily bought or sold.
 
 ## Technical Analysis
 
@@ -256,39 +256,39 @@ Financial analysis that uses patterns in market data to identify trends and make
 
 ## Testing markets
 
-Testing: the worst thing that can be happen to insiders is they begin to move the market higher but hit by waves of selling, which would drive the market lower undoing all the hard work of shaking the sellers.
+Testing: the worst thing that can happen to insiders is they begin to move the market higher but are hit by waves of selling, which would drive the market lower, undoing all the hard work of shaking the sellers.
 
 ## Trends
 
 By time period: primary, secondary and minor.
 
-The primary trend is the most important of the three tends. It is the granddaddy of the three trends, and will dictate whether you make money or not.
+The primary trend is the most important of the three trends. It is the granddaddy of the three trends, and will dictate whether you make money or not.
 
-Volume confirms primary trend.
+Volume confirms the primary trend.
 
-Significant lows or highs must be used to to draw a trend line.
+Significant lows or highs must be used to draw a trend line.
 
 ## Volume
 
-Volume is the total amount of anything swapped around in a certain period of time. An exchange usually shows it’s own volume for each crypto, that is the amount traded on that particular exchange, normally in the last 24hr unless it says otherwise.
+Volume is the total amount of anything swapped around in a certain period of time. An exchange usually shows its own volume for each crypto; that is the amount traded on that particular exchange, normally in the last 24 hours unless it says otherwise.
 
 Volume reveals whether the price action is valid or false:
 
-- if a price was moving on low volume, then there could be many different reasons
+- if the price was moving on low volume, then there could be many different reasons
 - if a price move is associated with high or rising volume - a valid move
-- if the price continue moving in one direction, with associated supporting volume - signal of the start of a trend
+- if the price continues moving in one direction, with associated supporting volume - signal of the start of a trend
 
 In a manipulated market, volume reveals the truth behind the price action.
 In a pure market, volume reveals the truth behind market sentiment and order flow.
 
 If the volume is low, then, clearly, the insiders are not buying at this level.
-Break on low volume is a trap move.
+A break on low volume is a trap move.
 
 ## VPA
 
 Volume-price analysis.
 
-If the cause if large, then the effect will be large as well.
+If the cause is large, then the effect will be large as well.
 
 See also [Volume](#volume).
 

@@ -44,7 +44,7 @@ Sizes:
 
 **/apple-touch-icon.png**
 
-Apple Touch Icon for iOS: the icon is used when your visitor adds your site to his home screen. Shouldn't be transparent (background will be set to black).
+Apple Touch Icon for iOS: the icon is used when your visitor adds your site to their home screen. Shouldn't be transparent (background will be set to black).
 
 Sizes:
 
@@ -85,7 +85,7 @@ Tile size: 270x270 is recommended.
 
 **/safari-pinned-tab.svg**
 
-Safari got pinned tabs in OS X 10.11. Safari pinned tabs use a new type of icon: `mask-icon`. If it is not provided - the first letter of domain uses. `mask-icon` must be [a black square SVG image with no background](https://developer.apple.com/library/content/documentation/AppleApplications/Reference/SafariWebContent/pinnedTabs/pinnedTabs.html).
+Safari got pinned tabs in OS X 10.11. Safari pinned tabs use a new type of icon: `mask-icon`. If it is not provided, the first letter of the domain is used. `mask-icon` must be [a black square SVG image with no background](https://developer.apple.com/library/content/documentation/AppleApplications/Reference/SafariWebContent/pinnedTabs/pinnedTabs.html).
 
 ```html
 <link rel="mask-icon" href="safari-pinned-tab.svg" color="orange">
@@ -129,7 +129,7 @@ Images from the xml must be available: `android-chrome-192x192.png`, `android-ch
 <meta name="theme-color" content="#ffffff">
 ```
 
-`theme-color` meta tag allows to set the toolbar color in Chrome for Android starting from version 39.
+The `theme-color` meta tag allows setting the toolbar color in Chrome for Android starting from version 39.
 
 ## meta
 

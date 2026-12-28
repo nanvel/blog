@@ -9,7 +9,7 @@ place: Phuket, Thailand
 
 [TOC]
 
-## A year on Phuket
+## A year in Phuket
 
 ### Move to Thalang
 
@@ -17,28 +17,28 @@ place: Phuket, Thailand
 
 ## Study Thai
 
-Study Thai in Genious language school, Thalang.
-Can speak some Thai.
+Studied Thai at the Genius Language school, Thalang.
+I can speak some Thai.
 
 ## Instagram
 
 [My Instagram](https://www.instagram.com/polyenoom/)
 
-## Driver license and a car
+## Driver's license and a car
 
-Study in Siam Driving school in Thalang.
+Studied at Siam Driving school in Thalang.
 
 9000km
 
 ![Ford Escape](ford_escape.jpg)
 
-## Read some books
+## I read some books
 
 [[pages/books#2017|Books 2017]]
 
 ## Work
 
-Work for GP.
+Worked for GP.
 
 Worked a lot on web scraping, system engineering.
 Mostly scrapy, asyncio stack, aws.

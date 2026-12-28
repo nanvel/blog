@@ -8,7 +8,7 @@ place: Starobilsk, Ukraine
 
 ![Ping google button](ping_google_button.png)
 
-```ping_google()``` allows to notify google that your sitemaps were changed and need to reindex. This snippet shows how to add ping google button to item edit page on django admin site.
+```ping_google()``` allows you to notify Google that your sitemaps have changed and need to be reindexed. This snippet shows how to add a ping google button to the item edit page on the Django admin site.
 
 Edit ```admin/change_form.html```:
 
@@ -29,7 +29,7 @@ cp .env/lib/python2.7/site-packages/django/contrib/admin/templates/admin/change_
      {% block object-tools-items %}
 ```
 
-Edit ```admin.py``` file:
+Edit the ```admin.py``` file:
 ```python
 from django.contrib import admin, messages
 from django.contrib.sitemaps import ping_google

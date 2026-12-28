@@ -19,10 +19,10 @@ Usage:
 - `1, 2, 3, 4` - choose lot multiplier
 - `N` - reset aggressive volume and volume scale
 - `+`` - submit a market buy order (use lot size * multiplier)
-- `-`` - submit a marker sell order
-- `0` (zero) - flat current position
+- `-`` - submit a market sell order
+- `0` (zero) - flatten the current position
 - `C` - cancel all open orders
-- `R` - reverse current position
+- `R` - reverse the current position
 - `Ctrl + LBC (Left Button Click)` - submit a limit order
 - `Ctrl + Shift + LBC` - submit a stop order
 - `Shift + LBC` - add a price alert (enable sound in config)

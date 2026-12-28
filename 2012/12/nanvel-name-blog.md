@@ -7,19 +7,19 @@ place: Alchevs'k, Ukraine
 
 # nanvel.name weblog project
 
-In October 2012 I started weblog django project to replace my old personal weblog site.
+In October 2012 I started a Django weblog project to replace my old personal weblog site.
 
 ![nanve.name v2](weblog_16122012.png)
 
-Source code available on bitbucket: [https://bitbucket.org/nanvel/nanvel_weblog/](https://bitbucket.org/nanvel/nanvel_weblog/).
+The source code is available on Bitbucket: [https://bitbucket.org/nanvel/nanvel_weblog/](https://bitbucket.org/nanvel/nanvel_weblog/).
 
 **UPD 2014-05-04**
 
-Elasticsearch and haystack used for search feature.
+Elasticsearch and haystack are used for the search feature.
 
 **UPD 2014-12-16**
 
-The project development is stopped.
+The development of the project has stopped.
 
 New weblog storage:
 

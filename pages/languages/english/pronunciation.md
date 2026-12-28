@@ -29,7 +29,7 @@ Era - /ˈɪə.rə/
 Scheduled - /ˈʃedjuːld/
 Owl - /ɑʊl/
 Pronounce - /prəˈnɑʊns/
-Pronounciation - /prəˌnənsēˈāSHən/
+Pronunciation - /prəˌnənsēˈāSHən/
 Tongue - /tʌŋ/
 Suburban - /səˈbɜː.bən/
 Squirrel - /ˈskwɪrəl/

@@ -5,11 +5,11 @@ modified: 2015-09-24T00:00
 place: Kyiv, Ukraine
 ---
 
-# Select my friends activities, nosql way
+# Select my friends' activities, the NoSQL way
 
 Related to: [http://stackoverflow.com/questions/26820983/get-my-friends-activities-using-redis-redis-join-alternative](http://stackoverflow.com/questions/26820983/get-my-friends-activities-using-redis-redis-join-alternative)
 
-Goal: understand is it makes sense to use redis here or continue using postgres is a right choice.
+Goal: understand whether it makes sense to use redis here or whether continuing to use postgres is the right choice.
 
 ## The task
 
@@ -18,7 +18,7 @@ We have two tables:
 - Activities (user_id, activity_id, timestamp)
 - Friends (user_id, friend_id)
 
-We need to get paginated list of friends activities for specified user_id. In SQL it looks like:
+We need to get a paginated list of friends' activities for a specified user_id. In SQL it looks like:
 ```sql
 SELECT act.activity_id, act.timestamp from activities act
 JOIN friends fr ON fr.friend_id=act.user_id AND fr.user_id='{user_id}'
@@ -27,10 +27,10 @@ ORDER BY act.timestamp DESC
 LIMIT {limit};
 ```
 
-Let's try to use redis for this task. Simplified plan is next:
+Let's try to use redis for this task. The simplified plan is as follows:
 
-- we fill set of user friends in redis database (```friends:{user_id}```)
-- and zset of user_ids sorted by last activity (```activities```)
+- we fill a set of the user's friends in the redis database (```friends:{user_id}```)
+- and a zset of user_ids sorted by last activity (```activities```)
 - and user activities sorted by timestamp (```activities:{user_id}```)
 - interstore ```test:activities``` and ```test:friends:{user_id}``` -> friends
 - ```tmp:{user_id} = []```
@@ -41,7 +41,7 @@ Let's try to use redis for this task. Simplified plan is next:
 - return zrange ```tmp:{user_id}```, 0, limit
 - del ```tmp:{user_id}```
 
-To do all this things on the redis side I wrote lua script:
+To do all these things on the redis side, I wrote a lua script:
 ```python
 def search(self, user, last, limit):
     SCRIPT = """
@@ -70,13 +70,13 @@ def search(self, user, last, limit):
     return self.conn.eval(SCRIPT, 0, user, last, get_timestamp(), limit)
 ```
 
-Full script and it's output see on gist: [https://gist.github.com/nanvel/8725b9c71c0040b0472b](https://gist.github.com/nanvel/8725b9c71c0040b0472b)
+See the full script and its output in the gist: [https://gist.github.com/nanvel/8725b9c71c0040b0472b](https://gist.github.com/nanvel/8725b9c71c0040b0472b)
 
 ## Briefly about results
 
 Redis vs Postgresql, both were running on my laptop.
 
-Postgres tables and indexes:
+The Postgres tables and indexes:
 ```sql
 DROP TABLE IF EXISTS activities;
 DROP TABLE IF EXISTS friends;
@@ -97,16 +97,16 @@ CREATE INDEX friends_user_id_index ON friends (user_id);
 CREATE INDEX friends_friend_id_index ON friends (friend_id);
 ```
 
-Activities count: 30000
-Friends count: 25000
-My friends count: 15000
+Activity count: 30000
+Friend count: 25000
+My friend count: 15000
 Activities per page: 10
 Page 1: 0.161883 s for postgres vs 0.025598 s for redis.
 Page 2: 0.203902 s for postgres vs 0.026051 s for redis.
 Page 10: 0.149319 s for postgres vs 0.048609 s for redis.
 
-How You solve problems similar to described above? Is redis good for this task?
-Does graph database may solve the problem?
+How do you solve problems similar to the one described above? Is redis good for this task?
+Can a graph database solve the problem?
 
 **UPD 2015-09-24**
 

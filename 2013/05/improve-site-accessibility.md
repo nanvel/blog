@@ -8,8 +8,8 @@ place: Starobilsk, Ukraine
 
 Main:
 
-- Add page with accessibility documentation
-- Add skip to main content link
+- Add a page with accessibility documentation
+- Add a skip to main content link
 - To hide some text but leave it visible for screen readers use:
 ```css
 .hidden { position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden; }
@@ -17,17 +17,17 @@ Main:
 ```html
 <a href="/viev/?pages=10"><span class="hidden">View items per page: </span>10</a>
 ```
-- Use alt attribute for images and title for links
-- Use right order for Hx elements: top header element should be H1
-- Use role attribute
-- Use aria-labelledby attribute to name regions
-- Use caption element and summary attribute in tables
-- Use headers attribute in complex tables
-- Use fieldset and legend elements for groups of radiobuttons and checkboxes
+- Use the alt attribute for images and title for links
+- Use the right order for Hx elements: the top header element should be H1
+- Use the role attribute
+- Use the aria-labelledby attribute to name regions
+- Use the caption element and summary attribute in tables
+- Use the headers attribute in complex tables
+- Use fieldset and legend elements for groups of radio buttons and checkboxes
 
 Additional:
 
-- Check that all works fine in JAWS and NVDA screen readers
+- Check that everything works fine in JAWS and NVDA screen readers
 - Pages should have different titles and descriptions
 
 Links:

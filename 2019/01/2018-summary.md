@@ -9,7 +9,7 @@ place: Phuket, Thailand
 
 [TOC]
 
-## A year on Phuket
+## A year in Phuket
 
 ![Phuket town](./phuket_town.jpg)
 
@@ -18,7 +18,7 @@ Sold my Ford Escape, bought a Nissan Cefiro.
 
 ## Work permit and visa
 
-Got a work permit and 1 year visa.
+Got a work permit and a 1-year visa.
 
 ## Books 2018
 
@@ -26,15 +26,15 @@ Got a work permit and 1 year visa.
 
 ## Visited Ukraine
 
-For ~3 weeks. Visited relatives, done some passport, bank, taxes paperwork.
+For ~3 weeks. Visited relatives, did some passport, bank, and tax paperwork.
 
 ![Ukraine 2018](./ukraine.jpg)
 
 ## Work
 
-Work for GP: full time, part time (3 days a week), team lead fool time.
-Visited the team gathering in Prague, Czech republic.
-Work in office or coworking, home office - for my own projects.
+Worked for GP: full-time, part-time (3 days a week), team lead full-time.
+Visited the team gathering in Prague, Czech Republic.
+Worked in the office or a coworking space, home office - for my own projects.
 
 ![hatch coworking](./hatch.jpg)
 
@@ -47,7 +47,7 @@ Work in office or coworking, home office - for my own projects.
 
 ## Crypto
 
-Did try many approaches in trading bots, learnt a lot, but didn't make any money.
+Tried many approaches to trading bots, learnt a lot, but didn't make any money.
 Still into it, building tools for crypto market analysis.
 
 ## Plans for 2019

@@ -54,7 +54,7 @@ modified: 2022-01-15T14:06
 >
 > Richard Thaler
 ---
-> We simply attempt to be fearful when others are greedy and to be greedy only when others re fearful.
+> We simply attempt to be fearful when others are greedy and to be greedy only when others are fearful.
 >
 > Warren Buffett
 ---
@@ -104,12 +104,12 @@ modified: 2022-01-15T14:06
 >
 > Jesse Livermore
 ---
-> You can't develop discipline until your patience coming first.
+> You can't develop discipline until your patience comes first.
 >
 > The Inner Circle Trader
 ---
 > We determined the best thing for us to do
-> was basically take the human being out of the quation.
+> was basically take the human being out of the equation.
 >
 > Bernard Madoff
 ---
@@ -117,7 +117,7 @@ modified: 2022-01-15T14:06
 >
 > Linda Raschke
 ---
-> The most important rule of trading is to play great defense, not great offence.
+> The most important rule of trading is to play great defense, not great offense.
 >
 > Paul Tudor Jones
 ---
@@ -150,7 +150,7 @@ modified: 2022-01-15T14:06
 >
 > Winston Churchill
 ---
-> It aitn't what you don't know that gets you into trouble.
+> It ain't what you don't know that gets you into trouble.
 > It's what you know for sure that just ain't so.
 > 
 > Mark Twain
@@ -182,7 +182,7 @@ modified: 2022-01-15T14:06
 ---
 > What you do every day matters more than what you do once in a while.
 >
-> Grethen Rubin
+> Gretchen Rubin
 ---
 > Without commitment, you'll never start... without consistency, you'll never finish.
 >
@@ -252,7 +252,7 @@ modified: 2022-01-15T14:06
 ---
 > Do not save what is left after spending; instead, spend what is left after saving.
 >
-> Warren Buffet
+> Warren Buffett
 ---
 > Knowledge is an adventure of ideas.
 >
@@ -266,13 +266,13 @@ modified: 2022-01-15T14:06
 >
 > Lao Tzu
 ---
-> One become great through expecting the possible, another by expecting the eternal; but he who expected the impossible become greater than all.
+> One became great through expecting the possible, another by expecting the eternal; but he who expected the impossible became greater than all.
 >
-> Soren Kiekegaard
+> Soren Kierkegaard
 ---
-> Any kind of action is imperfect in so far as it is willed of conscious.
+> Any kind of action is imperfect in so far as it is willed or conscious.
 >
-> Friedrich Nietzshe
+> Friedrich Nietzsche
 ---
 > You don't need to be great to start, but you do have to start to be great.
 >
@@ -280,7 +280,7 @@ modified: 2022-01-15T14:06
 ---
 > Complaining is never of any use: it comes from weakness.
 >
-> Friedrich Nietzshe
+> Friedrich Nietzsche
 ---
 > Suffering produces perseverance; perseverance, character; and character, hope.
 >
@@ -321,7 +321,7 @@ modified: 2022-01-15T14:06
 >
 > Chinese proverb
 ---
-> Trading wisdom goes to those traders who are not giving up in asking one more question, day after day.
+> Trading wisdom goes to those traders who are not giving up on asking one more question, day after day.
 >
 > Atanas Matov
 ---

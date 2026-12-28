@@ -132,11 +132,11 @@ if __name__ == '__main__':
     # ([], None)
 ```
 
-Here I want to turn your attention to two points:
+Here I want to draw your attention to two points:
 
-- use additional text field with uppercase or lowercase content, it allows to search case insensitive
-- hash key == first two letters in text, it allows to spread data and load between nodes in DynamoDB cluster
+- use an additional text field with uppercase or lowercase content; it allows case-insensitive search
+- hash key == first two letters in the text; it allows spreading data and load between nodes in the DynamoDB cluster
 
-This example is pretty useless for implemetation search feature in real projects, use search engines like [Amazon CloudSearch](http://aws.amazon.com/cloudsearch/), [Elasticsearch](https://www.elastic.co/products/elasticsearch), [Apache Solr](http://lucene.apache.org/solr/) etc. instead.
+This example is pretty useless for implementing a search feature in real projects, use search engines like [Amazon CloudSearch](http://aws.amazon.com/cloudsearch/), [Elasticsearch](https://www.elastic.co/products/elasticsearch), [Apache Solr](http://lucene.apache.org/solr/) etc. instead.
 
-But in some cases this functionality may be enough (suggest hash tags for example). And it is pretty fast and scalable.
+But in some cases this functionality may be enough (suggesting hash tags for example). And it is pretty fast and scalable.

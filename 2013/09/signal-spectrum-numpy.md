@@ -26,7 +26,7 @@ if __name__ == '__main__':
 
 ![Original signal](signal_1.png)
 
-It is necessary to remove constant component (upper area of the function equal to bottom area):
+It is necessary to remove the constant component (the upper area of the function is equal to the bottom area):
 
 ```python
 min_val = max_val = SIGNAL[0]

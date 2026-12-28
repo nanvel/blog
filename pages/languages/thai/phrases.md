@@ -43,23 +43,23 @@ Khun ma chak nai khap? - Where are you from?
 Khun chee (chee-len - nickname) arrai khap? - What is your name?
 Khun areyou thao rai? - How old are you?
 Khun thannan arrai khap? - What is your profession?
-Phut cha cha dai mai khap - please repeat slower.
-Phut mai khap - please repeat again.
+Phut cha cha dai mai khap - please repeat more slowly.
+Phut mai khap - please repeat.
 Kor tot khap - I am sorry.
 Khrap - got it.
 Kop khun mak khap - Thank you very much.
 
-Kin mai khap - are you hangry?
+Kin mai khap - are you hungry?
 Dim mai khap - are you thirsty?
 
 Mai khap - no.
 Dai khrap - agree.
-Mai dai khrap - not agree.
+Mai dai khrap - disagree.
 Mai au khrap - I don't want.
 
 Phom mai ruu - I don't know.
 Phom mai kochai - I don't understand.
-Pa sa Thai riet arrai khap? - How you call this in Thai?
+Pa sa Thai riet arrai khap? - What do you call this in Thai?
 
 Phut neet noi - I speak Thai a little bit.
 
@@ -77,12 +77,12 @@ Kop khun khap. - Thank you.
 
 ## Sorry
 
-Kor Thod na khrap - sorry / excusme
+Kor Thod na khrap - sorry / excuse me
 
 ## Relatives
 
 Luk chai - son.
-Luk sou - doter.
+Luk sou - daughter.
 
 ## Distance
 
@@ -112,7 +112,7 @@ Pand - expensive
 Too[k] - cheap
 Lot rakaa, noi dai mae khrap? - Pls, reduce the price.
 Lot noi, dai mai khrap? - Pls, reduce the price.
-Too[k] noi dai mai - Pls make cheaper.
+Too[k] noi dai mai - Pls, make it cheaper.
 
 ## To go somewhere
 
@@ -128,5 +128,5 @@ Pii Mai - new year (Pii - year)
 Mai dee - not good
 Mai koi dee - not so good
 Dee khиn neet noi - better than before
-Yee lon - gtetting worse (down)
+Yee lon - getting worse (down)
 Mai dee khиn - not better

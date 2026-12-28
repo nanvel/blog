@@ -4,7 +4,7 @@ created: 2013-07-06T00:00
 place: Starobilsk, Ukraine
 ---
 
-# Play icon using pure css
+# A play icon using pure css
 
 ![Play icon using pure css](play_icon.png)
 

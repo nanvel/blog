@@ -4,9 +4,9 @@ created: 2014-04-05T00:00
 place: Starobilsk, Ukraine
 ---
 
-# [bash] Copy user from one htpasswd file to another
+# [bash] Copy a user from one htpasswd file to another
 
-Let's imagine: we have two sites on one host, access to both is restricted, used basic HTTP authentication where passwords are stored in htpasswd file. One user already registered on one site and we want to add him to another one and leave the same username and password.
+Let's imagine: we have two sites on one host, and access to both is restricted using basic HTTP authentication where passwords are stored in an htpasswd file. One user is already registered on one site, and we want to add them to another one and keep the same username and password.
 
 ```bash
 #! /bin/sh
@@ -48,7 +48,7 @@ exit $?
 
 ## Usage example
 
-Create two htpasswd files and add few users:
+Create two htpasswd files and add a few users:
 ```bash
 nanvel$ /usr/sbin/htpasswd -b -c .htpasswd1 izumi izumipass
 Adding password for user izumi

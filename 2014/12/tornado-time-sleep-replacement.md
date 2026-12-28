@@ -4,9 +4,9 @@ created: 2014-12-06T16:02
 place: Kyiv, Ukraine
 ---
 
-# Tornado time.sleep() replacement
+# A Tornado time.sleep() replacement
 
-Just decide to check is it works as I consider.
+I just decided to check whether it works as I think.
 
 ```python
 import datetime

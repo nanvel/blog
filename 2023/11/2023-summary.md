@@ -21,7 +21,7 @@ Visited Pai.
 
 Discovered a knee issue, healing.
 
-Back to gym: PT + group classes + yoga at WeFitness.
+Back to the gym: PT + group classes + yoga at WeFitness.
 
 ## Work
 
@@ -41,6 +41,6 @@ Wake up at 7am.
 
 Introduce myself to more people, be visible.
 
-Excercise more, fix posture.
+Exercise more, fix posture.
 
-Run [Mt. Fuji marathon](https://mtfujimarathon.com/english/)
+Run the [Mt. Fuji marathon](https://mtfujimarathon.com/english/)

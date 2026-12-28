@@ -6,7 +6,7 @@ place: Starobilsk, Ukraine
 
 # [Django] Logging to syslog
 
-By default, Django has following logging configuration:
+By default, Django has the following logging configuration:
 ```python
 LOGGING = {
     'version': 1,
@@ -33,7 +33,7 @@ LOGGING = {
 }
 ```
 
-If I want to use custom logger like this:
+If I want to use a custom logger like this:
 ```python
 import logging
 
@@ -42,7 +42,7 @@ my_logger = logging.getLogger('myapp.mylogger')
 my_logger.info('Hi!')
 ```
 
-I have to add the logger to LOGGING dict:
+I have to add the logger to the LOGGING dict:
 ```python
 'loggers': {
     'django.request': {

@@ -40,7 +40,7 @@ Kor Kwaai group
 ค - Kor Kwaai (low tone) - water buffalo
 [ฅ - Kor Kon (low tone)] - person
 ฒ - Thor Phoo Thao (low tone) - elder
-ด - Dor Deg (middle tone) - chield
+ด - Dor Deg (middle tone) - child
 ต - Tor Tao (middle) - turtle
 ศ - Sor Saa Laa (rising tone) - pavilion
 
@@ -161,7 +161,7 @@ Sounds with a consonant:
 กี - long gi
 กู - long gu
 กื - long gи
-เกะ - shor ge
+เกะ - short ge
 เเกะ - short gae
 โกะ - short go
 เก　- long ge

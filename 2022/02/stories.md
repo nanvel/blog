@@ -13,9 +13,9 @@ place: Bangkok, Thailand
 
 There is a notion that machines are replacing people.
 I think that it is us, software engineers, who are replacing people with machines.
-There is a threat though, once machines will become sophisticated enough, they may replace us.
-So let's be careful, write good code, with little bugs, more tests, give it correct privileges,
-and give no change to machines to raise. Let's stay lords of machines and not the other way around. Cheers.
+There is a threat though: once machines become sophisticated enough, they may replace us.
+So let's be careful, write good code, with few bugs, more tests, give it the correct privileges,
+and give machines no chance to rise. Let's stay lords of machines and not the other way around. Cheers.
 
 ## Running shoes
 

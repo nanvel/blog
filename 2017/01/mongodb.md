@@ -31,7 +31,7 @@ fb.my_collection.insert_one({
 
 ### Collection
 
-Collections are analogous to tables (but does not require its documents to have the same schema).
+Collections are analogous to tables (but do not require their documents to have the same schema).
 
 ### Database
 

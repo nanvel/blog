@@ -4,7 +4,7 @@ created: 2013-06-13T00:00
 place: Starobilsk, Ukraine
 ---
 
-# [Django] Trigger GA event on server side
+# [Django] Trigger a GA event on the server side
 
 ![Google analytics events](ga_events.png)
 
@@ -63,8 +63,8 @@ class UtilsTestCase(TestCase):
         TrackerMock.assert_called_once_with(mobile_analytics_code, site.domain)
 ```
 
-The beautiful thing here is that while no Google Analytics objects added, tracking will be disabled. So, events shouldn't trigger while testing app.
+The beautiful thing here is that while no Google Analytics objects are added, tracking will be disabled. So, events shouldn't trigger while testing the app.
 
-**4. add google analytics id to ```/admin/sites/site/1/``` (web property id, starts from ```UA-```)**
+**4. add the Google Analytics id to ```/admin/sites/site/1/``` (web property id, starts from ```UA-```)**
 
-**5. call ```ga_event('somecategory', 'someaction')``` when You need to trigger an event**
+**5. call ```ga_event('somecategory', 'someaction')``` when you need to trigger an event**

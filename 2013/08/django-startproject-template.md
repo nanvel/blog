@@ -6,7 +6,7 @@ place: Starobilsk, Ukraine
 
 # Django startproject template
 
-Django project template I use:
+The Django project template I use:
 ```text
 .
 ├── myproject
@@ -48,7 +48,7 @@ Django project template I use:
 └── requirements.txt
 ```
 
-It's tiring to change standard django project structure everytime when start new project, so I created my own project template:
+It's tiring to change the standard Django project structure every time I start a new project, so I created my own project template:
 
 [https://github.com/nanvel/django-project-template](https://github.com/nanvel/django-project-template)
 
@@ -59,11 +59,11 @@ django-admin.py startproject --template https://github.com/nanvel/django-project
 
 Differences from the original project template:
 
-- splitted settings
-- apps directory
+- split settings
+- an apps directory
 - Makefile
-- default base.html, templates directory
-- default configurations for database and media paths
+- default base.html, a templates directory
+- default configurations for the database and media paths
 - error pages
 - south included by default
 - requirements.txt

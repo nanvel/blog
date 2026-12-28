@@ -18,7 +18,7 @@ Places:
 - [Phuket Aquarium](https://www.google.com.au/maps/place/7.803764,98.407541/@7.803764,98.407541,16z)
 - [Ton Ao-Yon Waterfall](https://www.google.com.au/maps/place/7.821361,98.389678/@7.821361,98.389678,16z)
 - [Cafe Cantary](https://www.google.com.au/maps/place/7.805178,98.406075/@7.805178,98.406075,16z)
-- [Friday local market](https://www.google.com.au/maps/place/7.824369,98.399917/@7.824369,98.399917,16z) (work hours: ~4PM-6PM)
+- [Friday local market](https://www.google.com.au/maps/place/7.824369,98.399917/@7.824369,98.399917,16z) (working hours: ~4PM-6PM)
 - [Laundry](https://www.google.com.au/maps/place/7.824447,98.400348/@7.824447,98.400348,16z)
 - [7/11](https://www.google.com.au/maps/place/7.822286,98.400376/@7.822286,98.400376,16z)
 - [Family Mart](https://www.google.com.au/maps/place/7.809939,98.402081/@7.809939,98.402081,16z)

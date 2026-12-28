@@ -18,9 +18,9 @@ My question on StackOverflow: [Get my friends activities using redis (redis JOIN
 
 [Facebook’s Instagram: Making the Switch to Cassandra from Redis, a 75% ‘Insta’ Savings](http://www.planetcassandra.org/blog/interview/facebooks-instagram-making-the-switch-to-cassandra-from-redis-a-75-insta-savings/)
 
-## Fanout-On-Write approach
+## The Fanout-On-Write approach
 
-Minimize read costs is they significantly outweight writes.
+Minimize read costs if they significantly outweigh writes.
 
 ## Queues
 

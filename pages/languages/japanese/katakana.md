@@ -8,7 +8,7 @@ created: 2016-07-10T20:35
 /a/ - ア (underground)
 /i/ - イ (i)
 /u/ - ウ (cyrillic u - у)
-/e/ - エ (i have an extra bone)
+/e/ - エ (I have an extra bone)
 /o/ - オ
 
 /ka/ - カ (similar to か) [ガ]
@@ -25,7 +25,7 @@ created: 2016-07-10T20:35
 
 /ta/ - タ [ダ] (titanic is sinking)
 /ti/ (/chi/) - チ [ヂ]
-/tu/ (/tsu/) - ツ [ヅ] (i have three peanuts)
+/tu/ (/tsu/) - ツ [ヅ] (I have three peanuts)
 /te/ - テ [デ] (a cat's tail)
 /to/ - ト (tomahawk) [ド]
 
@@ -71,9 +71,9 @@ h -> p: ハ /ha/ -> パ /pa/
 
 u -> vu: ウ /u/ -> ヴ /vu/
 
-?ャ ads /ja/ or /a/: キ /ki/ -> キャ /kya/
-?ュ ads /yu/ or /u/: キ /ki/ -> キュ /kyu/
-?ョ ads /yo/ or /o/: キ /ki/ -> キョ /kyo/
+?ャ adds /ja/ or /a/: キ /ki/ -> キャ /kya/
+?ュ adds /yu/ or /u/: キ /ki/ -> キュ /kyu/
+?ョ adds /yo/ or /o/: キ /ki/ -> キョ /kyo/
 
 ## Links
 

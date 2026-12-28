@@ -4,9 +4,9 @@ created: 2014-03-24T00:00
 place: Starobilsk, Ukraine
 ---
 
-# Three ways to change widget in Django ModelForm
+# Three ways to change a widget in a Django ModelForm
 
-The problem: replace TextInput with Textarea.
+The problem: replace a TextInput with a Textarea.
 
 ```models.py```:
 ```python
@@ -34,9 +34,9 @@ class MyForm(forms.ModelForm):
         model = MyModel
 ```
 
-This is the worst one. Why? Help text specified in the model field will be not visible in form.
+This is the worst one. Why? The help text specified in the model field will not be visible in the form.
 
-Better way:
+A better way:
 ```python
 from django import forms
 
@@ -53,7 +53,7 @@ class MyForm(forms.ModelForm):
         self.fields['description'].widget = forms.Textarea
 ```
 
-And the best:
+And the best one:
 ```python
 from django import forms
 

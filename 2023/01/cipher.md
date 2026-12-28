@@ -13,9 +13,9 @@ place: Bangkok, Thailand
 
 [Documentation](https://cipher.nanvel.com/)
 
-A trading strategy backtesting framework with focus on position adjustment and brackets.
+A trading strategy backtesting framework with a focus on position adjustment and brackets.
 
-It shapes domain models to be more suitable for backtesting. Instead of creating a market order and then position adjustments, the order (transaction) is a side effect of the position change. Limit orders are created and applied (transactions) once the price riches the brackets (stop loss or take profit).
+It shapes domain models to be more suitable for backtesting. Instead of creating a market order and then position adjustments, the order (transaction) is a side effect of the position change. Limit orders are created and applied (transactions) once the price reaches the brackets (stop loss or take profit).
 
 ## Backtest.sh
 

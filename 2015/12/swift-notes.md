@@ -56,7 +56,7 @@ $R1: Int = 1
 
 Perhaps the most powerful use of tuples is the ability to return multiple values from a function.
 
-#### Named tuple
+#### Named tuples
 
 ```bash
   1> let a = (name: "Name", number: 1)
@@ -75,7 +75,7 @@ $R1: String = "Name"
 
 ### Array
 
-Array is an ordered list.
+An array is an ordered list.
 
 ```bash
   1> var a = ["One", "Two", "Three"]
@@ -101,7 +101,7 @@ a: [String] = 0 values
 b: [Int] = 0 values
 ```
 
-Default value for array:
+Default value for an array:
 ```bash
   1> var a = [Int](count: 5, repeatedValue: 10)
 a: [Int] = 5 values {
@@ -238,15 +238,15 @@ Methods:
 - remove
 - contains
 - sort
-- interset (creates a new set with only the values common to both sets)
+- intersect (creates a new set with only the values common to both sets)
 - exclusiveOr (creates a new set with values in either set, but not both)
 - union (creates a new set with all of the values in both sets)
 - subtract (creates a new set with values not in the specified set)
 - == (equal)
-- isSubsetOf (returns true whether all of the values of a set are contained in the specified set)
-- isSupersetOf (returns true whether a set contains all of the values in a specified set)
-- isStrictSubsetOf/isStrictSupersetOf (returns true if set is a subset or superset but not equal to)
-- isDisjointWith (returns true if both sets have any values in common)
+- isSubsetOf (returns true if all of the values of a set are contained in the specified set)
+- isSupersetOf (returns true if a set contains all of the values in a specified set)
+- isStrictSubsetOf/isStrictSupersetOf (returns true if a set is a subset or superset but not equal to)
+- isDisjointWith (returns true if both sets have no values in common)
 
 ### Dictionary
 
@@ -264,7 +264,7 @@ $R0: [String : Int] = 1 key/value pair {
 }
 ```
 
-Currently only String, Int, Double and Bool data types are suitable for use as keys within s Swift dictionary.
+Currently only String, Int, Double and Bool data types are suitable for use as keys within a Swift dictionary.
 
 Available methods and properties:
 
@@ -274,7 +274,7 @@ Available methods and properties:
 
 ### Function
 
-Function is a first-class type.
+A function is a first-class type.
 
 ```bash
   1> func mySum(arg1: Int, arg2: Int) -> Int {
@@ -287,11 +287,11 @@ $R1: Int = 3
 !!! attention "Swift 3"
     All labels are required.
 
-    You can't write anymore: ```mySum(1, arg2: 2)```
+    You can't write ```mySum(1, arg2: 2)``` anymore
 
 #### Function usage
 
-Function parameters are constants by default. But it is possible to make them variable:
+Function parameters are constants by default. But it is possible to make them variables:
 ```bash
   1> func testVarArg(var s: String) -> String {
   2.   s += " test"
@@ -305,7 +305,7 @@ $R0: String = "Word test"
 $R1: String = "Word"
 ```
 
-Allow to modify parameter value (modification in-place):
+Allow modifying a parameter value (modification in-place):
 ```bash
   1> func testVarArg(inout s: String) {
   2.   s += " test"
@@ -317,7 +317,7 @@ i: String = "Word"
 $R0: String = "Word test"
 ```
 
-Variable number or arguments:
+Variable number of arguments:
 ```bash
   1> func sumOf(numbers: Int...) -> Int {
   2.   var s = 0
@@ -411,7 +411,7 @@ It is possible to use string or floating-point numbers as the raw type of an enu
 $R0: String = "one"
 ```
 
-Once enum type is known, you can use a shorter dot syntax:
+Once the enum type is known, you can use a shorter dot syntax:
 ```bash
   1> enum Number {
   2.   case One
@@ -424,7 +424,7 @@ number: Number = One
 $R0: Number = Two
 ```
 
-You can use shorter dot syntax also in switch statement:
+You can also use the shorter dot syntax in a switch statement:
 ```bash
   1> enum Number {
   2.   case One
@@ -502,7 +502,7 @@ resolution: Resolution = {
 
 #### Mutating methods
 
-Structure are value type, so its properties are immutable by default. However, if you need to modify the property of your structure or enumeration within a particular method, you can opt in to mutating behavior for that method.
+Structures are value types, so their properties are immutable by default. However, if you need to modify the property of your structure or enumeration within a particular method, you can opt in to mutating behavior for that method.
 
 ```bash
   1> struct Resolution {
@@ -556,7 +556,7 @@ Fail
 
 ### Class
 
-Unlike other programming languages, Swift does not required you to create separate interface and implementation files for custom classes and structures.
+Unlike other programming languages, Swift does not require you to create separate interface and implementation files for custom classes and structures.
 
 ```bash
   1> class Point {
@@ -660,7 +660,7 @@ repl.swift:2:7: note: stored property 'a' without initial value prevents synthes
   6. }
   7.
 ```
-If your custom type has a stored property that is logically allowed to have "no value" - declare the property with an optional type. Properties with of optional type are automatically initialized with value of nil.
+If your custom type has a stored property that is logically allowed to have "no value", declare the property with an optional type. Properties of optional type are automatically initialized with a value of nil.
 
 Alternative initializers and initializers without external names:
 ```bash
@@ -690,7 +690,7 @@ testInit2: TestInit = {
 
 #### Designated and convenience initializers
 
-Designated initializers are default.
+Designated initializers are the default.
 
 A designated initializer must call a designated initializer from its immediate superclass.
 
@@ -753,7 +753,7 @@ namedPoint: NamedPoint = {
 
 Any class that does not inherit from another class is known as a base class.
 
-Override methods:
+Overriding methods:
 ```bash
   1> class Point {
   2.   var x = 0
@@ -779,7 +779,7 @@ point: LongNamePoint = {
 Long name of (0, 0).
 ```
 
-Using ```super``` keyword:
+Using the ```super``` keyword:
 ```
   1> class Name {
   2.   var fname = "Ryuko"
@@ -811,7 +811,7 @@ $R0: String = "Ryuko Matoi"
 $R1: String = "This is long name of Ryuko Matoi"
 ```
 
-You can prevent a method, property, pr subscript from being overridden by marking it as final:
+You can prevent a method, property, or subscript from being overridden by marking it as final:
 ```bash
   1> class Name {
   2.   var fname = "Ryuko"
@@ -888,7 +888,7 @@ resolution3: Resolution = {
 $R2: Bool = true
 ```
 
-```Identical to``` (```===```) vs ```Equal to``` (```==```): ```Identical to``` means that two constants or variables of class type refer to exactly the same class instance, ```Equal to``` means that they are considered equal or equivalent in value.
+```Identical to``` (```===```) vs ```Equal to``` (```==```): ```Identical to``` means that two constants or variables of class type refer to exactly the same class instance; ```Equal to``` means that they are considered equal or equivalent in value.
 
 #### Lazy properties
 
@@ -919,7 +919,7 @@ $R0: AnotherCls = {}
 
 #### Computed properties
 
-Classes, structures and anumerations can define computed properties, which do not actually store a value, they provide a getter and an optional setter instead.
+Classes, structures and enumerations can define computed properties, which do not actually store a value; they provide a getter and an optional setter instead.
 
 ```bash
   1> class Resolution {
@@ -943,13 +943,13 @@ $R1: String = "Resolution: 1000:480"
 
 If a computed property's setter does not define a name for the new value to be set, a default name of newValue is used.
 
-A computer property with a getter but no setter known as a read-only computed property.
+A computed property with a getter but no setter is known as a read-only computed property.
 
 #### Property observers
 
-Property observers observe and respond to chnges in a property's value.
+Property observers observe and respond to changes in a property's value.
 
-It is possible to specify name for changed parameter value, default names are newValue and oldValue.
+It is possible to specify a name for the changed parameter value; the default names are newValue and oldValue.
 
 ```bash
   1> class Resolution {
@@ -974,7 +974,7 @@ Old value: 640
 
 #### Type properties
 
-Belongs to type, not instance.
+Belong to the type, not the instance.
 
 ```bash
   1> class Resolution {
@@ -1010,16 +1010,16 @@ Static method.
 
 #### Declaration modifiers
 
-Declaration modifiers are keywords context-sensitive keywords that modify the behavior or meaning of a declaration.
+Declaration modifiers are context-sensitive keywords that modify the behavior or meaning of a declaration.
 
 Available modifiers:
 
 - dynamic - Apply this modifier to any member of a class that can be represented by Objective-C
-- final - Apply this modifier to a class or to a property, method, os subscript member of a class. It's applied to a class to indicate that the class can't be subclassed. It's applied to a property, method, or subscript of a class to indicate that a class member can't be overridden in any subclass
+- final - Apply this modifier to a class or to a property, method, or subscript member of a class. It's applied to a class to indicate that the class can't be subclassed. It's applied to a property, method, or subscript of a class to indicate that a class member can't be overridden in any subclass
 - lazy - Apply this modifier to a stored variable property of a class or structure to indicate that the property's initial value is calculated and stored at most once, when the property is first accessed
 - optional - Apply this modifier to a protocol's property, method, or subscript members to indicate that a conforming type isn't required to implement those members
-- required - Apply this modifier to designated or convenience initializer of a class to indicate that every subclass must implement that initializer
-- weak - The weak modifier is applied to a variable or a stored variable property to indicate that variable or property has a week reference to the object stored as its value
+- required - Apply this modifier to a designated or convenience initializer of a class to indicate that every subclass must implement that initializer
+- weak - The weak modifier is applied to a variable or a stored variable property to indicate that the variable or property has a weak reference to the object stored as its value
 
 ### Integer
 
@@ -1110,9 +1110,9 @@ Commonly used special characters:
 - ```\\``` - Backslash
 - ```\"``` - Double quote
 - ```\'``` - Single quote
-- ```\u{nn}``` - Single by Unicode scalar
-- ```\u{nnnn}``` - Double byte Unicode scalar
-- ```\u{nnnnnnnn}``` - Four byte Unicode scalar
+- ```\u{nn}``` - Single byte Unicode scalar
+- ```\u{nnnn}``` - Double-byte Unicode scalar
+- ```\u{nnnnnnnn}``` - Four-byte Unicode scalar
 
 #### Unicode
 
@@ -1158,7 +1158,7 @@ $R2: Bool = false
 
 ### nil
 
-Special value allows to set an optional variable to a valueless state:
+A special value that allows setting an optional variable to a valueless state:
 ```bash
   1> var i: Int? = 10
 i: Int? = 10
@@ -1201,7 +1201,7 @@ one: Int = 1
 two: Int = 2
 ```
 
-Using unicode and reserved words as variable name:
+Using unicode and reserved words as variable names:
 ```bash
   1> let сім = 7
 сім: Int = 7
@@ -1213,7 +1213,7 @@ for: Int = 1
 
 Swift is a [type safe](#type-safe) programming language.
 
-There are two ways in which the the type may be identified:
+There are two ways in which the type may be identified:
 
 - type annotation at the point of constant or variable declaration
 - type inference - the compiler looks to see what type of value is being assigned at the point that it is initialized and uses that as the type
@@ -1268,7 +1268,7 @@ $R0: Bool = true
 $R1: Bool = false
 ```
 
-There are two forms for downcasting operator: the conditional form (```as?``` - returns an optional value of the type you are trying to downcast) and the forced (```as!``` - attempts to downcast and force-unwraps the result).
+There are two forms of the downcasting operator: the conditional form (```as?``` - returns an optional value of the type you are trying to downcast) and the forced (```as!``` - attempts to downcast and force-unwraps the result).
 ```bash
   1> class Animal {}
   2> class Cat: Animal {}
@@ -1307,7 +1307,7 @@ a: MyInt = 10
 
 The purpose of the optional type is to provide a safe and consistent approach to handling situations where a variable or constant may not have any value assigned to it.
 
-To mark the value as optional - add question mark (?) after the type of a value.
+To mark the value as optional, add a question mark (?) after the type of a value.
 
 ```bash
   1> var optionalString: String?
@@ -1323,7 +1323,7 @@ optionalString: String? = nil
 Value
 ```
 
-Same using ```== nil``` check:
+The same using the ```== nil``` check:
 ```bash
   1> var optionalString: String?
 optionalString: String? = nil
@@ -1339,7 +1339,7 @@ Value
 
 If an optional has a value assigned to it, that value is said to be "wrapped" within the optional. That's why we use "!" to force unwrap the value.
 
-Use default value:
+Use a default value:
 ```bash
   1> var optionalString: String?
 optionalString: String? = nil
@@ -1370,11 +1370,11 @@ $R0: Range<Int> = 1..<5
 $R1: Range<Int> = 1..<4
 ```
 
-In "```1..<10```" "```..<```" - half-closed range operator.
+"```1..<10```": "```..<```" is a half-closed range operator.
 
 ### Generic
 
-Generic code enables you to write reusable functions and type that can work with any type.
+Generic code enables you to write reusable functions and types that can work with any type.
 
 ```bash
   1> func doublePrint<T>(a: T) { 
@@ -1479,7 +1479,7 @@ extension SomeType: SomeProtocol, AnotherProtocol {
 }
 ```
 
-Extension works with native types:
+Extensions work with native types:
 ```bash
   1> extension Int { 
   2.   func say(fraze: String) {
@@ -1522,7 +1522,7 @@ repl.swift:2:7: note: protocol requires property 'setableVariable' with type 'St
 
 Comments can include Markdown syntax to add rich text and embedded images that display in Xcode’s Quick Help.
 
-One line comment (two forward-slashes):
+One line comment (two forward slashes):
 ```bash
 // comment cotent
 ```
@@ -1532,7 +1532,7 @@ Multiline comment:
 /* multiple line
 comment */
 ```
-Multiline comments can be nested (allows to comment large blocks of code even if them already contain comments).
+Multiline comments can be nested (which allows commenting out large blocks of code even if they already contain comments).
 
 ### Std output
 
@@ -1577,7 +1577,7 @@ $R0: String = "Test"
 
 #### If statement
 
-In a ```if``` statement, the conditional must be a Boolean expression.
+In an ```if``` statement, the conditional must be a Boolean expression.
 
 ```bash
   1> if true { 
@@ -1620,7 +1620,7 @@ It lets you write the code that's typically executed without wrapping it in an `
 
 #### Switch statement
 
-Considers a value and compares it against several posible matching patterns. It then executes an appropriate block of code, based on the first pattern that matches successfully.
+Considers a value and compares it against several possible matching patterns. It then executes an appropriate block of code, based on the first pattern that matches successfully.
 
 ```bash
   1> func check(i: Int) { 
@@ -1710,7 +1710,7 @@ point: (Int, Int) = {
 10, 2
 ```
 
-Break causes the switch statement to end it's execution immediately, and to transfer controlto the first line after the switch statement's closing brace:
+Break causes the switch statement to end its execution immediately, and to transfer control to the first line after the switch statement's closing brace:
 ```bash
   1> let i = 1
 i: Int = 1
@@ -1741,7 +1741,7 @@ Using ```fallthrough```:
 Between 1..100
 ```
 
-Use break in empty default:
+Use break in an empty default:
 ```bash
   1> var i = 10
 i: Int = 10
@@ -1773,7 +1773,7 @@ Two
 
 #### for loop
 
-Classic c++ like for loop:
+A classic C++-like for loop:
 ```bash
   1> for var i=0; i<3; i++ {
   2.   print(i) 
@@ -1871,7 +1871,7 @@ $E0: MyError = {
 }
 ```
 
-Functions must be marked with throws to be able to propagate an error:
+Functions must be marked with ```throws``` to be able to propagate an error:
 ```bash
   1> enum MyError: ErrorType { 
   2.   case Bad 
@@ -1930,7 +1930,7 @@ If you mark a throwing call with ```try!```, you are promising the compiler that
 fatal error: 'try!' expression unexpectedly raised an error: MyError.Bad: file /Library/Caches/com.apple.xbs/Sources/swiftlang/swiftlang-700.1.101.15/src/swift/stdlib/public/core/ErrorType.swift, line 50
 ```
 
-Converting errors to Optional Values:
+Converting errors to optional values:
 ```bash
 // If an error is thrown while evaluating the try? expression, the value of the expression is nil.
   1> class MyError: ErrorType {} 
@@ -1946,9 +1946,9 @@ i: Int? = nil
 $R0: Int? = nil
 ```
 
-#### A deffer statement
+#### A defer statement
 
-You use a defer statement to execute a set of statements just before code execution leaves the current block. Performs regardless of how execution leaves the current block of code: error, return or break.
+You use a defer statement to execute a set of statements just before code execution leaves the current block. It is executed regardless of how execution leaves the current block of code: error, return or break.
 
 ```bash
   1> class MyError: ErrorType {}
@@ -1985,7 +1985,7 @@ Swift provides three different access levels for entities within your code:
 - Internal access enables entities to be used within any source file from their defining module, but not in any source file outside of that module. You typically use internal access when defining an app's or a framework's internal structure (default)
 - Private access restricts the use of an entity to its own defining source file. Use private access to hide the implementation details of a specific piece of functionality
 
-Guiding principle of access levels: No entity can be defined in terms of another entity that has lower (more restrictive) access level.
+Guiding principle of access levels: No entity can be defined in terms of another entity that has a lower (more restrictive) access level.
 
 ```bash
 public class SomePublicClass {}
@@ -2109,7 +2109,7 @@ a = "1"
 
 ### Type annotation
 
-Providing type explicitly:
+Providing the type explicitly:
 ```bash
   1> let one: Double = 1
 one: Double = 1
@@ -2117,15 +2117,15 @@ one: Double = 1
 
 ### A value type
 
-A ```value type``` is a type whose value is copied when it is assigned to variable or constant, or when it is passed to a function.
+A ```value type``` is a type whose value is copied when it is assigned to a variable or constant, or when it is passed to a function.
 
-Structures and enumerations are value type, classes are reference types.
+Structures and enumerations are value types, classes are reference types.
 
 ### Unary/Binary/Ternary operators
 
-**Unary** operator operate on a single target (```!a```).
-**Binary** operator operate on two targets (```a + b```).
-**Ternary** operator operate on three targets (```a ? b : c```).
+**Unary** operators operate on a single target (```!a```).
+**Binary** operators operate on two targets (```a + b```).
+**Ternary** operators operate on three targets (```a ? b : c```).
 
 ### A module
 
@@ -2133,17 +2133,17 @@ A module is a single unit of code distribution - a framework or application that
 
 ### String interpolation
 
-A concept allows to construct string using combination of strings, variables, constants, expressions, and functions calls.
+A concept that allows constructing a string using a combination of strings, variables, constants, expressions, and function calls.
 
 ### Type safe
 
-Type safe programming language means that once the data type of a variable has been identified, that variable cannot subsequently be used to store data of any other type without inducing a compilation error.
+A type-safe programming language means that once the data type of a variable has been identified, that variable cannot subsequently be used to store data of any other type without inducing a compilation error.
 
 ### Upcasting and downcasting
 
 There are two types of casting: upcasting and downcasting.
 Upcasting occurs when an object of a particular class is cast to one of its superclasses.
-Downcasting occurs when a conversion if made from one class to another where there is no guarantee that the cast can be made safely or that an invalid casting attempt will be caught by the compiler.
+Downcasting occurs when a conversion is made from one class to another where there is no guarantee that the cast can be made safely or that an invalid casting attempt will be caught by the compiler.
 
 ### Parameter vs argument
 
@@ -2152,14 +2152,14 @@ At the point that the function is actually called and passed those values, howev
 
 ### Closure vs closure expression
 
-**Closure expression** is self-contained block of code, like function but without name.
+A **closure expression** is a self-contained block of code, like a function but without a name.
 A **closure** refers to the combination of a self-contained block of code and one or more variables that exist in the context surrounding that code block.
 
 ## Instruments
 
 ### REPL and Interactive Playground
 
-To open playground: ```Xcode -> File -> New -> Playground ...```.
+To open a playground: ```Xcode -> File -> New -> Playground ...```.
 
 REPL stands for **R**ead **E**val **P**rint **L**oop.
 

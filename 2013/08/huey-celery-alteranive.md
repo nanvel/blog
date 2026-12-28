@@ -10,10 +10,10 @@ Documentation: [http://huey.readthedocs.org/en/latest/index.html](http://huey.re
 
 GitHub: [https://github.com/coleifer/huey](https://github.com/coleifer/huey)
 
-I am going to show a simple example of huey usage in django project.
-The problem that huey should solve in this example - handle some hard tasks that should be done when user navigate to particular url.
-The 'hard task' in example would be ```time.sleep(10)``` :).
-To make sure that task was successfully done, we will calculate ```datetime.now() + 1 day``` and save result to file.
+I am going to show a simple example of using huey in a Django project.
+The problem that huey should solve in this example is handling some hard tasks that should be done when a user navigates to a particular url.
+The 'hard task' in the example will be ```time.sleep(10)``` :).
+To make sure that the task completed successfully, we will calculate ```datetime.now() + 1 day``` and save the result to a file.
 
 ## Installation and configuration
 
@@ -22,7 +22,7 @@ Huey is available on PyPI:
 pip install huey
 ```
 
-Also we'll need redis:
+We'll also need redis:
 ```bash
 pip install redis
 ```
@@ -47,7 +47,7 @@ HUEY = {
 }
 ```
 
-See more about huey settings in [it's documentation](http://huey.readthedocs.org/en/latest/django.html#huey-settings).
+See more about huey settings in [its documentation](http://huey.readthedocs.org/en/latest/django.html#huey-settings).
 
 ```myproject/apps/myapp/tasks.py```:
 ```python
@@ -139,11 +139,11 @@ Jul 28 22:15:26 nanvel-ws Starting periodic task scheduler thread
 Jul 28 22:15:43 nanvel-ws Executing <hueytest.testapp.tasks.queuecmd_hard_task object at 0x1c96250>
 ```
 
-If you'll open ```reverse('hardview')```, huew task should be created and file similar to ```myapp/time_20132807_142719.txt``` should be created.
+If you open ```reverse('hardview')```, a huey task should be created and a file similar to ```myapp/time_20132807_142719.txt``` should be created.
 
-## Running huey consumers on production
+## Running huey consumers in production
 
-Author advised us to use [supervisor](http://supervisord.org/): [https://github.com/coleifer/huey/issues/15](https://github.com/coleifer/huey/issues/15).
+The author advised us to use [supervisor](http://supervisord.org/): [https://github.com/coleifer/huey/issues/15](https://github.com/coleifer/huey/issues/15).
 
 > A well-behaved Unix daemon process is tricky to get right
 >
@@ -174,7 +174,7 @@ sudo update-rc.d supervisord defaults
 sudo service supervisord start
 ```
 
-Check is all ok:
+Check that everything is ok:
 ```bash
 sudo supervisorctl
 huey                             RUNNING    pid 31875, uptime 0:00:24
@@ -184,14 +184,14 @@ deploy   30451  2.1  0.5 520764 22836 ?        Sl   22:23   0:00 /home/deploy/en
 deploy   31248  0.0  0.0  13584   920 pts/4    S+   22:24   0:00 grep --color=auto huey
 ```
 
-Stopping process:
+Stopping the process:
 ```bash
 supervisor> stop huey
 huey: stopped
 supervisor> exit
 ```
 
-more commands:
+More commands:
 ```bash
 supervisor> help
 
@@ -201,13 +201,13 @@ add    clear  fg        open  quit    remove  restart   start   stop  update
 avail  exit   maintail  pid   reload  reread  shutdown  status  tail  version
 ```
 
-Huey has next useful features:
+Huey has the following useful features:
 
 - [Executing tasks in the future](http://huey.readthedocs.org/en/latest/getting-started.html#executing-tasks-in-the-future)
 - [Retrying tasks that fail](http://huey.readthedocs.org/en/latest/getting-started.html#retrying-tasks-that-fail)
 - [Executing tasks at regular intervals](http://huey.readthedocs.org/en/latest/getting-started.html#executing-tasks-at-regular-intervals)
 
-Read more in [documentation](http://huey.readthedocs.org/en/latest/index.html).
+Read more in the [documentation](http://huey.readthedocs.org/en/latest/index.html).
 
 Links:
 

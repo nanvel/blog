@@ -32,13 +32,13 @@ Instruments to solve:
 
 Checking what happens when increasing load:
 
-- increase load, keep the system resources unchanged, see how is the system performance affected
-- increase load, see how much resources you need to add to keep the system performance unchanged
+- increase load, keep the system resources unchanged, see how the system performance is affected
+- increase load, see how many resources you need to add to keep the system performance unchanged
 
 Describing performance:
 
 - throughput (number of records/requests we process per some period of time)
-- response time (the time between request was sent and response was received)
+- response time (the time between when a request was sent and the response was received)
 
 ## CPU
 
@@ -46,13 +46,13 @@ Many applications today are data-intensive. Raw CPU power is rarely a limiting f
 
 ## Queues
 
-Help to handle spikes, scale horizintally and make system more reliable.
+Help to handle spikes, scale horizontally and make the system more reliable.
 
 See [[2016/08/feeds|Feeds]].
 
 ## Big data?
 
-Big data - if amount of data or resources to process it is the current system limit.
+Big data - if the amount of data or resources to process it are the current system limit.
 
 Throughput:
 
@@ -67,18 +67,18 @@ Numbers:
 [High Scalability: Building bigger, faster, more reliable websites](http://highscalability.com/)
 [Data Pipeline Architect - Resources to help you with data planning and plumbing](http://datapipelinearchitect.com/articles/)
 [Why You Shouldn’t Build Your Own Data Pipeline](https://blog.stitchdata.com/why-you-shouldnt-build-your-own-data-pipeline-16c767fd8f46)
-[Spark talk on PyCon Ukraine 2017](https://www.youtube.com/watch?v=vieASGQ6FP0) by Taras Lehinevych
+[Spark talk at PyCon Ukraine 2017](https://www.youtube.com/watch?v=vieASGQ6FP0) by Taras Lehinevych
 
 ## Vocabulary
 
 ### Data-intensive applications
 
-Limiting factors are the amount of data, the complexity of data, the speed at which it is changing.
+Limiting factors are the amount of data, the complexity of the data, and the speed at which it is changing.
 
 ### Data warehouse
 
-Late 1980s and early 1990s there was a trend to use a separate database for analytics.
-Safe ti run queries those often harm performance of concurrently executing transactions in the main database if running there.
+In the late 1980s and early 1990s there was a trend to use a separate database for analytics.
+It is safe to run queries there that would often harm the performance of concurrently executing transactions in the main database if they were run there.
 
 There is also [Data Lake](https://aws.amazon.com/big-data/datalakes-and-analytics/what-is-a-data-lake/).
 
@@ -120,7 +120,7 @@ Over time, many different people will work on the system, and they should be abl
 
 Response time - what a client sees (includes network and queuing delays).
 
-Latency - is the time a request is waiting to be handled (during this period the request is latent).
+Latency - the time a request is waiting to be handled (during this period the request is latent).
 
 ### MapReduce
 
@@ -131,4 +131,4 @@ MapReduce is neither a declarative query language nor a fully imperative query A
 ## Links
 
 [High Scalability: Building bigger, faster, more reliable websites](http://highscalability.com/) by Todd Hoff
-[Apache Kafka talk on Pycon Ukraine 2017](https://www.youtube.com/watch?v=dKUQFLgtW24) by Taras Voinarovskyy
+[Apache Kafka talk at PyCon Ukraine 2017](https://www.youtube.com/watch?v=dKUQFLgtW24) by Taras Voinarovskyy

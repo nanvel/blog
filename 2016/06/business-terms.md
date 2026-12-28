@@ -15,7 +15,7 @@ place: Kyiv, Ukraine
 >
 > Roy Amara
 
-## An enterpreneur
+## An entrepreneur
 
 > An individual who can walk into chaos and create order, someone who can invent, connect, create and make thing happen.
 >
@@ -63,9 +63,9 @@ CEO of a startup:
 
 ## First principles thinking
 
-Find the most basic form of "thing", then build up from there.
+Find the most basic form of a "thing", then build up from there.
 
-According to [Innovative Thinking Methods](https://www.amazon.com/Innovation-Thinking-Methods-Modern-Entrepreneur-ebook/dp/B01D6VAIXI/) by Osama A. Hashmi
+According to [Innovative Thinking Methods](https://www.amazon.com/Innovation-Thinking-Methods-Modern-Entrepreneur-ebook/dp/B01D6VAIXI/) by Osama A. Hashmi.
 
 ## Management and Leadership
 
@@ -109,7 +109,7 @@ There are three characteristics that together make a startup business model trul
 - Your marginal costs must drop over time so that each additional dollar of revenue costs less than the previous dollar
 - Your scalability needs to be built into your business model, rather than relying on any special exogenous factors
 
-Startup comparatively to business (according to Dan Norris):
+A startup compared to a business (according to Dan Norris):
 
 - High impact potential
 - High levels of innovation

@@ -4,11 +4,11 @@ created: 2013-04-30T00:00
 place: Starobilsk, Ukraine
 ---
 
-# Crossbrowser skip to content link
+# Cross-browser skip to content link
 
 ![Skip to content link](skip_to_content.png)
 
-This js solves problem happens while implementing 'skip to content' feature in webkit (Issue 37721).
+This js solves a problem that happens while implementing a 'skip to content' feature in webkit (Issue 37721).
 
 ```js
 (function($, undefined) {

@@ -21,14 +21,14 @@ place: Bangkok, Thailand
 - `defaultdict`
 - `OrderedDict`
 - [`array`](https://docs.python.org/3/library/array.html) - limited to a single type
-- [heapq](https://docs.python.org/3/library/heapq.html) - maintains list sorted
-- [bisect](https://docs.python.org/3/library/bisect.html) - maintains list sorted
+- [heapq](https://docs.python.org/3/library/heapq.html) - maintains a heap-ordered list sorted
+- [bisect](https://docs.python.org/3/library/bisect.html) - maintains a list sorted
 - [ChainMap](https://docs.python.org/3/library/collections.html#collections.ChainMap) - combines dicts
 - [Counter](https://docs.python.org/3/library/collections.html#collections.Counter) - counting hashable objects
 
 ## enum
 
-Defines enumeration type.
+Defines an enumeration type.
 
 ## Regexp
 
@@ -48,7 +48,7 @@ Regular expression flags:
 - `MULTILINE`: multi-line
 - `DOTALL`: dot matches all
 - `VERBOSE`: verbose
-- `LOCALE`: locale dependent
+- `LOCALE`: locale-dependent
 - `DEBUG`: display debug information
 
 ## functools.singledispatch
@@ -97,7 +97,7 @@ islice(range(100), 0, 100, 10)  # 0, 10, 20, ...
 
 ## itertools.dropwhile, itertools.takewhile
 
-dropwhile: after the condition is False for the first time - all remaining are returned.
+dropwhile: after the condition is False for the first time, all remaining are returned.
 
 ```python
 from itertools import dropwhile
@@ -274,7 +274,7 @@ os.path.getsize(path)  # size in bytes
 
 ## pathlib
 
-System path as objects.
+System paths as objects.
 
 ```python
 import pathlib
@@ -332,7 +332,7 @@ Memory-map files.
 
 ## codecs
 
-`codecs` provide classes that manage the data encoding and decoding, so applications do not have to do that work.
+`codecs` provides classes that manage data encoding and decoding, so applications do not have to do that work.
 
 ```python
 with codecs.open(filename, mode='w', encoding=encoding) as f:
@@ -368,7 +368,7 @@ print(buffer.getvalue())
 
 ## pickle
 
-Objects that have non-pickable attributes can define `__getstate__()` and `__setstate__()` to return a subset of the state of the instance to be pickled.
+Objects that have non-picklable attributes can define `__getstate__()` and `__setstate__()` to return a subset of the state of the instance to be pickled.
 
 ## shelve
 
@@ -459,7 +459,7 @@ Quote:
 - QUOTE_ALL (quote all regardless of type)
 - QUOTE_MINIMAL (quote fields with special characters)
 
-Dialects: `csv.list_dialects()`: `excel`, `excel-tabs`, `unix`, can register new.
+Dialects: `csv.list_dialects()`: `excel`, `excel-tabs`, `unix`, new ones can be registered.
 
 DictReader and DictWriter.
 
@@ -539,7 +539,7 @@ Exit codes:
 
 ## threading
 
-To wait for a daemon thread has completed its work, use the `join()` method.
+To wait until a daemon thread has completed its work, use the `join()` method.
 
 `enumerate()` returns a list of active Thread instances:
 ```python
@@ -567,8 +567,8 @@ Single-thread, single-process approach in which parts of an application cooperat
 
 ## asyncio.Queue
 
-Not thread-safe, they are designed to be used specifically in async/await code.
-Size is always known, can use qsize method.
+They are not thread-safe; they are designed to be used specifically in async/await code.
+The size is always known; you can use the qsize method.
 
 ## selectors
 
@@ -578,9 +578,9 @@ Provides a high-level interface for watching multiple sockets simultaneously.
 
 Network communication.
 
-UDP - user datagram protocol. Provides unreliable delivery of individual messages. Is commonly used where the order is less important and multicasting.
+UDP - user datagram protocol. Provides unreliable delivery of individual messages. It is commonly used for multicasting and where the order is less important.
 
-TCP - transmission control protocol. Provides byte stream between the client and the server, ensuring message delivery of failure notification through timeout management, retransmission, and other features.
+TCP - transmission control protocol. Provides a byte stream between the client and the server, ensuring message delivery or failure notification through timeout management, retransmission, and other features.
 
 ## socketserver
 
@@ -596,7 +596,7 @@ Creating network servers.
 
 `http.cookies` - parse cookies.
 
-`urllib.parse.urldefrag` - parse, break url into components.
+`urllib.parse.urldefrag` - parse, break a url into components.
 
 ## base64
 
@@ -606,11 +606,11 @@ Encode binary data with ASCII.
 
 Universal Unique Identifiers as described in RFC-4122.
 
-Does not require a central registar and can guarantee uniqueness across space and time.
+Does not require a central registrar and can guarantee uniqueness across space and time.
 
 `uuid1()` - uses host MAC.
 
-`uuid3()` and `uuid5()` - name based values.
+`uuid3()` and `uuid5()` - name-based values.
 
 `uuid4()` - random values.
 
@@ -628,19 +628,19 @@ python3 -m json.tool example.json
 
 ## smtplib
 
-Comunicates with an email server to deliver a message.
+Communicates with an email server to deliver a message.
 
 `smtpd` - create a custom mail server.
 
-`imaplib` - uses IMAP protocol to manipulate messages.
+`imaplib` - uses the IMAP protocol to manipulate messages.
 
-`mailbox` - store and modify local messages archive.
+`mailbox` - store and modify a local message archive.
 
 ## Command-line application
 
 `argparse` - Interface for parsing and validating command-line arguments.
 
-`getopt` - low-level arguments processing.
+`getopt` - low-level argument processing.
 
 `getpass` - securely prompt the user for a password or other secret value.
 
@@ -650,15 +650,15 @@ Comunicates with an email server to deliver a message.
 
 `configparser` - manage application configuration files.
 
-`fileinput` - read from files, command-line filter framework.
+`fileinput` - read from files, a command-line filter framework.
 
-`atexit` - schedule function to call on program shutting down.
+`atexit` - schedule a function to call on program shutdown.
 
-`sched` - scheduler for triggering events and specific times in the future.
+`sched` - a scheduler for triggering events at specific times in the future.
 
 ## readline
 
-Interface for the GNU readline library (useful for command line completion).
+Interface for the GNU readline library (useful for command-line completion).
 
 ## Internationalization and localization
 
@@ -677,11 +677,11 @@ LANG_en_US LC_CTYPE=en_US LC_ALL=en_US python3 ...
 
 `profile`, `timeit` - measure the speed of a program.
 
-`tabnanny` - scanner that reports ambiguous use of indentation.
+`tabnanny` - a scanner that reports ambiguous use of indentation.
 
 ## unittest
 
-Based on XUnit framework design by Kent Beck and Erich Gamma.
+Based on the XUnit framework design by Kent Beck and Erich Gamma.
 
 Test classes and methods can be decorated with `skip()` to always skip the tests.
 `skipIf()` and `skipUnless()` - skip with conditions.
@@ -744,7 +744,7 @@ sys.stdin.read()
 
 ## Importlib
 
-Exposes the underlying implementation of the import mechanism used by the interpreter, can be used to import modules dynamically.
+Exposes the underlying implementation of the import mechanism used by the interpreter; can be used to import modules dynamically.
 
 ## Memory management and limits
 
@@ -774,7 +774,7 @@ def SomeExchange:
 exchange: ExchangeProtocol = SomeExchange()
 ```
 
-Types can be then checked with `mypy`.
+Types can then be checked with `mypy`.
 
 ## Tools
 

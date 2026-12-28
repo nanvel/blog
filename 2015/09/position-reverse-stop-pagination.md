@@ -8,23 +8,23 @@ place: Batumi, Georgia
 
 The problem:
 
-- offset/limit pagination is inefficient for non relational databases
-- in cursor pagination we unable to specify range of positions
-- we wanna use same pagination across whole project
+- offset/limit pagination is inefficient for non-relational databases
+- in cursor pagination, we are unable to specify a range of positions
+- we want to use the same pagination across the whole project
 
 The idea:
 
-- we can easily replace offset/limit pagination by cursor in the most of cases
-- for more complex queries we can use position/reverse/stop pagination
-- on the server side we will always work with position/reverse/stop pagination (it is easy to encode/decode cursor into position/reverse)
+- we can easily replace offset/limit pagination with a cursor in most cases
+- for more complex queries, we can use position/reverse/stop pagination
+- on the server side we will always work with position/reverse/stop pagination (it is easy to encode/decode a cursor into position/reverse)
 
 Vocabulary:
 
-- position - initial position (may be offset, timestamp, primary keys for DynamoDB and anything else determines database record position)
-- reverse - direction relatively to position (it is **absolute**. Means that it is not depends on current ordering. For example, if we use publish date as position and reverse == True, then ordering will be newer items first)
-- stop - stop position (optional. If specified - returns items up/down to stop position)
+- position - initial position (may be an offset, a timestamp, primary keys for DynamoDB or anything else that determines the database record position)
+- reverse - direction relative to the position (it is **absolute**, which means that it does not depend on the current ordering. For example, if we use the publish date as the position and reverse == True, then ordering will be newer items first)
+- stop - stop position (optional; if specified - returns items up/down to the stop position)
 - cursor - string, combines position and reverse
-- limit - max number of items in response
+- limit - max number of items in the response
 
 ![Position/reverse/stop pagination](pagination.png)
 

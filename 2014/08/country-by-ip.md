@@ -4,7 +4,7 @@ created: 2014-08-23T00:00
 place: Kyiv, Ukraine
 ---
 
-# Get country code/name by IP address
+# Get country code/name by an IP address
 
 Using tornado and [maxmind geoip2](http://dev.maxmind.com/geoip/geoip2/downloadable/) database:
 ```bash
@@ -12,7 +12,7 @@ pip install tornado
 pip install geoip2
 ```
 
-Use ```self.country``` to get client country code:
+Use ```self.country``` to get the client's country code:
 ```python
 import os.path
 

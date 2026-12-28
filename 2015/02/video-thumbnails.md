@@ -4,7 +4,7 @@ created: 2015-02-07T12:36
 place: Phuket, Thailand
 ---
 
-# Get youtube/vimeo/vevo/vine video thumbnail
+# Get a youtube/vimeo/vevo/vine video thumbnail
 
 ![Video thumbnails](thumbnails.png)
 

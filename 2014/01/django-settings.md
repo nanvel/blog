@@ -6,11 +6,11 @@ place: Phuket, Thailand
 
 # Django settings
 
-I saw a lot of times when newbies in Django have problems in editing Django settings. I hope this post will be useful for them. The post shows example of django settings I use.
+I have often seen Django newbies have problems editing Django settings. I hope this post will be useful for them. The post shows an example of the Django settings I use.
 
-First of all, I split settings into few files. Instead of settings.py we will have settings directory contains few settings files and ```__init__.py```.
+First of all, I split settings into a few files. Instead of settings.py, we will have a settings directory containing a few settings files and ```__init__.py```.
 
-Files tree:
+File tree:
 ```text
 - myproject
     - settings
@@ -199,15 +199,15 @@ STATICFILES_FINDERS = (
 )
 ```
 
-```MEDIA_URL``` - url where media files will be available (on production should be in sync with web server config).
+```MEDIA_URL``` - the url where media files will be available (in production it should be in sync with the web server config).
 
-```MEDIA_ROOT``` - path to directory where media files will be stored,
+```MEDIA_ROOT``` - the path to the directory where media files will be stored,
 
-```STATIC_URL``` - url where static files will be available (on production should be in sync with web server config).
+```STATIC_URL``` - the url where static files will be available (in production it should be in sync with the web server config).
 
-```STATIC_ROOT``` - path to directory static files will be copied to (on collectstatic management command call, not required while ```DEBUG == True```).
+```STATIC_ROOT``` - the path to the directory static files will be copied to (on a collectstatic management command call, not required while ```DEBUG == True```).
 
-To serve media files without real web server (while development), add next lines to project urls:
+To serve media files without a real web server (during development), add the following lines to the project urls:
 
 ```python
 from django.conf import settings

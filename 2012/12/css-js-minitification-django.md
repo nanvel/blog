@@ -11,10 +11,10 @@ place: Alchevs'k, Ukraine
 
 Not only minification:
 
-- pipeline creates unique names for script files like: ```/static/css/weblog.min.c79c5280748b.css```, so no need to change file ?version
-- it glues files, so it reduces files count
-- it makes templates simpler because of inclusions moved to settings file
-- it automatically converts less/sass to css while development
+- pipeline creates unique names for script files like: ```/static/css/weblog.min.c79c5280748b.css```, so there is no need to change the file ?version
+- it glues files, so it reduces the file count
+- it makes templates simpler because inclusions are moved to the settings file
+- it automatically converts less/sass to css during development
 
 5 steps to install and configure django-pipeline:
 
@@ -35,7 +35,7 @@ INSTALLED_APPS += ('pipeline',)
 STATICFILES_STORAGE = 'pipeline.storage.PipelineCachedStorage'
 ```
 
-For settings I use directory based module, very usefull practice:
+For settings, I use a directory-based module, a very useful practice:
 ```
 - project
     - settings
@@ -56,7 +56,7 @@ from .pipeline import *
 
 ## Step 2 (configure pipeline)
 
-As example, ```pipeline.py```:
+For example, ```pipeline.py```:
 ```python
 PIPELINE_CSS = {
     'bootstrap': {
@@ -129,9 +129,9 @@ PIPELINE_DISABLE_WRAPPER = True
 
 **! See UPD beneath.**
 
-Tested on Debian 6 and ubuntu 12.10.
+Tested on Debian 6 and Ubuntu 12.10.
 
-Install lessc (I use lessc wrote in ruby instead if java version):
+Install lessc (I use lessc written in ruby instead of the java version):
 ```bash
 sudo apt-get install rubygems1.8 ruby1.8-dev
 sudo gem install rubygems-update
@@ -150,9 +150,9 @@ Install yui-compressor:
 sudo apt-get install yui-compressor
 ```
 
-## Step 4 (is it works?)
+## Step 4 (does it work?)
 
-lessc wrote in ruby has some differences in command line parameters statement, so we have to implement compiler class for it and add this class to PIPELINE_COMPILERS:
+lessc written in ruby has some differences in command line parameters, so we have to implement a compiler class for it and add this class to PIPELINE_COMPILERS:
 ```python
 # project/apps/core/compilers.py
 from os.path import dirname
@@ -177,7 +177,7 @@ class RubyLesscCompiler(SubProcessCompiler):
         return self.execute_command(command, cwd=dirname(infile))
 ```
 
-Check paths to binaries are right:
+Check that the paths to the binaries are right:
 ```python
 PIPELINE_YUI_BINARY = '/usr/bin/yui-compressor'
 PIPELINE_LESS_BINARY = '/usr/local/bin/lessc'
@@ -185,17 +185,17 @@ PIPELINE_LESS_BINARY = '/usr/local/bin/lessc'
 
 and fix them or create symbolic links.
 
-To test all works fine, run:
+To test that everything works fine, run:
 ```
 manage.py collectstatic
 ```
 
-On every change in .less files will generated file with same name but with .css extension, so we don't need to use less.js.
-I don't think You need to have automatically generated css files under version control, so just add them to .gitignore.
+On every change in .less files, a file will be generated with the same name but with a .css extension, so we don't need to use less.js.
+I don't think you need to keep automatically generated css files under version control, so just add them to .gitignore.
 
 ## Step 5 (templates)
 
-Load ```compressed``` template tag module and add compressed_css and compressed_js to include css/js files to page:
+Load ```compressed``` template tag module and add compressed_css and compressed_js to include css/js files in the page:
 ```django
 {% load compressed %}
 

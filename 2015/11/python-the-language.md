@@ -45,12 +45,12 @@ The sharing of string literals is an optimization technique called interning. CP
 
 #### Non-ASCII identifiers in Python 3
 
-Python 3 allows [non-ASCII identifiers](https://www.python.org/dev/peps/pep-3131/) in sourse code:
+Python 3 allows [non-ASCII identifiers](https://www.python.org/dev/peps/pep-3131/) in source code:
 ```bash
 >>> こ = 'ko'
 ```
 
-May be useful for teaching children programming.
+This may be useful for teaching children programming.
 
 ### Objects
 
@@ -72,17 +72,17 @@ Everything in Python is an object:
 <class 'function'>
 ```
 
-#### object to type relation
+#### The object to type relationship
 
-The classes object and type have unique relationship: object is an instance of type, and type is a subclass of object. This is magic.
+The classes object and type have a unique relationship: object is an instance of type, and type is a subclass of object. This is magic.
 
 #### ```==``` vs ```is```
 
-The ```==``` operator compares the values (uses ```__eq__()``` method) of objects (the data they hold), while ```is``` compares their identities.
+The ```==``` operator compares the values (uses the ```__eq__()``` method) of objects (the data they hold), while ```is``` compares their identities.
 
 #### Private attributes
 
-> Never, ever use two leading underscores. This is annoyingly private. If name clashes are a concern, use explicit name mangling insted (e.g, ```_MyThing_blahblah```). This is essentially the same thing as double-underscore, only it's transparent where double underscore obscures.
+> Never, ever use two leading underscores. This is annoyingly private. If name clashes are a concern, use explicit name mangling instead (e.g., ```_MyThing_blahblah```). This is essentially the same thing as double-underscore, only it's transparent where double underscore obscures.
 >
 > Ian Bicking, creator of pip, virtualenv and many other projects
 
@@ -105,27 +105,27 @@ AttributeError: 'A' object has no attribute '__a'
 
 #### ```__str__``` vs ```__repr__```
 
-```__repr__``` returns a string representing the object sa the developer wants to see it.
+```__repr__``` returns a string representing the object as the developer wants to see it.
 ```__str__``` returns a string representing the object as the user wants to see it.
 
 #### Magic methods
 
-Why we use ```len(collection)``` instead of ```collection.length()``` or why we use ```a == b``` instead of ```a.is_equal(b)```?
+Why do we use ```len(collection)``` instead of ```collection.length()```, or why do we use ```a == b``` instead of ```a.is_equal(b)```?
 
-The answer is: following [Python data model](https://docs.python.org/3/reference/datamodel.html) API allows your own objects play well with the most idiomatic language features.
+The answer is: following the [Python data model](https://docs.python.org/3/reference/datamodel.html) API allows your own objects to play well with the most idiomatic language features.
 
 !!! hint "Object model"
-    [object model](https://en.wikipedia.org/wiki/Object_model) is the properties of objects in general in a specific computer programming language.
+    [Object model](https://en.wikipedia.org/wiki/Object_model) is the set of properties of objects in general in a specific computer programming language.
 
-Talking about ```len```, it is not just a shortcut to ```sequence.__len__()```, it can work even with objects without ```__len__``` method (if the object is iterable, then ```len``` will try to count all items iterating throw them).
+Talking about ```len```: it is not just a shortcut to ```sequence.__len__()```; it can work even with objects without a ```__len__``` method (if the object is iterable, then ```len``` will try to count all items by iterating through them).
 
-Another benefit of ```len``` is that you don't need to memorize which function name you used to return number of items: ```.length()``` or ```.size()```. According to [PEP-20](https://www.python.org/dev/peps/pep-0020/): There should be one-- and preferably only one --obvious way to do it.
+Another benefit of ```len``` is that you don't need to memorize which function name you used to return the number of items: ```.length()``` or ```.size()```. According to [PEP-20](https://www.python.org/dev/peps/pep-0020/): There should be one-- and preferably only one --obvious way to do it.
 
-[```bool``` function](https://docs.python.org/3/reference/datamodel.html#object.__bool__) also has pretty interesting logic behind:
+The [```bool``` function](https://docs.python.org/3/reference/datamodel.html#object.__bool__) also has some pretty interesting logic behind it:
 
 - returns True for all user defined functions without ```__bool__``` and ```__len__``` by default
-- returns True is ```__bool__``` is defined and returns True
-- returns True if ```__len__``` is defined and returns number > 0
+- returns True if ```__bool__``` is defined and returns True
+- returns True if ```__len__``` is defined and returns a number > 0
 
 ```bash
 >>> class A(object):
@@ -153,7 +153,7 @@ False
 
 ### Classes
 
-Class is an object. Therefore each class must be an instance of some other class. By default, Python classes are instances of ```type```. To avoid infinite regress, type is an instance of itself.
+A class is an object. Therefore each class must be an instance of some other class. By default, Python classes are instances of ```type```. To avoid infinite regress, type is an instance of itself.
 
 ```bash
 >>> object.__class__
@@ -164,15 +164,15 @@ Class is an object. Therefore each class must be an instance of some other class
 
 #### Inheritance
 
-Multiple inheritance in Python is allowed but it is bad practice.
-In many cases inheritance may be replaced by [composition](http://learnpythonthehardway.org/book/ex44.html).
+Multiple inheritance in Python is allowed but it is a bad practice.
+In many cases, inheritance may be replaced by [composition](http://learnpythonthehardway.org/book/ex44.html).
 
 ### Functions
 
 Functions in Python are first-class objects (like integers, strings, dictionaries):
 
-- created on runtime
-- assigned to variable or element in a data structure
+- created at runtime
+- assigned to a variable or an element in a data structure
 - passed as an argument to a function
 - returned as the result of a function
 
@@ -188,7 +188,7 @@ Functions in Python are first-class objects (like integers, strings, dictionarie
 
 #### Key-only arguments in Python 3
 
-To specify keyword-only arguments when defining a function, name them after the argument prefixed with ```*```. If you don't wan't to support variable positional arguments but still want keyword-only arguments, put a ```*``` by itself in the signature:
+To specify keyword-only arguments when defining a function, name them after the argument prefixed with ```*```. If you don't want to support variable positional arguments but still want keyword-only arguments, put a ```*``` by itself in the signature:
 
 ```bash
 >>> def f(a, *, b):
@@ -208,7 +208,7 @@ TypeError: f() takes 1 positional argument but 2 positional arguments (and 1 key
 
 #### Function annotation
 
-Python 3 provides syntax to attach metadata to the parameters of a function declaration and it's return value.
+Python 3 provides syntax to attach metadata to the parameters of a function declaration and its return value.
 
 ```bash
 >>> def f(a:str, b:'int < 10') -> str:
@@ -276,7 +276,7 @@ Don't do it.
 
 #### Modification in place
 
-When we pass mutable object as argument to function where it would be modified. This type of functions must return None value (it makes clear to the caller that the object itself was changed, and no new object was created).
+When we pass a mutable object as an argument to a function, it may be modified there. Functions of this type must return None value (it makes clear to the caller that the object itself was changed, and no new object was created).
 
 ```bash
 >>> a = {'a': 1}
@@ -294,7 +294,7 @@ A closure is a function with an extended scope that encompasses nonglobal variab
 
 Another explanation: closures retain access to the local variables that were in scope when they were defined, even if they are invoked from a different scope.
 
-One more: closure is an object that is both an invocable function and a variable binding for that function.
+One more: a closure is an object that is both an invocable function and a variable binding for that function.
 
 An example from the Fluent Python book:
 ```bash
@@ -348,7 +348,7 @@ SyntaxError: invalid syntax
 
 ### Strings
 
-Strings comparison:
+String comparison:
 ```bash
 >>> s1 = 'café'
 >>> s2 = 'cafe\u0301'
@@ -360,11 +360,11 @@ Strings comparison:
 False
 ```
 
-Two strings are canonical equivalents but different sequences. We need to normalize strings before comparison (see [unicodedata.normalize](https://docs.python.org/3.5/library/unicodedata.html#unicodedata.normalize)).
+Two strings are canonically equivalent but different sequences. We need to normalize strings before comparison (see [unicodedata.normalize](https://docs.python.org/3.5/library/unicodedata.html#unicodedata.normalize)).
 
 ### Arrays
 
-[Arrays](https://docs.python.org/3/library/array.html) is mutable sequence that may contain only the same type objects. Also it supports additional methods allows to load and dump data to file.
+[Arrays](https://docs.python.org/3/library/array.html) are mutable sequences that may contain only objects of the same type. They also support additional methods that allow loading and dumping data to a file.
 
 ```bash
 >>> import array
@@ -392,7 +392,7 @@ In Python 3, the ```.keys()```, ```.items()``` and ```.values()``` methods retur
 
 ### List comprehensions
 
-List comprehensions has their own local scope in Python 3:
+List comprehensions have their own local scope in Python 3:
 
 ```bash
 # python3.5
@@ -445,7 +445,7 @@ Reverse:
 
 ### Sorting
 
-Sort list in place:
+Sort a list in place:
 ```bash
 >>> a = [1, 3, 2]
 >>> a.sort()
@@ -453,7 +453,7 @@ Sort list in place:
 [1, 2, 3]
 ```
 
-Sort using ```sorted``` function:
+Sort using the ```sorted``` function:
 ```bash
 >>> a = [1, 3, 2]
 >>> sorted(a)
@@ -462,7 +462,7 @@ Sort using ```sorted``` function:
 [1, 3, 2]
 ```
 
-Sorting algorithm Python uses in [Timsort](https://en.wikipedia.org/wiki/Timsort), an adaptive algorithm that switches from insertion sort to merge sort strategies depending on how ordered the data is.
+The sorting algorithm Python uses is [Timsort](https://en.wikipedia.org/wiki/Timsort), an adaptive algorithm that switches from insertion sort to merge sort strategies depending on how ordered the data is.
 
 ### Iterators
 
@@ -494,7 +494,7 @@ If an object has ```__getitem__``` and ```__len__``` methods, it is iterable:
 3
 ```
 
-Another way to create an iterable object is to define ```__iter__``` method that returns an iterator:
+Another way to create an iterable object is to define an ```__iter__``` method that returns an iterator:
 ```bash
 >>> class C(object):
 ...   def __init__(self):
@@ -510,7 +510,7 @@ Another way to create an iterable object is to define ```__iter__``` method that
 3
 ```
 
-We can create our own iterator, it sould be a class with ```__iter__``` and ```__next__``` methods. ```__iter__``` should return ```self``` and ```__next__``` should raise ```StopIteration``` when there are no further items:
+We can create our own iterator: it should be a class with ```__iter__``` and ```__next__``` methods. ```__iter__``` should return ```self``` and ```__next__``` should raise ```StopIteration``` when there are no further items:
 ```bash
 >>> class CIterator(object):
 ...   def __init__(self, items):
@@ -538,7 +538,7 @@ We can create our own iterator, it sould be a class with ```__iter__``` and ```_
 3
 ```
 
-Also we can return a generator as iterator:
+We can also return a generator as an iterator:
 ```bash
 >>> class C(object):
 ...   def __init__(self):
@@ -556,16 +556,16 @@ Also we can return a generator as iterator:
 
 #### Iterator vs iterable
 
-Any object from which the iter built-in function can obtain an iterator is iterable. Objects implementing an ```__iter__``` method returning an iterator are iterable. Sequences are always iterable; as are objects implementing a ```__getitem__``` method that takes 0-based indexes.
+Any object from which the iter built-in function can obtain an iterator is iterable. Objects implementing an ```__iter__``` method returning an iterator are iterable. Sequences are always iterable, as are objects implementing a ```__getitem__``` method that takes 0-based indexes.
 
-Any object that implements the ```__next__``` no-argument method that returns the next item in a series or raises ```StopIteration``` when there are no more items. Python iterators also implement the ```__iter__``` method, so they are iterable as well.
+An iterator is any object that implements the ```__next__``` no-argument method that returns the next item in a series or raises ```StopIteration``` when there are no more items. Python iterators also implement the ```__iter__``` method, so they are iterable as well.
 
 ### Generators
 
 There are two ways to define a generator:
 
 - generator comprehension
-- function with yield statement
+- function with a yield statement
 
 ```bash
 >>> a = (i for i in (1, 2, 3))
@@ -594,9 +594,9 @@ There are two ways to define a generator:
 #### Generator vs iterator
 
 Every generator is an iterator: generators fully implement the iterator interface.
-Generator retrieves items from a collection, while a generator can produce items "out of thin air."
+An iterator retrieves items from a collection, while a generator can produce items "out of thin air."
 
-In the Python community lingo iterator and generator are fairly close synonyms.
+In the Python community lingo, iterator and generator are fairly close synonyms.
 
 #### Generator vs function
 
@@ -643,9 +643,9 @@ if __name__ == '__main__':
 >
 > David Beazley, A Curious Course on Coroutines and Concurrency
 
-An ability of generators to accept data was added in 2005, see [PEP-342](https://www.python.org/dev/peps/pep-0342/).
+The ability of generators to accept data was added in 2005, see [PEP-342](https://www.python.org/dev/peps/pep-0342/).
 
-As for me, the essential of coroutine is that it consumes data while generator can only produce it:
+As for me, the essence of a coroutine is that it consumes data while a generator can only produce it:
 ```bash
 >>> def coroutine():
 ...   print("Start")
@@ -667,13 +667,13 @@ Traceback (most recent call last):
 StopIteration
 ```
 
-For comprehensive explanation see: [Coroutines at wla.berkeley.edu](http://wla.berkeley.edu/~cs61a/fa11/lectures/streams.html#coroutines).
+For a comprehensive explanation see: [Coroutines at wla.berkeley.edu](http://wla.berkeley.edu/~cs61a/fa11/lectures/streams.html#coroutines).
 
 #### New in Python 3.5: async and await syntax
 
 See [PEP 492 - Coroutines with async and await syntax](https://www.python.org/dev/peps/pep-0492/).
 
-Since Python 3.5 native coroutines are their own completely distinct type, before they were just [enhanced generators](https://www.python.org/dev/peps/pep-0342/). `async` syntax makes coroutines a native Python language feature, and clearly separates them from generators.
+Since Python 3.5, native coroutines are their own completely distinct type; before they were just [enhanced generators](https://www.python.org/dev/peps/pep-0342/). `async` syntax makes coroutines a native Python language feature, and clearly separates them from generators.
 
 ```
 @asyncio.coroutine
@@ -689,7 +689,7 @@ async def py35_coroutine():
 
 EAFP stands for **E**asier to **A**sk for **F**orgiveness than **P**ermission.
 
-In Python, ```try/except``` commonly used for control flow, and not just for error handling.
+In Python, ```try/except``` is commonly used for control flow, and not just for error handling.
 
 ```bash
 >>> def f(value):
@@ -713,7 +713,7 @@ Runs anyway.
 'a'
 ```
 
-#### Reraise a catched exception
+#### Reraise a caught exception
 
 Just use `raise`.
 
@@ -739,7 +739,7 @@ Traceback (most recent call last):
 ValueError: invalid literal for int() with base 10: 'a'
 ```
 
-`raise` is preferable as we don't have `File "<stdin>", line 4, in <module>` line in the traceback.
+`raise` is preferable as we don't have the `File "<stdin>", line 4, in <module>` line in the traceback.
 
 ### Context managers
 
@@ -797,7 +797,7 @@ def http_error(status):
 
 ## Standard library
 
-More notes about Python 3 standard library is [[2022/10/python3-stdlib|here]].
+More notes about the Python 3 standard library are [[2022/10/python3-stdlib|here]].
 
 ### asyncio
 
@@ -807,7 +807,7 @@ asyncio provides infrastructure for writing single-threaded concurrent code usin
 
 ### collections.namedtuple
 
-Namedtuple represents object with only data user attributes, it uses less memory and is immutable.
+A namedtuple represents an object with only user data attributes; it uses less memory and is immutable.
 
 ```bash
 >>> class A(object):
@@ -854,7 +854,7 @@ defaultdict(<type 'list'>, {'x': [1]})
 
 ### http
 
-A simple way to serve static:
+A simple way to serve static files:
 ```bash
 cd static
 python -m http.server 8001
@@ -884,13 +884,13 @@ LRU stands for **L**east **R**ecently **U**sed.
 
 ### weekref
 
-> Objects are never explicitly destroyed; hower, when they become unreachable they may be garbage-collected.
+> Objects are never explicitly destroyed; however, when they become unreachable they may be garbage-collected.
 >
 > "Data Model" chapter of The Python Language Reference
 
 The [weakref module](https://docs.python.org/2/library/weakref.html) allows the Python programmer to create weak references to objects.
 
-A weak reference to an object is not enough to keep the object alive: when the only remaining references to a referent are weak references, garbage collection is free to destroy the referent and reuse its memory for something else. Commonly uses to implement caches.
+A weak reference to an object is not enough to keep the object alive: when the only remaining references to a referent are weak references, garbage collection is free to destroy the referent and reuse its memory for something else. Commonly used to implement caches.
 
 ```bash
 >>> import weakref
@@ -908,7 +908,7 @@ A weak reference to an object is not enough to keep the object alive: when the o
 True
 ```
 
-```list``` and ```dict``` types do not directly support weak references.
+The ```list``` and ```dict``` types do not directly support weak references.
 
 ### abc
 
@@ -918,9 +918,9 @@ True
 >
 > Bjarne Stroustrup, creator of c++
 
-ABC uses to check if the object has an interface we need (for example, if it can behave like a dict or an iterable). We can check if the object has necessary attributes and so if it walks like a duck and swims like a duck and quacks like a duck, it must be a duck. Alternative way is to check if the object subclasses an ABC that describes necessary interface.
+An ABC is used to check if an object has the interface we need (for example, if it can behave like a dict or an iterable). We can check if the object has the necessary attributes, and so if it walks like a duck and swims like a duck and quacks like a duck, it must be a duck. An alternative way is to check if the object subclasses an ABC that describes the necessary interface.
 
-```abc``` module contains decorators that can be used to define abstract methods (methods that must be present).
+The ```abc``` module contains decorators that can be used to define abstract methods (methods that must be present).
 
 ```bash
 >>> import abc
@@ -947,7 +947,7 @@ TypeError: Can't instantiate abstract class D with abstract methods quack
 
 ### itertools
 
-[itertools](https://docs.python.org/3.5/library/itertools.html) module has a lot of functions to work with iterators and generators.
+The [itertools](https://docs.python.org/3.5/library/itertools.html) module has a lot of functions to work with iterators and generators.
 
 For example:
 ```bash
@@ -967,13 +967,13 @@ For example:
 
 ### ujson
 
-More efficient ```json``` alternative.
+A more efficient ```json``` alternative.
 
 ## Vocabulary
 
 ### Callables
 
-There are 7 flavors of callbale objects in Python:
+There are 7 flavors of callable objects in Python:
 
 - User-defined functions (using def or lambda)
 - Built-in functions (functions implemented in C, like time.strftime)
@@ -983,20 +983,20 @@ There are 7 flavors of callbale objects in Python:
 - Class instances (if a ```__call__``` method is defined)
 - Generator functions (returns a generator object)
 
-Use ```callable()``` function to check if object is callable.
+Use the ```callable()``` function to check if an object is callable.
 
 ### Container sequence vs flat sequence
 
-Are represent different memory models of the sequence types.
+These represent different memory models of the sequence types.
 
-**Container squence** means some objects contain references to other objects.
+**Container sequence** means some objects contain references to other objects.
 Container sequences can be nested because they may contain objects of any type, including their own type.
 
 **Flat sequence** is a sequence type that physically stores the values of its items, and not references to other objects. ```str```, ```bytes```, ```bytearray```, ```memoryview``` and ```array.array``` are flat sequences.
 
 ### Deep and shallow copies
 
-Deep copy is a copy of an object in which all the objects that are attributes of the object are themselves also copied.
+A deep copy is a copy of an object in which all the objects that are attributes of the object are themselves also copied.
 
 ```bash
 >>> class C(object):
@@ -1025,7 +1025,7 @@ Deep copy is a copy of an object in which all the objects that are attributes of
 
 ### Descriptor
 
-Descriptor is a class implementing one or more of the ```__get__```, ```__set__``` or ```__delete__``` special methods and one of its instances is used as class attribute of another class, the managed class. Descriptors manage the access and deletion of a managed attributes in the managed class, often storing data in the managed instances.
+A descriptor is a class implementing one or more of the ```__get__```, ```__set__``` or ```__delete__``` special methods and one of its instances is used as a class attribute of another class, the managed class. Descriptors manage the access and deletion of the managed attributes in the managed class, often storing data in the managed instances.
 
 ### Duck typing
 
@@ -1037,7 +1037,7 @@ Methods like ```__eq__```, ```__getitem__```.
 Also known as special or magic methods.
 
 !!! hint "Magic"
-	"Magic method" term was adopted from Ruby. Actually, these methods are opposite to magic, their behavior quite straightforward.
+	The term "magic method" was adopted from Ruby. Actually, these methods are the opposite of magic; their behavior is quite straightforward.
 
 ### Functional language
 
@@ -1057,11 +1057,11 @@ An object which represents the result of a function call which is asynchronous.
 
 Jython and IronPython have no GIL. PyPy and CPython have a GIL.
 
-GIL disadvantage: prevents multithreaded CPython programs from taking full advantage of multiprocessor systems in certain situations. There is no good enough GILless CPython implementation yet.
+A GIL disadvantage: it prevents multithreaded CPython programs from taking full advantage of multiprocessor systems in certain situations. There is no good enough GILless CPython implementation yet.
 
-How to workaround this issue: use [multiprocessing module](https://docs.python.org/3.5/library/multiprocessing.html).
+How to work around this issue: use the [multiprocessing module](https://docs.python.org/3.5/library/multiprocessing.html).
 
-There is a great [talk by David Beazley on PyCon 2015](https://www.youtube.com/watch?v=MCs5OvhV9S4) that shows how Python concurrency works on an example.
+There is a great [talk by David Beazley at PyCon 2015](https://www.youtube.com/watch?v=MCs5OvhV9S4) that shows how Python concurrency works with an example.
 
 > Concurrency: one of the most difficult topics in computer science (usually best avoided).
 >
@@ -1088,13 +1088,13 @@ TypeError: unhashable type: 'list'
 
 ### Hooks vs primitive operations
 
-A hook is a method that can be defined in an abstract class and can be overridden in concrete classes. The difference between primitive operations and hooks is that **hooks can be overridden by a derived class but is not obligated to do so**, while **a primitive operation must be implemented** or `NotImplementedError` will be raised.
+A hook is a method that can be defined in an abstract class and can be overridden in concrete classes. The difference between primitive operations and hooks is that **hooks can be overridden by a derived class but are not obligated to be**, while **a primitive operation must be implemented** or `NotImplementedError` will be raised.
 
 ### Immutable
 
 We can't modify it.
 
-Immutable types in Python are: tuple.
+Immutable types in Python include tuple.
 
 ```bash
 >>> a = (1, 2, 3)
@@ -1110,21 +1110,21 @@ TypeError: 'tuple' object does not support item assignment
 
 ### Infix operators
 
-Creates new object and don't touch their operands.
+They create a new object and don't touch their operands.
 
 ### Lazy vs eager
 
-An iterable object that builds all its items at once. In Python, a list comprehension is eager and generator comprehension is lazy.
+An iterable object that builds all its items at once is eager. In Python, a list comprehension is eager and a generator comprehension is lazy.
 
 ### Metaprogramming
 
-Metaprogramming - when program modifies its code while running.
+Metaprogramming is when a program modifies its code while running.
 
 Class metaprogramming is the art of creating or customizing classes at runtime.
 
-Means that we manage object creation, for example: create a class using ```type()``` or overriding ```__new__()``` method to return alternative object instance instead of creating new.
+Means that we manage object creation, for example: create a class using ```type()``` or override the ```__new__()``` method to return an alternative object instance instead of creating a new one.
 
-A useful example - register class on class initialization:
+A useful example - register a class on class initialization:
 ```python
 class Registry(object):
 

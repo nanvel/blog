@@ -4,12 +4,12 @@ created: 2014-04-07T00:00
 place: Starobilsk, Ukraine
 ---
 
-# Image palette using PIL
+# An image palette using PIL
 
 ![Image palette](image_palette.png)
 
-The goal is to find limited list of most used colors and use this information to find similar images.
-What this code does is reduce colors count and then just use ```img.getcolors()``` that returns list of used colors and how many times they were used.
+The goal is to find a limited list of the most used colors and use this information to find similar images.
+What this code does is reduce the number of colors and then just use ```img.getcolors()```, which returns a list of used colors and how many times each was used.
 
 ```python
 import operator

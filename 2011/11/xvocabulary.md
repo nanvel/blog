@@ -30,4 +30,4 @@ Statistics:
 
 **UPD 2013-10-26**
 
-Today I had cancelled hosting subscription for xvocabulary.com.
+Today I cancelled the hosting subscription for xvocabulary.com.

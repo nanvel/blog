@@ -18,14 +18,14 @@ place: Starobilsk, Ukraine
 $ pip install Sphinx
 ```
 
-## Step 2: create folder in which documentation will be stored
+## Step 2: create a folder in which the documentation will be stored
 
 ```bash
 $ mkdir docs
 $ cd docs
 ```
 
-## Step 3: initialize docs folder
+## Step 3: initialize the docs folder
 
 ```bash
 $ sphinx-quickstart
@@ -38,7 +38,7 @@ Add to ```.gitignore```:
 docs/build
 ```
 
-## Step 4: modify ```Makefile```, add target to run simple http server
+## Step 4: modify ```Makefile```, add a target to run a simple http server
 
 Add to ```Makefile```:
 ```makefile
@@ -46,13 +46,13 @@ serve:
 	make html && cd build/html/ && python -m SimpleHTTPServer 8001
 ```
 
-Check that all works fine:
+Check that everything works fine:
 ```bash
 $ make serve
 # Open http://127.0.0.1:8001 in browser.
 ```
 
-## Step 5: edit source files
+## Step 5: edit the source files
 
 ```index.rst```:
 ```rst
@@ -101,13 +101,13 @@ make run
 `Simple link <http://sphinx-doc.org>`__
 ```
 
-Try autodoc extension:
+Try the autodoc extension:
 ```rst
 .. automodule:: io
    :members:
 ```
 
-If You use django, add next lines to ```conf.py```:
+If you use Django, add the following lines to ```conf.py```:
 ```python
 sys.path.insert(0, os.path.relpath('../../../myapp'))
 os.environ['DJANGO_SETTINGS_MODULE'] = 'myapp.settings'
