@@ -384,6 +384,14 @@ main > .container { padding-top: 2.5rem; padding-bottom: 2.5rem; }
   border-radius: 8px;
 }
 
+/* Inline drawings are black strokes on transparent; keep them on white in both themes */
+.article-content svg {
+  box-sizing: content-box;
+  padding: 0.5rem;
+  background: #fff;
+  border-radius: 8px;
+}
+
 .article-content object,
 .article-content iframe {
   width: 100%;
