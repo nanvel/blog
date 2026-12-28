@@ -6,11 +6,11 @@ modified: 2022-08-22T10:40
 
 # Thai language
 
-Thai has a big alphabet with symbols for 44 consonants (2 of them - obsolete) and 32 vovels or vovel combinations. But the consonants represent only 21 different sounds, the vovels are pronounced either short or long, consonants may have different sound and closing sound.
+Thai has a big alphabet with symbols for 44 consonants (2 of them obsolete) and 32 vowels or vowel combinations. But the consonants represent only 21 different sounds, the vowels are pronounced either short or long, and consonants may have different initial and closing sounds.
 
 ## Consonants
 
-Consonants are broken into 3 different classes of consonants with different tonal rules.
+Consonants are broken into 3 different classes with different tonal rules.
 
 ### High class consonants
 
@@ -26,7 +26,7 @@ Consonants are broken into 3 different classes of consonants with different tona
 - ส
 - ห
 
-High class consonant + long vovel = rising tone.
+High class consonant + long vowel = rising tone.
 
 ### Middle class consonants
 
@@ -40,8 +40,8 @@ High class consonant + long vovel = rising tone.
 - ป
 - อ
 
-Middle class consonants + long vovel () = flat tone.
-Middle class consonants + some these short vovels: ำ, ไ, ใ, เ-า (au) = flat tone.
+Middle class consonants + long vowel () = flat tone.
+Middle class consonants + some of these short vowels: ำ, ไ, ใ, เ-า (au) = flat tone.
 
 ### Low class consonants
 
@@ -60,7 +60,7 @@ Use ห and อ to influence tone.
 
 ## Vovels
 
-### Long vovels
+### Long vowels
 
 - กา
 - กี

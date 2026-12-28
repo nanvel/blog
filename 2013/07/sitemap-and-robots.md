@@ -6,7 +6,7 @@ place: Starobilsk, Ukraine
 
 # sitemap.xml and robots.txt
 
-```sitemap.xml``` and ```robots.txt``` examples and urls configuration.
+```sitemap.xml``` and ```robots.txt``` examples and url configuration.
 
 ```urls.py```:
 ```python
@@ -21,7 +21,7 @@ urlpatterns += patterns('',
 )
 ```
 
-Or use ```TemplateView``` for Django version above 1.4:
+Or use ```TemplateView``` for Django versions above 1.4:
 ```python
 from django.views.generic import TemplateView
 
@@ -69,8 +69,8 @@ Disallow: /static
 Disallow: /media
 ```
 
-Note, You should extend robots.txt by urls You don't wan't to be indexed by search crawlers.
-Opposite to ```robots.txt```, ```sitemap.xml``` should contains urls of pages You want search engines knows about.
+Note, you should extend robots.txt with urls you don't want to be indexed by search crawlers.
+In contrast to ```robots.txt```, ```sitemap.xml``` should contain urls of pages you want search engines to know about.
 
 Links:
 

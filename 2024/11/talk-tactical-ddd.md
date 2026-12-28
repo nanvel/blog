@@ -5,7 +5,7 @@ modified: 2024-11-24T14:46
 place: Bangkok, Thailand
 ---
 
-# Tactical Domain-Driven Desing in Python
+# Tactical Domain-Driven Design in Python
 
 ThaiPy #108 2024-11-21.
 

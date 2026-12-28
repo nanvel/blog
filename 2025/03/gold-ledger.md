@@ -10,7 +10,7 @@ place: Bangkok, Thailand
 `goldledger.in`
 
 Backend - FastAPI.
-Frontend - Vue.js + daisyIU.
+Frontend - Vue.js + daisyUI.
 
 ## Screens
 

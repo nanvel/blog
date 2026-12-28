@@ -3,7 +3,7 @@ tags: [blog, cryptography, blockchain, bitcoin]
 created: 2016-09-27T12:47
 modified: 2016-10-02T11:52
 place: Phuket, Thailand
-description: There is a lottery in bitcoin network that takes place every ~10 minutes. The lottery winner submits a new block to blockchain and awards with bitcoins. The winner is someone who was first to find a nonce that beeing concatenated with some other data  results in a hash function output smaller than some value
+description: There is a lottery in the bitcoin network that takes place every ~10 minutes. The lottery winner submits a new block to the blockchain and is awarded bitcoins. The winner is the first to find a nonce that, being concatenated with some other data, results in a hash function output smaller than some value
 keywords: bitcoin,mining,sha256
 image: /2016/09/bitcoinmining.png
 ---
@@ -12,12 +12,12 @@ image: /2016/09/bitcoinmining.png
 
 [TOC]
 
-There is a lottery in bitcoin network that takes place every ~10 minutes. The lottery winner submits a new block to blockchain (if the majority of the network agrees with it) and awards with bitcoins (25 initally, halve every 210000 blocks or ~4 years). The winner is someone who was first to find a nonce (a number) that beeing concatenated with some other data (including previous block hash and timestamp) results in a hash function output smaller than some value (difficulty, adjusts every ~2 weeks in order to keep the time needs to resolve the task in about 10 minutes).
+There is a lottery in the bitcoin network that takes place every ~10 minutes. The lottery winner submits a new block to the blockchain (if the majority of the network agrees with it) and is awarded bitcoins (25 initially, halved every 210000 blocks or ~4 years). The winner is the first to find a nonce (a number) that, being concatenated with some other data (including the previous block hash and timestamp), results in a hash function output smaller than some value (difficulty, adjusted every ~2 weeks in order to keep the time needed to solve the task at about 10 minutes).
 
 What to hash:
 
 - version: `0x20000000`
-- reversed previous block hash
+- the reversed previous block hash
 - transactions (reversed [Merkle tree](https://en.bitcoin.it/wiki/Protocol_specification#Merkle_Trees) root)
 - timestamp
 - nonce
@@ -35,7 +35,7 @@ block_hash = sha256(sha256(
 
 ## An example using python
 
-Took a block from the [blockchain](https://blockchain.info/block-index/1149463/00000000000000000244bf1d3600aada272d2d08aa1919a88ba9ecd14f42f3ae):
+I took a block from the [blockchain](https://blockchain.info/block-index/1149463/00000000000000000244bf1d3600aada272d2d08aa1919a88ba9ecd14f42f3ae):
 
 Previous block: `00000000000000000146161cdb757ffc5a8b22dff06b27a76f6f7d0584f5df05`
 Hash: `00000000000000000244bf1d3600aada272d2d08aa1919a88ba9ecd14f42f3ae`
@@ -84,7 +84,7 @@ print(binascii.b2a_hex(second_hash[::-1]))
 
 ## SHA-256
 
-This code has been written just for fun, it is slow and may produce inaccurate results.
+This code has been written just for fun; it is slow and may produce inaccurate results.
 The idea was to transition from mathematics to an algorithm.
 
 [sha256.py gist](https://gist.github.com/nanvel/9e606cb7271126b1cb2413b7415d560d) on GitHub.
@@ -294,15 +294,15 @@ if __name__ == '__main__':
 
 [Image source](https://arxiv.org/pdf/1310.7935v3.pdf).
 
-On the image:
+In the image:
 
 - <span style="color: #ccde44">green</span>: fixed data
 - <span style="color: #ffef6e">yellow</span>: changes slowly (for each new block)
 - <span style="color: #ffa791">red</span>: changes frequently
 
-One may notice that if we manipulate only nonce we may reuse results of the first computation.
+One may notice that if we manipulate only the nonce, we may reuse results of the first computation.
 
-Here we omit sha256 computation of first message parts for all nonce except the first one:
+Here we omit the sha256 computation of the first message parts for all nonces except the first one:
 
 [bitcoinminer.py on Gist](https://gist.github.com/nanvel/799aa409c3254877655f4ebb9fb09882).
 
@@ -465,7 +465,7 @@ if __name__ == '__main__':
     ]
 ```
 
-It gives us about 30% efficiency increase. We may still improve the algorithm for a few more percents (see [The Unreasonable Fundamental Incertitudes Behind Bitcoin Mining](https://arxiv.org/pdf/1310.7935v3.pdf)).
+It gives us about a 30% efficiency increase. We may still improve the algorithm by a few more percent (see [The Unreasonable Fundamental Incertitudes Behind Bitcoin Mining](https://arxiv.org/pdf/1310.7935v3.pdf)).
 
 ## Hardware
 
@@ -478,7 +478,7 @@ Mining with ASIC (16nm): ~0.1W / GH, 14TH/s ([ANTMINER S9, 12 June 2016 model](h
 
 ### Big and small endian
 
-Endianness is the order of the bytes that compose a digital word in computer memory. When storing a word in big-endian format the most significant byte, which is the byte containing the most significant bit, is stored first.
+Endianness is the order of the bytes that compose a digital word in computer memory. When storing a word in big-endian format, the most significant byte, which is the byte containing the most significant bit, is stored first.
 
 See python struct [Byte Order, Size, and Alignment](https://docs.python.org/3/library/struct.html#byte-order-size-and-alignment).
 
@@ -493,11 +493,11 @@ binascii.b2a_hex(struct.pack('>L', 10))  # big-endian
 # b'0000000a'
 ```
 
-`L` - unsigned long, 4 bites.
+`L` - unsigned long, 4 bytes.
 
 ### Hash digest
 
-Accrding to [hashlib - Secure hashes and message digests](https://docs.python.org/3/library/hashlib.html#hashlib.hash.digest):
+According to [hashlib - Secure hashes and message digests](https://docs.python.org/3/library/hashlib.html#hashlib.hash.digest):
 
 Return the digest of the data passed to the `update()` method so far. This is a bytes object of size `digest_size` which may contain bytes in the whole range from 0 to 255.
 

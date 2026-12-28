@@ -5,25 +5,25 @@ modified: 2019-04-21T14:14
 place: Phuket, Thailand
 ---
 
-# Crypto/blockchain projects intelligence
+# Crypto/blockchain project intelligence
 
 [https://onecryptofeed.com](https://onecryptofeed.com) | [Projects API](https://onecryptofeed.com/blog/2019/04/projects-api)
 
 Collect:
 
-- crypto/blockchain related projects
+- crypto/blockchain-related projects
 - their whitepapers
 - their social accounts and contacts
 
 Make it useful:
 
 - search functionality
-- activities monitoring
-- new projects, airdrops, ICOs listing
+- activity monitoring
+- listing of new projects, airdrops, ICOs
 
 Other:
 
-- markets monitoring, anomalies detection
+- market monitoring, anomaly detection
 
 Usage:
 

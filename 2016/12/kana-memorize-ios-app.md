@@ -7,7 +7,7 @@ place: Phuket, Thailand
 
 # Kana memorize iOS app
 
-Kana memorize app includes both hiragana and katakana tables with each kana containing sound, strokes, mnemonics and tips and a flash cards game.
+The Kana memorize app includes both hiragana and katakana tables with each kana containing sound, strokes, mnemonics and tips and a flash cards game.
 
 App store: [https://itunes.apple.com/us/app/kana-memorize/id1184225723](https://itunes.apple.com/us/app/kana-memorize/id1184225723)
 Landing page: [http://kana.nanvel.com](http://kana.nanvel.com)

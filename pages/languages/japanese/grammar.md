@@ -9,11 +9,11 @@ created: 2016-06-26T18:44
 
 Things that make Japanese simpler to learn:
 
-- verb forms don't change depends on person
+- verb forms don't change depending on the person
 - there are no articles
 - pronouns are simple
 - the language rules are extremely organized
-- does not have tones
+- there are no tones
 
 ## Sentence
 

@@ -4,7 +4,7 @@ created: 2013-05-28T00:00
 place: Starobilsk, Ukraine
 ---
 
-# Python script retrieves my vk news feed
+# A Python script that retrieves my vk news feed
 
 ```python
 import cookielib

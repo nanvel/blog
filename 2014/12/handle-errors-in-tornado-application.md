@@ -10,11 +10,11 @@ place: Kyiv, Ukraine
 >
 > Doug Hellmann, Python Exception Handling Techniques
 
-After a few false steps, seems like, I found the right way to handle errors in a tornado application.
+After a few false steps, it seems like I found the right way to handle errors in a tornado application.
 
 Main points:
 
-- use ApplicationException(inherited from tornado.web.HTTPError) exception to return the application custom errors (like "user was not found" or "specified age is invalid")
+- use the ApplicationException (inherited from tornado.web.HTTPError) exception to return the application's custom errors (like "user was not found" or "specified age is invalid")
 - override tornado.web.RequestHandler.write_error, make it return errors in json format
 
 See [my question on stackoverflow](http://stackoverflow.com/questions/26371051/better-way-to-handle-errors-in-tornado-request-handler/26392743).

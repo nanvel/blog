@@ -6,37 +6,37 @@ place: Starobilsk, Ukraine
 
 # HTML5 link relations
 
-Regular links simply point to another page. Relations are a way to explain why it pointing to another page.
+Regular links simply point to another page. Relations are a way to explain why it is pointing to another page.
 
 **rel=stylesheet**
 
-Link to stylesheet file.
+Link to a stylesheet file.
 ```html
 <link rel="stylesheet" href="style.css" />
 ```
 
 **rel=alternate**
 
-Link to RSS or Atom feed.
+Link to an RSS or Atom feed.
 ```html
 <link rel="alternate" type="application/atom+xml" title="My weblog feed" href="/feed/" />
 ```
 
 **rel=archives**
 
-Blog previous posts, etc.
+Previous blog posts, etc.
 
 **rel=author**
 
-mailto or link to contact form.
+mailto or a link to a contact form.
 
 **rel=external**
 
-Links commenters left, etc.
+Links left by commenters, etc.
 
 **rel=start, rel=prev, rel=next**
 
-Next blog post, etc.
+The next blog post, etc.
 
 **rel=icon**
 
@@ -46,7 +46,7 @@ Next blog post, etc.
 
 **rel=license**
 
-Reference document that provides copyright license terms under which the current document is provided.
+A reference document that provides copyright license terms under which the current document is provided.
 
 **rel=nofollow**
 

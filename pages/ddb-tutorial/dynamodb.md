@@ -20,7 +20,7 @@ Table of contents:
 - [[2015/03/dynamodb-example-2-2|DynamoDB in examples, Example 2.2: Table secondary indexes]]
 - [[2015/03/dynamodb-example-2-3|DynamoDB in examples, Example 2.3: Pagination]]
 - [[2015/04/dynamodb-example-3|DynamoDB in examples, Example 3: Toys store orders]]
-- [[2015/04/dynamodb-example-3-1|DynamoDB in examples, Example 3.1: Does DynamoDB fits my requirements?]]
+- [[2015/04/dynamodb-example-3-1|DynamoDB in examples, Example 3.1: Does DynamoDB fit my requirements?]]
 - [[2015/05/dynamodb-example-3-2|DynamoDB in examples, Example 3.2: FilterExpression and pagination issue]]
 - [[2015/05/dynamodb-example-3-3|DynamoDB in examples, Example 3.3: Mark item as deleted]]
 - [[2015/05/dynamodb-example-4|DynamoDB in examples, Example 4: Tweets. Throttled reads and caching]]
@@ -34,4 +34,4 @@ See also:
 
 ## Errata / extend
 
-If You found an error or have something to add, feel free to click "Edit on GitHub" and create a pull request.
+If you find an error or have something to add, feel free to click "Edit on GitHub" and create a pull request.

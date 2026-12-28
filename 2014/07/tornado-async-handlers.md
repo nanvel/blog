@@ -6,7 +6,7 @@ place: Kyiv, Ukraine
 
 # [tornado] Async handlers, code refactor
 
-Let's start with sync implementation:
+Let's start with a sync implementation:
 
 ```python
 import json
@@ -119,7 +119,7 @@ class FBHandler(RequestHandler):
 ...
 ```
 
-Hold handlers as simple as possible:
+Keep handlers as simple as possible:
 ```python
 import json
 

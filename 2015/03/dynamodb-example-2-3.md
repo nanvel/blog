@@ -181,8 +181,8 @@ if __name__ == '__main__':
     # [{'page_id': '02246f83-140b-4850-9893-967229a37aef', 'page_id_user_id': '02246f83-140b-4850-9893-967229a37aef_79603222-1e31-4b1e-93a9-381d90d00945', 'page_id_user_id_created': '02246f83-140b-4850-9893-967229a37aef_79603222-1e31-4b1e-93a9-381d90d00945_2015-03-29 13:36:07.714803', 'user_id': '79603222-1e31-4b1e-93a9-381d90d00945', 'created': '2015-03-29 13:36:07.714803'}, {'page_id': '02246f83-140b-4850-9893-967229a37aef', 'page_id_user_id': '02246f83-140b-4850-9893-967229a37aef_bc75c6b9-da95-4cec-b232-a0eac6a53033', 'page_id_user_id_created': '02246f83-140b-4850-9893-967229a37aef_bc75c6b9-da95-4cec-b232-a0eac6a53033_2015-03-29 13:36:07.692193', 'user_id': 'bc75c6b9-da95-4cec-b232-a0eac6a53033', 'created': '2015-03-29 13:36:07.692193'}]
 ```
 
-Query response [limited to 1MB](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Limits.html).
-If You need to iterate through all query results:
+A query response is [limited to 1MB](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Limits.html).
+If you need to iterate through all the query results:
 ```python
 class DDBPageView(DDBTable):
 

@@ -10,8 +10,8 @@ place: Alchevs'k, Ukraine
 
 [SAX](http://en.wikipedia.org/wiki/Simple_API_for_XML) - Simple API for XML.
 
-SAX parser much more lightweight than DOM parser. So in case of large data structures with great amount of nodes selecting SAX is the only one right decision.
-Python out of box already has all of You need to build SAX parser.
+A SAX parser is much more lightweight than a DOM parser. So in the case of large data structures with a great number of nodes, selecting SAX is the only right decision.
+Out of the box, Python already has everything you need to build a SAX parser.
 
 ```python
 import sys
@@ -80,7 +80,7 @@ if __name__ == "__main__":
     main()
 ```
 
-Also can be useful: [xml.dom](http://docs.python.org/dev/library/xml.dom.pulldom.html).
+This can also be useful: [xml.dom](http://docs.python.org/dev/library/xml.dom.pulldom.html).
 
 Links:
 

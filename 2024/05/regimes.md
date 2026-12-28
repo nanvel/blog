@@ -11,7 +11,7 @@ Record regime, trends, and trendlines daily.
 
 ![regimes](regimes.png)
 
-Records can be retrieved using api, for the one above:
+Records can be retrieved using the API; for the one above:
 ```json
 {
   "exchange": "binance-spot",

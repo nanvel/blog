@@ -27,7 +27,7 @@ http://w3lib.readthedocs.io/en/latest/w3lib.html
 ## Python batteries
 
 [textract](https://github.com/deanmalmgren/textract) - extract text from pdf, odt, csv, etc.
-[Python dictionaries validation](https://github.com/nicolaiarocci/cerberus)
+[Python dictionary validation](https://github.com/nicolaiarocci/cerberus)
 
 ## Schema validation
 
@@ -42,7 +42,7 @@ exception handling? Asking for a friend.
 
 ## Naming conventions
 
-Compound names: "from less specific to more specific" works best in the most cases.
+Compound names: "from less specific to more specific" works best in most cases.
 
 ## Directed acyclic graph
 
@@ -65,13 +65,13 @@ the world (Monitoring Modern Infrastructure by John Matson and K Young).
 
 Aka serialization, marshalling.
 
-Translation from in-memory representation to byte sequence.
+Translation from in-memory representation to a byte sequence.
 
 ## Decoding
 
 Aka parsing, deserialization, unmarshaling.
 
-Translation from bytes representation to in-memory representation.
+Translation from a bytes representation to in-memory representation.
 
 ## SSH port forwarding
 

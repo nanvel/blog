@@ -6,7 +6,7 @@ place: Alchevs'k, Ukraine
 
 # AVR-microcontroller programming under Ubuntu
 
-A programming device will be required for uploading firmware to uc. The easiest option is STK-200. How to assemble [read here](http://myrobot.ru/stepbystep/mc_programmer.php). It is pretty simple:
+A programming device will be required for uploading firmware to the uc. The easiest option is STK-200. For how to assemble it, [read here](http://myrobot.ru/stepbystep/mc_programmer.php). It is pretty simple:
 
 ![stk200 scheme](stk200.png)
 
@@ -14,15 +14,15 @@ This one was assembled by me:
 
 ![stk200 assembled by me](stk200_my.png)
 
-There is one drawback in this program loader: LPT-port required. Another option is USB-ASP. Scheme, circuit board, and how to assemble read on [http://easyelectronics.ru](http://easyelectronics.ru) or [elsewhere](https://www.google.com/search?q=usb-asp). 
+There is one drawback in this program loader: an LPT port is required. Another option is USB-ASP. For the schematic, circuit board, and assembly instructions, see [http://easyelectronics.ru](http://easyelectronics.ru) or [elsewhere](https://www.google.com/search?q=usb-asp). 
 
 ![usb asp programm loader board](usb_asp_my.png)
 
-I'll use a board on which ATMEGA8535, led and button are placed for demonstration.
+I'll use a board with an ATMEGA8535, an LED, and a button for demonstration.
 
 ![Test board with avr uc](test_board_my.png)
 
-As for software, You'll need a compiler for AVR C and a program to communicate with programming device. Look what we have in Ubuntu repositories for AVR:
+As for software, you'll need a compiler for AVR C and a program to communicate with the programming device. Let's look at what we have in the Ubuntu repositories for AVR:
 
 ```bash
 apt-cache search avr
@@ -53,23 +53,23 @@ uisp - Маленький внутрішньосхемний програмат�
 arduino - AVR development board IDE and built-in libraries
 ```
 
-Install avr-gcc compiler and libraries:
+Install the avr-gcc compiler and libraries:
 
 ```bash
 sudo apt-get update
 sudo apt-get install avr-libc
 ```
 
-To work with USB-ASP program loader we need avrdude package:
+To work with USB-ASP program loader, we need the avrdude package:
 
 ```bash
 sudo apt-get install avrdude
 ```
 
-Lets write a program and load it to the device. As an example: led flashes once per second. The led is connected to microcontroller's pin 1, and I use a crystal oscillator 4 MHz.
+Let's write a program and load it to the device. As an example: an LED flashes once per second. The LED is connected to microcontroller's pin 1, and I use a 4 MHz crystal oscillator.
 
 !!! tip "locate"
-    Sometimes I look into io.h (in my case iom8535.h) to find necessary register names, but first we need to find it:
+    Sometimes I look into io.h (in my case iom8535.h) to find the necessary register names, but first we need to find it:
 
     ```bash
     locate iom8535.h
@@ -80,7 +80,7 @@ Lets write a program and load it to the device. As an example: led flashes once 
     /usr/lib/avr/include/avr/iom8535.h
     ```
 
-    Look how interrupts and registers are called.
+    Look at how interrupts and registers are called.
 
 The program:
 ```c
@@ -121,7 +121,7 @@ Compile:
 avr-gcc -mmcu=atmega8535 -Os -o main.o main.c
 ```
 
-Here we specify the model of the microcontroller, level of code optimization, file input and output respectively. To view all supported microcontrollers:
+Here we specify the model of the microcontroller, level of code optimization, file input and output respectively. To view all the supported microcontrollers:
 
 ```bash
 avr-gcc --target-help
@@ -132,18 +132,18 @@ Link:
 avr-objcopy -O ihex main.o main.hex
 ```
 
-Here we specified the output file type - intel hex, name of the input and output files. If you have multiple source files, then you need to compile each of them and specify all the obtained object files to avr-objcopy.
+Here we specified the output file type (Intel HEX) and the names of the input and output files. If you have multiple source files, then you need to compile each of them and specify all the obtained object files to avr-objcopy.
 
 Load the program into the uc:
 ```bash
 sudo avrdude -p m8535 -c usbasp -U flash:w:main.hex
 ```
 
-Note the sudo, Ubuntu, by default, will not allow avrdude to work with USB-ports without root privileges (adding rule to /etc/udev/rules.d/ can solve the issue). 
+Note the sudo, Ubuntu by default will not allow avrdude to work with USB ports without root privileges (adding a rule to /etc/udev/rules.d/ can solve the issue). 
 
-Here we have specified programming device (use stk200 for STK-200), specified target memory we want to write into (flash for flash, lfuze or hfuse for fuses), w - write, and path to file.
+Here we have specified the programming device (use stk200 for STK-200), the target memory we want to write into (flash for flash, lfuze or hfuse for fuses), w - write, and the path to the file.
 
-Entering all those commands everytime in console is tiring, I recommend to use make utility instead.
+Entering all those commands every time in the console is tiring; I recommend using the make utility instead.
 
 Makefile:
 ```makefile
@@ -165,7 +165,7 @@ And upload the program:
 sudo make load
 ```
 
-Compilling assembler (AVRA):
+Compiling assembler (AVRA):
 ```bash
 avra -I $(INCLUDEDIR) -fI -o $(FILE) $(FILE)
 ```

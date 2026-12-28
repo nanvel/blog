@@ -22,7 +22,7 @@ Key characteristics of AI agents include:
 
 Human vs agent:
 
-- True cretivity
+- True creativity
 - Common sense
 - Intuition
 - Emotional intelligence

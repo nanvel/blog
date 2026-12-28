@@ -4,21 +4,21 @@ created: 2013-02-16T00:00
 place: Starobilsk, Ukraine
 ---
 
-# Python way to create a unix daemon
+# The Python way to create a unix daemon
 
 We can easily put a program into background using '&':
 ```bash
 python myprogram.py &
 ```
 
-But that does not correctly detach the process from the terminal session that started it. So, if I'll close terminal, the program will be terminated.
+But that does not correctly detach the process from the terminal session that started it. So, if I close the terminal, the program will be terminated.
 
-Here are steps to create a proper daemon:
+Here are the steps to create a proper daemon:
 [http://www.steve.org.uk/Reference/Unix/faq_2.html#SEC16](http://www.steve.org.uk/Reference/Unix/faq_2.html#SEC16).
 
-[python-daemon](http://pypi.python.org/pypi/python-daemon/1.6) package allows us to create a proper unix daemon with ease.
+The [python-daemon](http://pypi.python.org/pypi/python-daemon/1.6) package allows us to create a proper unix daemon with ease.
 
-This is a small example of a daemon that saves current time to file every 10 seconds:
+This is a small example of a daemon that saves the current time to a file every 10 seconds:
 ```python
 # mydaemon.py
 import os

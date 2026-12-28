@@ -71,7 +71,7 @@ modified: 2021-10-02T14:32
 
 ### Tools
 
-- [Sublime Text 2](http://www.sublimetext.com/) - crossplatform code editor
+- [Sublime Text 2](http://www.sublimetext.com/) - cross-platform code editor
 - [Google PageSpeed Insights](http://developers.google.com/speed/pagespeed/insights/) (frontend performance analysis)
 - [Spinner gif generator](http://www.ajaxload.info/)
 - [Siege](http://www.joedog.org/siege-home/) - Load testing
@@ -85,7 +85,7 @@ modified: 2021-10-02T14:32
 - [Codility: Source, Assess, Interview and Hire top Programmers](https://codility.com/)
 - [Paper](https://www.dropbox.com/paper) from Dropbox, a flexible workspace that brings people and ideas together
 - Monitoring: Sentry, Kibana
-- [Gitter IM](https://gitter.im) for team communitction
+- [Gitter IM](https://gitter.im) for team communication
 - CI: [CircleCI](https://circleci.com/)
 - APM (Application Performance Monitoring): [DataDog](http://docs.datadoghq.com/)
 - [Docsify](https://docsify.js.org) - documentation website in md
@@ -100,7 +100,7 @@ modified: 2021-10-02T14:32
 
 - [Khoi Vinh's blog](https://www.subtraction.com/)
 - [Design at Google](https://design.google.com/)
-- [Tracy Osborn Web Design for Non Designers PyCon 2016](https://www.youtube.com/watch?v=uKpfO331DY4) at YouTube
+- [Tracy Osborn Web Design for Non Designers PyCon 2016](https://www.youtube.com/watch?v=uKpfO331DY4) on YouTube
 
 ### UI
 

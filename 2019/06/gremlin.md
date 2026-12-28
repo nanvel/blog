@@ -73,12 +73,12 @@ g.V().has('airport','code','AUS').out().as('a').out().as('b').
       path().by('code').from('a').to('b').limit(10)
 ```
 
-If edge exist:
+If an edge exists:
 ```groovy
 g.V().has('code','AUS').out('route').has('code','DFW').hasNext()
 ```
 
-Select edge between two vertices:
+Select an edge between two vertices:
 ```groovy
 g.V().has('code','MIA').outE().as('e').inV().has('code','DFW').select('e')
 ```
@@ -151,7 +151,7 @@ g.V().has('code','NCE').values('region').as('r').
       local(select('a').values('city','code','region').fold())
 ```
 
-If/than/else (choose):
+If/then/else (choose):
 ```groovy
 g.V().has('region','US-TX').choose(values('longest').is(gt(12000)),
                                    values('code'),
@@ -191,12 +191,12 @@ g.V().has('code','AUS').out().aggregate('nonstop').
      out().where(without('nonstop')).dedup().count()
 ```
 
-coalesce - return the first has result:
+coalesce - return the first one that has a result:
 ```groovy
 g.V(3).coalesce(out('fly'),__.in('contains')).valueMap()
 ```
 
-simplePath - do not trevel the same path again:
+simplePath - do not travel the same path again:
 ```groovy
 g.V().has('code','AUS').
       repeat(out().simplePath()).
@@ -204,7 +204,7 @@ g.V().has('code','AUS').
         path().by('code').limit(10)
 ```
 
-Create if not exist:
+Create if it does not exist:
 ```groovy
 g.V().has('code','XYZ').fold().coalesce(unfold(),addV().property('code','XYZ'))
 ```
@@ -271,7 +271,7 @@ All except `outV`, `inV`, `otherV` can accept labels as parameters.
 
 ## Best practices
 
-We start from looking for Vertices, and their number is lower than Edges.
+We start by looking for vertices, as their number is lower than that of edges.
 
 ### Labels
 
@@ -279,13 +279,13 @@ We start from looking for Vertices, and their number is lower than Edges.
 
 ### Double underscore
 
-`__` - is a result of the previous step. Use to avoid reserved names usage issues (`in` is reserved in groovy).
+`__` - is a result of the previous step. Use to avoid reserved name usage issues (`in` is reserved in groovy).
 
 ## Vocabulary
 
 ### Traversal
 
-Graph query is often referred to as a traversal.
+A graph query is often referred to as a traversal.
 
 Traversals that do not start with a V or E step are referred to as "anonymous traversals".
 
@@ -303,7 +303,7 @@ The unfold step turns the HashMap into a series of HashMap.Node elements.
 
 ### Side effect
 
-Can store values during a traversal but has no effect on what is passed on to the next step.
+Can store values during a traversal but have no effect on what is passed on to the next step.
 
 ### OLTP vs OLAP
 

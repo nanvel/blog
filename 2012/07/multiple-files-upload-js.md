@@ -5,7 +5,7 @@ modified: 2015-02-15T00:00
 place: Starobilsk, Ukraine
 ---
 
-# Multiple files uploading with Django and valums file-uploader
+# Multiple file uploading with Django and valums file-uploader
 
 ![Multiple files uploader](file_uploader.png)
 
@@ -18,9 +18,9 @@ Upload valums file-uploader:
 - [http://github.com/valums/file-uploader](http://github.com/valums/file-uploader) - deprecated
 - [https://github.com/Valums-File-Uploader](https://github.com/Valums-File-Uploader)
 
-Include fileuploader.js and fileuploader.css to your page.
+Include fileuploader.js and fileuploader.css in your page.
 
-Place it there You want to see uploader:
+Place it where you want to see the uploader:
 
 ```html
 <div id="file-uploader">
@@ -31,7 +31,7 @@ Place it there You want to see uploader:
 </div>
 ```
 
-Initialize file-uploader:
+Initialize the file-uploader:
 ```js
 var uploader = new qq.FileUploader({
     element: document.getElementById('file-uploader'),
@@ -39,7 +39,7 @@ var uploader = new qq.FileUploader({
 });
 ```
 
-My configuration for uploader shown on the image:
+My configuration for the uploader shown in the image:
 ```js
 image_uploader = new qq.FileUploader({
 element: lb.find('.js-image-uploader')[0]._,
@@ -149,7 +149,7 @@ def test_upload_image(self):
         self.assertTrue(os.path.exists(file_path))
 ```
 
-Check out also these:
+Also check out these:
 
 - [https://github.com/GoodCloud/django-ajax-uploader](https://github.com/GoodCloud/django-ajax-uploader)
 - [http://stackoverflow.com/questions/4750168/fileupload-with-django](http://stackoverflow.com/questions/4750168/fileupload-with-django)
@@ -163,8 +163,8 @@ File-uploader advantages:
 - cancel uploads
 - restrict file extensions and max/min file sizes
 - write your own validator
-- use your own templates for file-uploader widget
-- use your own styles for file-uploader widget
+- use your own templates for the file-uploader widget
+- use your own styles for the file-uploader widget
 - Drag&Drop feature is enabled by default
 
 ## Updates
@@ -175,8 +175,8 @@ New link: [http://valums-file-uploader.github.io/file-uploader](http://valums-fi
 
 **UPD 2013-07-07**
 
-Added django code example.
+Added a Django code example.
 
 **UPD 2015-02-15**
 
-Fixed language.
+Fixed the language.

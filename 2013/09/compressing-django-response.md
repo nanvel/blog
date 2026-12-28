@@ -4,9 +4,9 @@ created: 2013-09-17T00:00
 place: Starobilsk, Ukraine
 ---
 
-# [Django] Compress response generator output
+# [Django] Compress a response generator output
 
-Without compressing:
+Without compression:
 ```python
 from django.http import HttpResponse
 
@@ -24,7 +24,7 @@ def myview(request):
 return response
 ```
 
-Add magic:
+Add some magic:
 ```python
 from django.http import HttpResponse
 from gzip import GzipFile

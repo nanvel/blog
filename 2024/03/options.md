@@ -11,7 +11,7 @@ place: Bangkok, Thailand
 
 [Binance EU Options API](https://binance-docs.github.io/apidocs/voptions/en/#change-log)
 
-Eutopean Style Options: can be exercised only at expiration.
+European Style Options: can be exercised only at expiration.
 American Style Options: can be exercised at any time prior to expiration.
 
 Calls - options to buy.
@@ -21,26 +21,26 @@ Writing options = selling options.
 Fees:
 
 - transaction fee
-- excercise fee
+- exercise fee
 
 Strategies:
 
-- Bying calls: bullish
-- Selling calls: bearish (reading of position and receiving premium)
+- Buying calls: bullish
+- Selling calls: bearish (getting rid of position and receiving a premium)
 - Buying puts: bearish
-- Selling puts: receiving premium and accumulating position in the asset
-- Straddle: buying a Call and a Put Options of the same asset with identical Strike Prices and expiration dates
-- Strangle: same as straddle, but Call and Put Options do not have the same Strike Prices
+- Selling puts: receiving a premium and accumulating a position in the asset
+- Straddle: buying a Call and a Put Option of the same asset with identical Strike Prices and expiration dates
+- Strangle: same as a straddle, but the Call and Put Options do not have the same Strike Prices
 - Iron Condor
 - [Butterfly](https://3commas.io/blog/butterfly-option-strategy)
 
-Straddles work well when a trader believes an asset's price will move but is unsure in which direction so that they are protected regardless of the outcome. A strangle works well when an investor is certain of the direction of an asset's movement but would still like to hedge their position.
+Straddles work well when a trader believes an asset's price will move but is unsure in which direction, so that they are protected regardless of the outcome. A strangle works well when an investor is certain of the direction of an asset's movement but would still like to hedge their position.
 
 Spreads:
 - Vertical spread - different strike price
 - Horizontal spread - different expiration date
-- Diagonal spread - both strike price and expiration dates are different
-- bull call (basic vertical) - multi-leg call option strategy with both a right to buy and obligation to sell with the same expiration but different strikes
+- Diagonal spread - both strike price and expiration date are different
+- bull call (basic vertical) - multi-leg call option strategy with both a right to buy and an obligation to sell with the same expiration but different strikes
 - bear put
 
 Different strike price -> vertical spread.
@@ -50,7 +50,7 @@ Both -> diagonal spread.
 ## Greeks
 
 **Delta**: the rate of change of the option’s price attributable to a given change in the price of the underlying instrument.
-Positiove for calls (`0..1`) and negative for puts (`-1..0`).
+Positive for calls (`0..1`) and negative for puts (`-1..0`).
 
 **Gamma**: the rate of change of portfolio delta with a change in the underlying price.
 A high value of gamma means that the delta is more sensitive to the share price changes and vice versa.
@@ -74,14 +74,14 @@ Variants:
 - Bull Call Spread
 - Bear Put Spread
 - Long Put
-- Long Call (or Put) Batterfly
-- Short Call (or Put) Batterfly
+- Long Call (or Put) Butterfly
+- Short Call (or Put) Butterfly
 - Iron Condor
 - Long Straddle
 - Short Straddle
 - Long Strangle
 - Short Strangle
-- Broken Wing Batterfly
+- Broken Wing Butterfly
 
 [Options Trading Cheat-Sheet](https://www.valueray.com/cheatsheet/options)
 
@@ -195,7 +195,7 @@ OTHER:
 
 4 calls with the same expiry day:
 - Higher OTM strike (buy)
-- Middle ATM trike x2 (sell)
+- Middle ATM strike x2 (sell)
 - Lower OTM strike (buy)
 
 ## Vocabulary

@@ -25,9 +25,9 @@ at -> on -> in
 
 at 10:00
 on Sunday
-on 15-th of May
+on the 15th of May
 in July
-in Summer
+in summer
 in 1984
 
 09:30 AM
@@ -39,7 +39,7 @@ Half to 10
 Quarter to 10
 
 01:15 PM
-Qurter past 1
+Quarter past 1
 
 07:25 PM
 25 past 7
@@ -64,10 +64,10 @@ It will certainly happen.
 It certainly won't happen.
 
 It might happen
-I could happen
-I may happen
+It could happen
+It may happen
 
-It migh not happen
+It might not happen
 It may not happen
 
 ## No "will" after
@@ -99,7 +99,7 @@ Present continuous (process):
 
 Present perfect simple (fact):
 
-- I haven't watched TV for last 10 years.
+- I haven't watched TV for the last 10 years.
 
 Present perfect continuous (process):
 
@@ -107,7 +107,7 @@ Present perfect continuous (process):
 
 ## Replace by or replace with
 
-Replace by: is something was broken (broken -> new)
+Replace by: if something was broken (broken -> new)
 
 Replace with: try another, experiment (one -> another)
 
@@ -121,7 +121,7 @@ Use to do with:
 - allow
 - permit
 
-and -int with:
+and -ing with:
 
 - forbid
 - advise
@@ -143,14 +143,14 @@ I couldn't do it yesterday.
 I could do it now, but I don't want to.
 
 3 - a polite request:
-Could You tell me ...
+Could you tell me ...
 
 4 - future possibility:
 Prices could change next spring.
 
 ## Whether
 
-We always can replace whether with if.
+We can always replace whether with if.
 
 I don't know whether they want it or not.
 I don't know whether or not they want it.
@@ -158,7 +158,7 @@ I don't know whether they want it.
 
 Whether or not there had been a big bang singularity ....
 
-## Man ws men
+## Man vs men
 
 men and women are plural.
 
@@ -171,13 +171,13 @@ women - жінки.
 
 Friend's - one, friends' - many.
 
-## I have no time vs I don't have a time
+## I have no time vs I don't have time
 
-I have not time is stronger.
+"I have no time" is stronger.
 
 ## Tens + ones
 
-twenty-one, sevety-two.
+twenty-one, seventy-two.
 
 ## Raise vs rise
 
@@ -187,14 +187,14 @@ Sun is rising.
 Sunrise.
 Pay rise.
 
-## Indirect speach vs reported speach
+## Indirect speech vs reported speech
 
-Indirect speach:
-He said tha he was at home.
+Indirect speech:
+He said that he was at home.
 
 ## Worth ...ing
 
-Worth trying (not worth to try).
+Worth trying (not "worth to try").
 
 ## Few vs a few
 
@@ -253,7 +253,7 @@ I don't drink either tea or coffee.
 
 ## Until vs till
 
-till uses for time.
+till is used for time.
 
 ## Loose vs lose
 
@@ -267,11 +267,11 @@ Don't lose your keys!
 
 ## Been to
 
-I newer been to [country].
+I never been to [country].
 
 ## To make do
 
-I run out of coffee, I have to make do (обходитися) with tea.
+I ran out of coffee, I have to make do (обходитися) with tea.
 
 ## Agree and refuse
 

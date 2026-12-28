@@ -4,24 +4,24 @@ created: 2015-04-12T12:45
 place: Phuket, Thailand
 ---
 
-# DynamoDB in examples, Example 3: Toys store orders
+# DynamoDB in examples, Example 3: Toy store orders
 
-Lets imagine that we working on online toys store. Current task is:
+Let's imagine that we are working on an online toy store. The current task is:
 
-- track orders processing
-- save user/product purchases for analysing in future
-- save user purchases history
+- track order processing
+- save user/product purchases for analysis in the future
+- save the user's purchase history
 
-User order status may be equal to:
+A user's order status may be equal to:
 
 - in_progress
 - completed
 - canceled
 
-We need next methods to modify order:
+We need the following methods to modify an order:
 
-- create new order
-- update order status
+- create a new order
+- update the order status
 
 Methods to get orders:
 
@@ -246,5 +246,5 @@ if __name__ == '__main__':
 
 ## Reserved words
 
-Pay attention that I use ```order_status``` instead of ```status``` field name.
+Pay attention to the fact that I use ```order_status``` instead of ```status``` as the field name.
 DynamoDB has many [reserved words](http://docs.aws.amazon.com/amazondynamodb/latest/developerguide/ReservedWords.html) that can't be used inside UpdateExpression.

@@ -11,13 +11,13 @@ created: 2016-07-16T18:26
 
 ### う in です
 
-In "です" or "ます" the final "う" has completely dropped.
+In "です" or "ます" the final "う" is completely dropped.
 
 ### い and う between unvoiced consonants
 
 For example: すきです.
 
-## Consonants pronunciation
+## Consonant pronunciation
 
 ### "r" pronunciation
 

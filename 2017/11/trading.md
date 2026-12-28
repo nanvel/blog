@@ -25,8 +25,8 @@ Asset classes:
 - Equities (stocks) - invest directly in companies
 - Fixed income (bonds) - loans
 - Real estate investment trusts
-- Commodities (metals, agriculture products)
-- Exchange traded funds (ETFs) - exchange listed security that tracks a collection of other securities (indexes)
+- Commodities (metals, agricultural products)
+- Exchange-traded funds (ETFs) - exchange-listed security that tracks a collection of other securities (indexes)
 - Foreign exchange (Forex)
 - Financial derivatives - options and futures
 - Crypto
@@ -40,7 +40,7 @@ Trade styles:
 
 - Position traders
 - Trend traders
-- Swing traders (interested in capturing a move and isn't interested in holding assets that go sideways)
+- Swing traders (interested in capturing a move and not interested in holding assets that go sideways)
 - Day traders
 - Scalpers
 
@@ -50,16 +50,16 @@ Key differences:
 - win amount
 - time required
 
-Investors - giving money without sole intention of making money in nearest future. Supporting business, values it brings.
+Investors - giving money without the sole intention of making money in the near future. Supporting the business and the values it brings.
 
 ### Options
 
-Think about options as a way of renting assets for a set period without significant cost associated with a purchase.
+Think about options as a way of renting assets for a set period without the significant cost associated with a purchase.
 
-With options, potential loses and profits are not symmetrical. Loses are limited and profits are unlimited.
+With options, potential losses and profits are not symmetrical. Losses are limited and profits are unlimited.
 
 Option buyers, as a group, lose money over time, despite occasional lucky trades.
-Option writers, as a group, make steady money despite occasional loses.
+Option writers, as a group, make steady money despite occasional losses.
 
 There are two main types of option writers. Covered writers buy a stock and write options against it. Naked writers write calls and puts on stocks they don't own.
 
@@ -70,72 +70,72 @@ If the price goes up, then the buyers are more aggressive (they use market order
 
 Traders become aggressive because of fear of either missing out or losing.
 
-Even if a trade entry had a resoning logic, after the entry, trader often sucumb to the emotions of fear and regret and end up selling winners and hanging onto losers.
+Even if a trade entry had a reasoning logic, after the entry, traders often succumb to the emotions of fear and regret and end up selling winners and hanging onto losers.
 
-More risky assets are sold and the money is moved into safer assets (market rotation).
+Riskier assets are sold and the money is moved into safer assets (market rotation).
 It is not because the safer assets have room to advance, but because they are likely to hold their value better in an economic downturn.
 
-Selling of a stock can happen for many reasons: diversification, buying a huse, sending a kid to college. Buying has a single reason - expectation of the stock price going up.
+Selling of a stock can happen for many reasons: diversification, buying a house, sending a kid to college. Buying has a single reason - expectation of the stock price going up.
 
 ### Randomness and efficiency
 
-There is a theory that claims that market moves are a random walk and the future price can not be predicted.
-Although we can not predict price precisely, there are patterns in the market that occurs with probability high enough to use them in trading.
+There is a theory that claims that market moves are a random walk and the future price cannot be predicted.
+Although we cannot predict the price precisely, there are patterns in the market that occur with a probability high enough to use them in trading.
 
-Markets are efficient, unless we know if the market is trending or ranging.
-If the market is trending - we can benefit from it by following the trend; if ranging - buy lower and sell higher.
+Markets are efficient unless we know whether the market is trending or ranging.
+If the market is trending, we can benefit from it by following the trend; if ranging - buy lower and sell higher.
 
 ### What traders are looking at
 
 **Traders are looking at price**
 
-Once price increases - they experince fear of missing out and buying in (jumping into the train).
-Once price of an asset drops - they experience fear of losing.
-Once price is close to a significant price level (1$ for example), there is more excitement than if price gets to 0.95$. Also, support/resistance, ath, atl, and moving averages work in a similar way.
-If price is not volotile enough and do not produces opportunities in the chosen timeframe - traders move money to more promising instruments.
+Once the price increases, they experience fear of missing out and buy in (jump on the train).
+Once the price of an asset drops, they experience fear of losing.
+Once the price is close to a significant price level (1$ for example), there is more excitement than if the price gets to 0.95$. Also, support/resistance, ath, atl, and moving averages work in a similar way.
+If the price is not volatile enough and does not produce opportunities in the chosen timeframe, traders move money to more promising instruments.
 
 **Traders are looking at PnL**
 
-Once a trade PnL moves to negative - traders try to exit the trade at break-even or a small loss.
-If they didn't exit at a small loss/profit and moved to a large loss - they try to keep assets (don't sell at loss).
-Once price rallies again and get's close to break-even - they exit.
+Once a trade's PnL turns negative, traders try to exit the trade at break-even or a small loss.
+If they didn't exit at a small loss/profit and moved to a large loss, they try to keep assets (don't sell at a loss).
+Once the price rallies again and gets close to break-even, they exit.
 
-**Traders are looking at volumes** (loocking at top assets = top volume assets)
+**Traders are looking at volumes** (looking at top assets = top volume assets)
 
-The more volume - the more traders are looking at the asset, and so more are ready to jump in/out.
+The more volume, the more traders are looking at the asset, and so the more are ready to jump in/out.
 
 ### Retail traders
 
-The more visible setup (more clear, more time since formed), the more participants to expect.
+The more visible the setup (clearer, more time since it formed), the more participants to expect.
 
 Study candlestick patterns, price action.
 
-Retail traders are scared of large volume clusters in order book, by projecting their own trading volume they miscalculate the amount of effort required to break through a limit order wall (and often the wall is a fake one).
+Retail traders are scared of large volume clusters in the order book; by projecting their own trading volume, they miscalculate the amount of effort required to break through a limit order wall (and often the wall is a fake one).
 
-Put stop loss orders right after support where they are easily hunted by larger players (stops are not given enough space to breath).
+They put stop loss orders right after support where they are easily hunted by larger players (stops are not given enough space to breathe).
 
-Emotional, averaging down, taking losses personally and fighting back an asset, jumping in on a signal/news without proper analysis and plan.
+They are emotional, average down, take losses personally and fight back against an asset, and jump in on a signal/news without proper analysis and a plan.
 
 ### Large volume traders
 
 They are institutions, whales, coordinated groups of traders, insiders.
 
-A large amount of an asset under management causes trouble for them because they can not buy or sell at a specific price and fast.
-Large limit order in order book will show their intent and they don't want this.
-A large market order would move price significantly and the final price will be much worse than initial.
+A large amount of an asset under management causes trouble for them because they cannot buy or sell at a specific price and fast.
+A large limit order in the order book will show their intent, and they don't want this.
+A large market order would move the price significantly and the final price will be much worse than the initial one.
 
 They need time and other traders willing to sell at lower prices.
 
-Sideways market is a great place for them for buying in.
+A sideways market is a great place for them to buy in.
 Low volatility and relatively small volumes make many retail traders move money to other assets, selling to the large traders who are accumulating.
 
-The large traders are monitoring supply in the range, once there is no more retail traders are willing to sell - the price can be pushed lower looking for more selling (testing).
+The large traders are monitoring the supply in the range; once there are no more retail traders willing to sell, the price can be pushed lower looking for more selling (testing).
 
-Large drops in market price scare off participants invested in the trading instrument, causing them to sell their holdings and exacerbate the drop.
+Large drops in market price scare off participants invested in the trading instrument, causing them to sell their holdings and exacerbating the drop.
 
-Large traders may block large price advances by adding large fake sell limit orders. So they can make sure the price will not start a rally until they will have enough asset accumulated.
+Large traders may block large price advances by adding large fake sell limit orders. This way, they can make sure the price will not start a rally until they have accumulated enough of the asset.
 
-Once the asset has low liquidity and the large player accumulated enough of it, they can create an initialiation activity, that can be picked up by the retail traders. There can be a positive news to give a reason for the price increase.
+Once the asset has low liquidity and the large player accumulated enough of it, they can create an initiation activity that can be picked up by the retail traders. There can be positive news to give a reason for the price increase.
 
 Large market rallies generate investor confidence, causing more participants to buy more, recursively causing larger rallies.
 
@@ -143,7 +143,7 @@ Then the large trader sells the accumulated asset to the retail traders.
 
 Large traders like liquidity:
 
-- They are happy to consume large limit orders in order book because it does not move price
+- They are happy to consume large limit orders in the order book because it does not move the price
 - They know where stop loss orders are and hunt them
 
 Institutional activity signs:
@@ -152,18 +152,18 @@ Institutional activity signs:
 - Aggressive initiation activity
 - Strong rejection
 
-### Wall street
+### Wall Street
 
-Selling scalable products (10% annually is considered a very good result) to wealthy clients. Charging fee for looking after their money.
+Selling scalable products (10% annually is considered a very good result) to wealthy clients. Charging a fee for looking after their money.
 
-### Bots impact
+### Bots' impact
 
 Algorithmic trading now accounts for over 80% of the equity trading volume (2019).
 
 Bot classification:
 
-- Algorithmic expert advisors (EA) (human makes decisions, bot manages orders, risks, provides signals)
-- Fully automated (bot makes decisions)
+- Algorithmic expert advisors (EA) (a human makes decisions, a bot manages orders, risks, provides signals)
+- Fully automated (a bot makes decisions)
 
 > Bots are like startups: obviously some succeed; also obviously, most don't.
 >
@@ -177,7 +177,7 @@ Another market making strategy implemented by many bots is grid trading.
 Arbitrage (one exchange or cross-exchange) also just reduces inefficiencies (balances prices between markets).
 Arbitrage - take advantage of things trading at different prices on different exchanges or through different derivatives.
 
-They are basically not impacting price much, they are waiting for others to move price, jump in and make a profit.
+They are basically not impacting the price much; they wait for others to move the price, jump in and make a profit.
 
 > The flashcrash bot is one of our best bots.
 > A flashcrash is when prices on an exchange change very rapidly, and the bot exploits this by buying up cheap coins and selling when the price returns to normal levels.
@@ -185,23 +185,23 @@ They are basically not impacting price much, they are waiting for others to move
 >
 > Stephan de Haas
 
-Other bots could trade based on TA indicators, news, etc. They are just adding to the retail traders crowd.
+Other bots could trade based on TA indicators, news, etc. They are just adding to the retail trader crowd.
 
 ### Regime change
 
-Regime shift is caused by market structure or macroeconomic changes.
+A regime shift is caused by market structure or macroeconomic changes.
 
-Regimes are periods of mean-revertion and trending behaviors, high and low volatility. Each regime requires different strategies or or strategy parameters.
-Another regime is no clear regime, when price is random walking.
+Regimes are periods of mean-reversion and trending behaviors, high and low volatility. Each regime requires different strategies or strategy parameters.
+Another regime is no clear regime, when the price is randomly walking.
 Regimes can be different for different time horizons.
 
-Markets spend more time in mean-reversion regime than in trending.
+Markets spend more time in the mean-reversion regime than in trending.
 
 | Bull                  | Bear                  | Sideways              | Volatile                  |
 |--------------------   |--------------------   |--------------------   |-----------------------    |
 | Trend up              | Trend down            | Range bound           | No boundaries             |
 | Slow                  | Fast                  | Very slow             | Very fast                 |
-| Buy the deep          | Sell the rallies      | Buy support           | Lock in profits           |
+| Buy the dip           | Sell the rallies      | Buy support           | Lock in profits           |
 | Long positions        | Short positions       | Cycle positions       | Quick trades              |
 | Easiest               | Difficult             | Simple                | Lower time frame          |
 | Trend traders like    | Short sellers like    | Swing traders like    | Day traders like          |
@@ -221,7 +221,7 @@ Phases (Charles Dow):
 - Public participation
 - Distribution
 
-Smart money taking profits and selling to an increasingly eager public.
+Smart money is taking profits and selling to an increasingly eager public.
 
 ### Price action
 
@@ -233,7 +233,7 @@ When only price (candles) is taken into consideration.
 >
 > Charting and Technical Analysis by Fred McAllen
 
-Charts allow to see:
+Charts allow you to see:
 
 - Past performance
 - Highs
@@ -253,7 +253,7 @@ Support/resistance can be:
 - Fib lines
 - Round numbers
 
-The more times price touches support/resistance, the weaker it becomes.
+The more times the price touches support/resistance, the weaker it becomes.
 
 > There is no such thing as a quadruple bottom/top.
 
@@ -261,7 +261,7 @@ Separate real breakouts and fake breakouts:
 
 - A large move
 - Short time
-- Absense of the opposite party response
+- Absence of the opposite party response
 - High volume
 
 ### Volume
@@ -272,9 +272,9 @@ Wyckoff laws:
 
 - The law of supply and demand (when demand is greater than supply, then prices will rise to meet this demand, and conversely when supply is greater than demand then prices will fall, with the oversupply being absorbed as a result)
 - The law of cause and effect (a small amount of volume activity will only result in a small amount of price action)
-- The law of effort vs result (the price action on the chart should reflect volume action)
+- The law of effort vs result (the price action on the chart should reflect the volume action)
 
-Market weakness early signs:
+Early signs of market weakness:
 
 - Lower volume on advances
 - Higher volume on declines
@@ -303,7 +303,7 @@ Wholesalers are selling to retail traders and investors.
 
 Why markets move sideways:
 
-- Pending release of a fundamental news
+- Pending release of fundamental news
 - Selling and buying climax (warehouses are either being filled or emptied by the insiders)
 - Run into old areas of price, where traders have been locked into weak positions in previous moves
 
@@ -311,26 +311,26 @@ Divergence between volume and price: the volume of trading stops expanding and s
 
 Volume profile:
 
-- D - market is balanced. A sign of institutions accumulating volumes
-- P - aggressive buyers. Usually seen when market is in uptrend, at the possible end of downtrend
-- b - aggressive sellers. Downtrend of end of uptrend
+- D - the market is balanced. A sign of institutions accumulating volumes
+- P - aggressive buyers. Usually seen when the market is in an uptrend, or at the possible end of a downtrend
+- b - aggressive sellers. Downtrend or end of an uptrend
 - thin - strong uptrend or downtrend
 
 Order book, large volume at price:
 
 - Often can be found on significant levels (round prices, support/resistance)
 - Large numbers of stop orders can be found behind large volumes (that can cause a price spike after the price is broken)
-- Makes sense to put orders before large volumes, so there will be more chances for them to be executed
-- Makes sense to put stops behind large volumes, so there will be fewer chances for them to be executed
-- Price can be moved towards large volumes by large players, and then they can consume large liquidity at a good price and don't cause large price change
+- It makes sense to put orders before large volumes, so there will be more chances for them to be executed
+- It makes sense to put stops behind large volumes, so there will be fewer chances for them to be executed
+- Price can be moved towards large volumes by large players, and then they can consume large liquidity at a good price and not cause a large price change
 - Large volumes can be removed or moved a bit (if the intention was just price manipulation without the order to be executed)
-- Large volumes can be executed with market order shortly after being removed from the order book
+- Large volumes can be executed with a market order shortly after being removed from the order book
 
 ### Fibonacci
 
 Fibonacci retracement is a tool used to predict the pull-back of price after a period of growth based on a set of predetermined percentages: 23.6, 38.2, 50, 61.8, 78.6.
 
-Fibonacci extension is a tool used to find targets for growth after a pull-back. Commonly used 161.8, 200.
+Fibonacci extension is a tool used to find targets for growth after a pull-back. Commonly used: 161.8, 200.
 
 Combine fibonacci with trendlines and moving averages.
 
@@ -338,8 +338,8 @@ Combine fibonacci with trendlines and moving averages.
 
 Groups:
 
-- Trend-following (MACD; profitable when markets are moving, lead to whipesaws in trading ranges)
-- Oscillators (Stochastic; profitable in trading ranges, lead to premature and dangerous signals when begin to trend)
+- Trend-following (MACD; profitable when markets are moving, lead to whipsaws in trading ranges)
+- Oscillators (Stochastic; profitable in trading ranges, lead to premature and dangerous signals when the market begins to trend)
 - Miscellaneous
 
 Some indicators:
@@ -351,7 +351,7 @@ VWAP - Large institutional buyers and mutual funds use the VWAP ratio to help mo
 
 #### Open Interest
 
-If open interest rises when prices are in a trading range - it is a bearish sign.
+If open interest rises when prices are in a trading range, it is a bearish sign.
 
 ## Consistent profitability
 
@@ -386,7 +386,7 @@ Strategies can be found:
 > 
 > Quantitative Trading by Ernest P. Chan
 
-The goal is to have a strategy with high Sharpe ratio (low drowdown), so we can use higher leverage in order to achieve maximum long term growth.
+The goal is to have a strategy with a high Sharpe ratio (low drawdown), so we can use higher leverage in order to achieve maximum long-term growth.
 
 Strategy characteristics:
 
@@ -405,12 +405,12 @@ Strategy characteristics:
 >
 > Paul Tudor Jones
 
-Attention to profit is a sign of immature, attention to losses - sign or experience.
+Attention to profit is a sign of immaturity; attention to losses is a sign of experience.
 
 Parts of risk management:
 
 - Backtest and papertrade new strategies first
-- Cut loses short and maximize gains
+- Cut losses short and maximize gains
 - Position sizing
 - Fuses
 
@@ -440,7 +440,7 @@ Transaction costs:
 
 The appropriate benchmark of a long-only strategy is the return of a buy-and-hold position - the information ratio rather than the Sharpe ratio.
 
-#### Cut loses short and maximize gains
+#### Cut losses short and maximize gains
 
 Money is not made on entries; profits are only generated on the exit of a trade.
 
@@ -451,9 +451,9 @@ Exit strategies:
 - Exit signal
 - Stop price
 
-Have to try to maximize profits when right and minimize losses when wrong.
+One has to try to maximize profits when right and minimize losses when wrong.
 
-The primary tool of cutting loses short is stop loss, and the primary tool for maximizing gains is trailing stop (parabolic).
+The primary tool of cutting losses short is a stop loss, and the primary tool for maximizing gains is a trailing stop (parabolic).
 
 After a trade is entered, the risk/reward ratio is always shifting, and a trader must act based on how the trade plays out.
 
@@ -461,39 +461,39 @@ Booking partial gains as the asset is becoming profitable and raising stops to e
 
 Taking action to prevent a small loss from becoming a big loss should be considered a victory.
 
-Stop price can be calculated based on volatility (Average True Range can be used as a volatility indicator).
-Give some breath for stop price.
+The stop price can be calculated based on volatility (Average True Range can be used as a volatility indicator).
+Give the stop price some room to breathe.
 
-Stop should be applied if price is in momentum, otherwise - it could reverse fast.
-Stop is beneficial in momentum regime and harmful in mean-revertion.
+A stop should be applied if the price is in momentum; otherwise it could reverse fast.
+A stop is beneficial in a momentum regime and harmful in mean-reversion.
 
-Lower RR and higher win rate is more favorable than higher RR and lower win rate (if risk and reward are many times larger than commission) because easier to handle emotionally.
+Lower RR and higher win rate is more favorable than higher RR and lower win rate (if risk and reward are many times larger than commission) because it is easier to handle emotionally.
 
-It would be much more advantageous if we could proactively avoid those periods of time when the strategy is likely to incure loss.
+It would be much more advantageous if we could proactively avoid those periods of time when the strategy is likely to incur losses.
 
 #### Position sizing
 
-Keep 1-5% of account exposed to risk (use stop orders) per trade.
-Can be increased to 10% for small accounts.
+Keep 1-5% of the account exposed to risk (use stop orders) per trade.
+It can be increased to 10% for small accounts.
 
 Improperly sized positions affect the ability to be disciplined:
 
 - Sizing too large = more excited, frustrated, emotional, exhausted
 - Sizing too small = disinterest, boredom, sloppiness, lack of returns
 
-Leverage can be used to maximize strategy output. Should be chosen to withstand strategy maximum drawdown.
+Leverage can be used to maximize a strategy's output. It should be chosen to withstand the strategy's maximum drawdown.
 
 #### Fuses
 
-After a losing trade - take a break to reduce emotional decision-making.
+After a losing trade, take a break to reduce emotional decision-making.
 
-Bots should have fuses to stop when:
+Bots should have fuses that stop them in case of:
 
 - unusually high trading activity (runaway trades)
-- unexpected high daily volume
-- overlimits for a single trade volume
+- unexpectedly high daily volume
+- exceeded limits for a single trade volume
 
-Bots should be handling errors (closing positions, sending alerts, etc.).
+Bots should handle errors (closing positions, sending alerts, etc.).
 
 Risks:
 
@@ -510,31 +510,31 @@ Trade plan:
 - Where is the entry
 - Where and when is the stop loss
 - Where are the exits
-- What amout can be under risk
+- What amount can be at risk
 
-Should be rigid about rules and flexible about expectations from the market.
+One should be rigid about rules and flexible about expectations from the market.
 
 ### Psychology
 
 Behavioral finance studies irrational financial decision-making.
 
-If smart people would be able to be consistently profitable in trading, we would have many rich people.
+If smart people were able to be consistently profitable in trading, we would have many rich people.
 
 **Loss aversion** is the observation that human beings experience losses asymmetrically more severely than equivalent gains.
-Each next win gives less sattisfaction. Each loss adds to pain of previous loses.
+Each subsequent win gives less satisfaction. Each loss adds to the pain of previous losses.
 Negative emotions have a stronger impact than positive ones.
 According to one study, the pain of losing $100 still outweighs the happiness of gaining $240.
-Causes some traders to exit their profitable position too soon because pain from possibly losing some of the current profits outweights the pleasure from gaining higher profits.
+It causes some traders to exit their profitable position too soon because the pain from possibly losing some of the current profits outweighs the pleasure from gaining higher profits.
 
-There is a rational part in loss aversion, losses can lead to capital wiped out, even if size of wins is higher than of losses and chances for each outcome is 50/50 because any capital is limited.
+There is a rational part in loss aversion: losses can lead to capital being wiped out, even if the size of wins is larger than that of losses and the chances of each outcome are 50/50, because any capital is limited.
 
-**Endowment effect** causes traders to hold on to a losing position for too long. Demand much more to give up the asset than they would pay to aquire it.
+**Endowment effect** causes traders to hold on to a losing position for too long. They demand much more to give up the asset than they would pay to acquire it.
 
 **Status quo bias** causes traders to hold on to a losing position for too long. A preference for the current state of affairs.
 
-**Representativeness bias** - put too much weight on ecent experience and underweight long-term average.
+**Representativeness bias** - put too much weight on recent experience and underweight the long-term average.
 
-It is difficult to accept own mistakes and change.
+It is difficult to accept one's own mistakes and change.
 
 > Trading becomes easy once a trader learns to ignore her own personal opinions, stops trying to be right, stops focusing on making money, and instead focuses on the process of trading.
 >
@@ -548,11 +548,11 @@ Trading requires large time investments in experiments.
 
 Boredom associated with slow progress.
 
-Focus on enjoying (and getting good at) the process, without having any specific objectives in mind, the outcomes will be all-the-more rewarding.
+Focus on enjoying (and getting good at) the process, without having any specific objectives in mind; the outcomes will be all-the-more rewarding.
 
-Do not set expectations on a trade, it will ruin the trade (robs ability to appreaciate current reality).
+Do not set expectations for a trade; it will ruin the trade (it robs you of the ability to appreciate the current reality).
 
-Do not waste time on regrets and wishfull thinking.
+Do not waste time on regrets and wishful thinking.
 
 > You can lose your opinion, or you can lose your money.
 >
@@ -575,7 +575,7 @@ This is not a trader's job:
 
 ## Automated trading
 
-> A lot of us are in the business of quantitative trading because it is exiting, intellectually stimulating, financially rewarding, or perhaps it is the only thing we are good at doing.
+> A lot of us are in the business of quantitative trading because it is exciting, intellectually stimulating, financially rewarding, or perhaps it is the only thing we are good at doing.
 >
 > Quantitative Trading by Ernest P. Chan
 
@@ -585,10 +585,10 @@ This is not a trader's job:
 
 Client algorithmic trading infrastructure:
 
-- Communication with exchange (pulling market data and order entry)
+- Communication with the exchange (pulling market data and order entry)
 - Pulling historical market data
 - Risk management layer (handle errors, runaway trading)
-- Strategy implementation (quantitive part)
+- Strategy implementation (quantitative part)
 - Visualization, analytics
 - Signal research framework
 
@@ -596,7 +596,7 @@ Statistically significant signals (Medallion):
 
 - Identify anomalous patterns in historic pricing data
 - Make sure the anomalies were statistically significant, consistent over time, nonrandom
-- Identified pricing behavior could be explained in a reasonable way
+- The identified pricing behavior could be explained in a reasonable way
 
 > Markets are always changing and defeating automatic trading systems.
 > Yesterday's rigid rules will work less well today and will probably stop working tomorrow. A competent trader can adjust his methods when he detects trouble.
@@ -611,7 +611,7 @@ It can be used for adjusting strategies based on market conditions (predicting o
 
 ### Data
 
-Recent data can be not enough for testing, older data can be absolete.
+Recent data may not be enough for testing, while older data may be obsolete.
 
 ## Strategies
 
@@ -630,74 +630,74 @@ Statistical arbitrage:
 
 - Trend following (momentum) strategies (if it’s going up, it’s going to go up more)
 - Mean reversion strategies (time-series mean reversion) (if it’s going up, it’s going to go down)
-- [Pairs trading](https://alpaca.markets/learn/pairs-trading/) (cross-sectiona mean reversion) (check [the LTCM story](https://www.investopedia.com/terms/l/longtermcapital.asp))
+- [Pairs trading](https://alpaca.markets/learn/pairs-trading/) (cross-sectional mean reversion) (check [the LTCM story](https://www.investopedia.com/terms/l/longtermcapital.asp))
 - Seasonal trading (based on dates of year)
 - Bollinger Band Squeeze
 
 Market making:
 
-- Keep orders in ob at a worse price for others and wait for large market order (or multiple stops) to cause an impulse, close at a better price
-- In order to minimize quote assets required for multiple markets - submit order either after the fact of price drop/liquidations or when price is close to make an impulse (breaking through a large volume cluster or a level)
-- When the price drops where low and stays there for some time - buy (chances to drop lower are lower then go much higher)
+- Keep orders in ob at a worse price for others and wait for a large market order (or multiple stops) to cause an impulse, close at a better price
+- In order to minimize the quote assets required for multiple markets, submit an order either after a price drop/liquidations or when the price is close to making an impulse (breaking through a large volume cluster or a level)
+- When the price drops very low and stays there for some time, buy (chances to drop lower are smaller than to go much higher)
 - After a major decline, the risk of further decline diminishes while the opportunity for maximum profit increases
-- Grid trading (when market is in sideways)
+- Grid trading (when the market is sideways)
 
 Arbitrage:
 
-- Cross-exchanges arbitrage
+- Cross-exchange arbitrage
 - Triangular arbitrage
 
 Momentum:
 
 - Ride pumps and dumps
 - Spot price, volume, and orders momentum increase
-- Look for loss of momentum (failed to make lower low or higher high, double top/double bottom)
+- Look for loss of momentum (failed to make a lower low or higher high, double top/double bottom)
 
 TA-based:
 
 - Bollinger Band (deviation from moving averages)
 - Build levels based on Volume-price charts
 - Trend trading
-- If an asset fails to make a higher high - sign of weakness
+- If an asset fails to make a higher high, it is a sign of weakness
 - Use ichimoku cloud
 - Automatically identify supports/resistance/trend lines
-- Trade break outs (triggering of stops)
-- Trade pull backs (rejections)
+- Trade breakouts (triggering of stops)
+- Trade pullbacks (rejections)
 - Spot accumulation and distribution
-- Break out from pennant
+- Breakout from a pennant
 - Candles getting shorter and shorter (not enough traders willing to sell/buy at the price)
-- Channel break out
-- If the price is approaching slow - move it, if fast - executed, sell higher on rebounce (break out)
+- Channel breakout
+- If the price is approaching slowly - move it, if fast - let it execute, sell higher on the rebound (breakout)
 - Round numbers are significant
-- Wait for narrowing and put entries at both sides
+- Wait for narrowing and put entries on both sides
 - For areas without support/resistance - use fib
-- Disbalance in candles grow with volume grow
+- Imbalance in candles grows as volume grows
 
-OB based:
+OB-based:
 
-- Large volumes in ob attract price (because large amounts can be bought/sold without impacting price)
-- Find sentiment by looking at orderbook - more buy orders/volumes = bull (count only long time standing orders)
-- Identify iceberg / real orders in order books by how they behave when price hit them
+- Large volumes in ob attract price (because large amounts can be bought/sold without impacting the price)
+- Find sentiment by looking at orderbook - more buy orders/volumes = bull (count only long-standing orders)
+- Identify iceberg / real orders in order books by how they behave when the price hits them
 - Dynamic stops and take profit points based on ob
 
 Volume clusters:
 
-- When price goes up and many sale orders coming - there is resistance
+- When the price goes up and many sell orders are coming in, there is resistance
 
 Pair trading:
 
-- Two assets correlated, and then not - create short + long positions
+- Two assets are correlated, and then not - create short + long positions
 
 Investment:
 
 - Buy and hold
 - Buy new tokens not yet listed on major exchanges
 - Use rich lists to understand accumulation/distribution by large accounts
-- Look for institutional activities
-- Buy in small amounts once price is in the range
-- Buy something that had large volumes before and now - low price and volume
-- Buy tokens have real usage (exchange tokens, game tokens, defi, coins host other tokens on their chains, etc.)
-- Correlation between 2 assets, move from one to another if more potential
+- Look for institutional activity
+- Buy in small amounts once the price is in the range
+- Buy something that had large volumes before and now has low price and volume
+- Buy tokens that have real usage (exchange tokens, game tokens, defi, coins that host other tokens on their chains, etc.)
+- Correlation between 2 assets, move from one to another if it has more potential
 
 > Buy when there's blood in the streets,
 > even if the blood is your own.
@@ -706,63 +706,63 @@ Investment:
 
 Other:
 
-- Watchers on rich list
-- Buy before the pay day (people accumulating from salaries)
+- Watchers on the rich list
+- Buy before the pay day (people accumulate from salaries)
 - Identify supply testing
-- Pullbacks on low volume - pull back if not supported
+- Pullbacks on low volume - the price pulls back if not supported
 - Trade on news (momentum is driven by slow diffusion of news)
 - If price moves too quickly - stop entering the market
 - If the broader market falls quickly - stop buying
 - Know orders priority - FIFO or by size?
-- Exit on stop and buy deeper
-- Wait for candlestick to close
+- Exit on stop and buy lower
+- Wait for the candlestick to close
 - Analyze executed orders
 - Use trailing or ladder stops
-- Consider time and dow
-- Create zones, when enter - buy, exit - sell, enter next one - buy ... (better exit and enter lower than keep losing position open)
-- Look for setups where small movement will invalidate the setup (so profit/loss ratio is higher)
+- Consider time and day of the week
+- Create zones, on entering - buy, on exiting - sell, on entering the next one - buy ... (better to exit and enter lower than keep a losing position open)
+- Look for setups where a small movement will invalidate the setup (so the profit/loss ratio is higher)
 - Estimate stops by cluster info
-- When btc drop - other drop even more? Arbitrage?
-- Lower capital when start losing
+- When btc drops, do others drop even more? Arbitrage?
+- Lower the capital when you start losing
 - [Harmonic Trading Patterns](https://forextraininggroup.com/a-guide-to-harmonic-trading-patterns-in-the-currency-market/)
 - Cross-section mean reversion means that the cumulative returns of the instruments in a basket will revert to the cumulative return of the basket
-- Breached support/resistence - research in the currencies markets indicated that once support/resistence are breached, prices will go further down/up for a while
-- Stop hunting is a high-frequency trading that relies on triggering stop orders that typically populate round numbers near the current market price
+- Breached support/resistance - research in the currency markets indicated that once support/resistance is breached, prices will go further down/up for a while
+- Stop hunting is high-frequency trading that relies on triggering stop orders that typically populate round numbers near the current market price
 
 ## Business
 
-Difference between trading and other small businesses: no marketing if you manage only your own money, otherwise your perfomance is the best marketing.
+The difference between trading and other small businesses: no marketing if you manage only your own money; otherwise, your performance is the best marketing.
 
-High Sharpe ration is much easier to achieve with smaller account.
+A high Sharpe ratio is much easier to achieve with a smaller account.
 
 ## Vocabulary
 
 Gambling - when odds are unknown and wishing for luck.
 
-[Sharpe Ratio](http://web.stanford.edu/~wfsharpe/art/sr/sr.htm) - consistency of returns. Helps investors to understand the return of an investment compared to its risk.
+[Sharpe Ratio](http://web.stanford.edu/~wfsharpe/art/sr/sr.htm) - consistency of returns. Helps investors understand the return of an investment compared to its risk.
 When < 1 - not suitable for a stand-alone strategy. Profitable almost every month - > 2, profitable almost every day - > 3.
 
-Black swan (fat tail) events - unexpected events (black swan was discovered in Australia in XVII century).
+Black swan (fat tail) events - unexpected events (a black swan was discovered in Australia in the XVII century).
 
 Alpha is the ability to predict the future (additional return over a naive forecast).
 
-Alpha decay - decreasing of strategy performance. Happens when many are trading the same strategy. Alpha shows how much the strategy outperforms the market on a risk-adjusted basis.
+Alpha decay - a decrease in strategy performance. Happens when many are trading the same strategy. Alpha shows how much the strategy outperforms the market on a risk-adjusted basis.
 
-Data snooping bias - when strategy has many parameters and oveoptimized to perform on historical dataset and may perform purely on new data.
+Data snooping bias - when a strategy has many parameters and is over-optimized to perform on a historical dataset, and may perform poorly on new data.
 
-Look ahead bias - using data that should not be available at the moment in backtest.
+Look-ahead bias - using data that should not be available at the moment in a backtest.
 
-Strategy capacity - how much a strategy can absorb without negative impacting its returns.
+Strategy capacity - how much a strategy can absorb without negatively impacting its returns.
 
-High frequency trading - automated trading where trades are closed in the same day.
+High frequency trading - automated trading where trades are closed on the same day.
 
 Kelly formula - a formula that determines the optimal leverage and capital allocation while balancing returns versus risks.
 
 DoM - Depth of Market.
 
-Brakout - an asset price moving outside a defined support or resistance level with increased volume.
+Breakout - an asset price moving outside a defined support or resistance level with increased volume.
 
-Mechanical vs Discretionary systems - some people use strictly defined systems that leave very little room for personal judgement - we call them mechanical traders. Others use system that leave plenty of room for personal decisions - discretionary traders. Mechanical delivers more steady results, the most successful traders are discretionary. 
+Mechanical vs Discretionary systems - some people use strictly defined systems that leave very little room for personal judgement - we call them mechanical traders. Others use systems that leave plenty of room for personal decisions - discretionary traders. Mechanical systems deliver steadier results; the most successful traders are discretionary. 
 
 ## Links
 
@@ -783,7 +783,7 @@ Brockers:
 
 Charting:
 
-- [Coinigy](https://www.coinigy.com/) - great number of cryptocurrency exchanges
+- [Coinigy](https://www.coinigy.com/) - a great number of cryptocurrency exchanges
 - [TradingView](https://uk.tradingview.com/)
 - [BitcoinWisdom](https://bitcoinwisdom.com/) - clear and user-friendly
 - [TrendSpider](https://trendspider.com/)
@@ -850,12 +850,12 @@ Open source:
 - [Crypto-Signal](https://github.com/CryptoSignal/crypto-signal)
 - [Node Binance Trader](https://github.com/bitcoinvsalts/node-binance-trader)
 - [Deep trader](https://github.com/deependersingla/deep_trader) - uses ml
-- [Bitcoin trader](https://github.com/pirate/bitcoin-trader) - nice idea about small buys
+- [Bitcoin trader](https://github.com/pirate/bitcoin-trader) - a nice idea about small buys
 - [Crypto Signal](https://github.com/CryptoSignal/crypto-signal)
 - [BX-bot](https://github.com/gazbert/bxbot)
-- [Indicators wiout TA-lib](https://gist.github.com/imtaehyun/8a6223142e07eaf1ef2215de10ca7a5d)
+- [Indicators without TA-lib](https://gist.github.com/imtaehyun/8a6223142e07eaf1ef2215de10ca7a5d)
 - [Quant-trading](https://github.com/je-suis-tm/quant-trading)
-- [bta-lib](https://github.com/mementum/bta-lib) - a pandas based Technical Analysis Library
+- [bta-lib](https://github.com/mementum/bta-lib) - a pandas-based Technical Analysis Library
 - [Optuna](https://github.com/optuna/optuna) - a hyperparameter optimization framework
 - [Charting Library](https://github.com/klinecharts/KLineChart)
 
@@ -901,7 +901,7 @@ Analytics:
 - [Coinmarketcap](https://coinmarketcap.com)
 - [CoinGecko](https://www.coingecko.com/en)
 - [BitScreener](https://bitscreener.com) - further chart analysis, recent related news
-- [AtomSignal](https://www.atomsignal.com) - excanges monitiring, tracking buy and sell walls
+- [AtomSignal](https://www.atomsignal.com) - exchange monitoring, tracking buy and sell walls
 - [WenMoon](http://wenmoon.com) - useful for research
 - [BitcoinTalk](https://bitcointalk.org) - new altcoin announcements, fundamental analysis
 - [Babypips](https://www.babypips.com/)
@@ -916,14 +916,14 @@ Analytics:
 - [Dune analytics](https://dune.xyz/)
 - [DEX screener](https://dexscreener.com/)
 - [DEX tools](https://developer.dextools.io/)
-- [Importend turning points](https://www.barchart.com/crypto/quotes/%5EBTCUSD/cheat-sheet)
+- [Important turning points](https://www.barchart.com/crypto/quotes/%5EBTCUSD/cheat-sheet)
 
 Signals:
 
 - [100-eyes](https://www.100-eyes.com/)
 - [Crypto Currency Alerting](https://cryptocurrencyalerting.com/)
 - [CScalp Trader signals](https://t.me/daytrader_signals)
-- [Mining Humster](https://www.mininghamster.com/)
+- [Mining Hamster](https://www.mininghamster.com/)
 - [Signals Blue](https://signals.blue/) (230 pounds/month)
 - [Crypto Alarm](https://cryptoalarm.net/) (270$/month)
 - [Crypto Base Scanner](https://www.cryptobasescanner.com/)

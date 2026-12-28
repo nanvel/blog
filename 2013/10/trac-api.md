@@ -6,7 +6,7 @@ place: Starobil's'k, Ukraine
 
 # Trac api
 
-There are many ways to install trac, I use the next one:
+There are many ways to install trac; I use the following one:
 
 ```bash
 # apt-get install apache2-utils # for ubuntu
@@ -33,7 +33,7 @@ tracd -p 8020 -s --basic-auth="*,/PATH_TO_TRAC/mytrac/.htpasswd,realm" /PATH_TO_
 # navigate to http://127.0.0.1:8020
 ```
 
-Using trac api to create a new ticket:
+Using the trac api to create a new ticket:
 ```python
 import xmlrpclib
 

@@ -56,7 +56,7 @@ Run (for web app):
 docker run -p 4000:80 <image tag>
 ```
 
-In background (detached mode):
+In the background (detached mode):
 ```bash
 docker run -d <image tag>
 ```
@@ -116,7 +116,7 @@ docker run --net=my_network ...
 
 ## Troubleshooting
 
-In case of failed image build, use --debug key:
+In case of a failed image build, use the --debug flag:
 
 ```bash
 image build --debug
@@ -127,7 +127,7 @@ sh into the image:
 docker run -it <container id> bash
 ```
 
-On OSX I have an error when I run shub image build for first time: Detected error connecting to Docker daemon's host.
+On OSX, I get an error when I run shub image build for the first time: Detected error connecting to Docker daemon's host.
 
 Try this to solve it:
 ```bash
@@ -202,7 +202,7 @@ services:
       - "54321:5432"
 ```
 
-`PYTHONDONTWRITEBYTECODE` - instructs not to write `.pyc` files.
+`PYTHONDONTWRITEBYTECODE` - instructs Python not to write `.pyc` files.
 
 ### Swarm
 

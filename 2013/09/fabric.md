@@ -4,7 +4,7 @@ created: 2013-09-07T00:00
 place: Starobilsk, Ukraine
 ---
 
-# Fabric helps to escape repeatable and annoying work
+# Fabric helps to escape repetitive and annoying work
 
 ![Fabric](fabric.jpg)
 
@@ -26,11 +26,11 @@ with fabric I just do:
 fab deploy
 ```
 
-Fabric is such sort of things that hard to understand, but when You become familiar with it, many things become much easier to do.
+Fabric is one of those things that are hard to understand, but when you become familiar with it, many things become much easier to do.
 
-Fabric should be installed only on development machine, so I add ```Fabric``` to ```requirements/dev.txt```.
+Fabric should be installed only on the development machine, so I add ```Fabric``` to ```requirements/dev.txt```.
 
-Next step, after Fabric installation, is creating ```fabfile.py``` (I place it in a project root).
+The next step, after Fabric installation, is creating ```fabfile.py``` (I place it in the project root).
 
 ```fabfile.py``` for example:
 ```python
@@ -61,21 +61,21 @@ def deploy():
         sudo('/etc/init.d/project_fastcgi restart')
 ```
 
-```run``` function runs a shell command on a remote host.
-```sudo``` function runs a shell command on a remote host, with superuser privileges.
-```cd``` adds prefix to paths on a remote server.
+The ```run``` function runs a shell command on a remote host.
+The ```sudo``` function runs a shell command on a remote host, with superuser privileges.
+```cd``` adds a prefix to paths on a remote server.
 ```env.hosts``` - global host list used when composing per-task host lists.
 ```env.user``` - username used when making SSH connections (default - local username).
 ```env.password``` - used to explicitly set your default connection or sudo password if desired.
 
-Password should be specified in MY_SEVER_PASS environment variable:
+The password should be specified in the MY_SEVER_PASS environment variable:
 ```bash
 export MY_SEVER_PASS=mypass
 ```
 
-Fabric will prompt you to enter a password if password isn’t set or doesn’t appear to be valid. 
+Fabric will prompt you to enter a password if the password isn’t set or doesn’t appear to be valid. 
 
-Fabric can run commands on local machine as well:
+Fabric can run commands on a local machine as well:
 ```python
 from fabric.api import local
 
@@ -85,11 +85,11 @@ def commit_and_push():
     local('git push origin master')
 ```
 
-```local``` - run a shell command on local machine.
+```local``` - run a shell command on the local machine.
 
-```cd``` works only for path on remote server, for path on local machine ```lcd``` context manager should be used instead.
+```cd``` works only for paths on the remote server; for paths on the local machine, the ```lcd``` context manager should be used instead.
 
-Next example - create backups on remote server and copy them to local machine:
+Next example - create backups on a remote server and copy them to the local machine:
 ```python
 import datetime
 
@@ -136,9 +136,9 @@ def get_media_dump():
 ```
 
 ```get``` - download one or more files from a remote host.
-Remote path can be file or directory.
+The remote path can be a file or a directory.
 
-Opposite to ```get``` exists ```put``` command:
+The opposite of ```get``` is the ```put``` command:
 ```put``` - upload one or more files to a remote host.
 
 Links:

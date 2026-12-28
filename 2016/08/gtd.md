@@ -1,7 +1,7 @@
 ---
 tags: [blog, gtd]
 image: /2016/08/urgency.png
-description: I put here some notes I made after reading Getting Things Done book and a few other books. So some things are absent in GTD technique and a lot of things from the original technique is omitted
+description: Here are some notes I made after reading the Getting Things Done book and a few other books. So some things are absent from the GTD technique and a lot of things from the original technique are omitted
 keywords: getting things done,gtd,external brain,project management
 created: 2016-08-29T21:23
 modified: 2024-01-01T20:14
@@ -12,7 +12,7 @@ place: Phuket, Thailand
 
 [TOC]
 
-I put here some notes I made after reading [Getting Things Done](#gtd) book and a few other books. So some things are absent in GTD technique and a lot of things from the original technique are omitted.
+Here are some notes I made after reading the [Getting Things Done](#gtd) book and a few other books. So some things are absent from the GTD technique and a lot of things from the original technique are omitted.
 
 ## Vertical planning
 
@@ -36,7 +36,7 @@ Redefine your goals periodically.
 
 ## Horizontal planning
 
-Create projects (project - any outcome requiring more than one step that you're committed to achieve within a year) for everything you are going to accomplish. Use "External brain" to store your projects.
+Create projects (project - any outcome requiring more than one step that you're committed to achieving within a year) for everything you are going to accomplish. Use an "External brain" to store your projects.
 
 ### Reviews
 
@@ -56,13 +56,13 @@ External brain - tools that can do routine categorization and remembering for us
 >
 > Vannevar Bush, As We May Think, 1945
 
-Thoughts, ideas, links, etc. may be useful in future.
+Thoughts, ideas, links, etc. may be useful in the future.
 
 I don't need to remember, I write it all.
 
 #### Calendar
 
-All unfinished in any way things must be captured into a **trusted** system outside your brain.
+All things that are unfinished in any way must be captured into a **trusted** system outside your brain.
 Set up reminders and forget.
 
 #### Lists
@@ -71,8 +71,8 @@ Lists:
 - Someday/Maybe
 - Books to read
 - Movies to watch
-- Music to listen
-- Trips to go
+- Music to listen to
+- Trips to go on
 - Web sites to surf
 - Events to attend
 - Ideas (general)
@@ -89,7 +89,7 @@ The Importance Vs Urgency Matrix (attributed to President Eisenhower and popular
 
 ![The Importance Vs Urgency Matrix](urgency.png)
 
-**Important/Not urgent** is the place where magic happens. Executing actions from this category you moving your most exciting projects forward.
+**Important/Not urgent** is the place where the magic happens. Executing actions from this category, you move your most exciting projects forward.
 
 About procrastination: [Inside the mind of a master procrastinator | Tim Urban](https://www.youtube.com/watch?v=arj7oStGLkU).
 
@@ -108,7 +108,7 @@ Execution may be one of:
 - Incubate (might need to be done later, but there is no exact date known)
 - Delegate it
 - Reference (potentially useful information)
-- Put it into a trash bin (if an action is no more required)
+- Put it into a trash bin (if an action is no longer required)
 
 #### Do it now
 
@@ -118,13 +118,13 @@ Execution may be one of:
 
 #### Schedule it
 
-Schedule and forget. It's a waste of time and energy (literally, a human brain consumes about 20% of energy produced by the human body) to keep thinking about something you make no progress on.
+Schedule and forget. It's a waste of time and energy (literally, a human brain consumes about 20% of the energy produced by the human body) to keep thinking about something you make no progress on.
 
 > This consistent, unproductive preoccupation with all the things we have to do is the single largest consumer of time and energy.
 >
 > Kerry Gleeson
 
-Reminder must be reliable. Must be a place I know I will, without fail, look.
+A reminder must be reliable. It must be in a place I know I will, without fail, look.
 
 ### Next action
 
@@ -132,7 +132,7 @@ Each project in progress must have a next action specified.
 
 ### Frustration
 
-Happens because of unfilled agreements.
+It happens because of unfulfilled agreements.
 
 How to solve:
 
@@ -160,7 +160,7 @@ GTD essential: recognizes anything that has your attention (concerns, worries, p
 
 ### Next action
 
-Next action - the next physical, visible activity that progress something toward completion. It is specific enough so that you know where it happens, and with what tools (if any). What "doing" looks like.
+Next action - the next physical, visible activity that progresses something toward completion. It is specific enough so that you know where it happens, and with what tools (if any). What "doing" looks like.
 
 > Wisdom consists not so much in knowing what to do in the ultimate as in knowing what to do next.
 >
@@ -168,13 +168,13 @@ Next action - the next physical, visible activity that progress something toward
 
 ### Project
 
-Project - any outcome requiring more than one step that you're committed to achieve within a year.
+Project - any outcome requiring more than one step that you're committed to achieving within a year.
 
 ### Discipline
 
-Discipline is when you are tired, you want to turn off the alarm and sleep in, but you get up and do what needs to be done.
+Discipline is when you are tired and you want to turn off the alarm and sleep in, but you get up and do what needs to be done.
 Discipline is when you do what you do not want to do now, so you can get what you do want in your life later.
-Stop chasing for motivation and get discipline.
+Stop chasing motivation and get discipline.
 
 ## CheatSheet
 

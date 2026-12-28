@@ -10,8 +10,8 @@ Sufficient - достатній
 Salmon - лосось
 Grease - мастило
 Threats - загрози
-To be aimed at - спрямовуваний на
-To payoff - розплатится
+To be aimed at - спрямований на
+To pay off - розплатитися
 To clear debts - повернути борги
 To opt for - обрати
 Embarrassed - зніяковілий, збентежений
@@ -97,7 +97,7 @@ Self-esteem - самооцінка
 Coward - боягуз
 Assertive - цілеспрямований, впертий
 Superficial - поверхневий
-Hot headed, hot tempered - запальний
+Hot-headed, hot-tempered - запальний
 To pour - наливати
 Hostile - ворожий
 Hospitable - гостинний
@@ -109,7 +109,7 @@ Tenant - орендар
 To deny - заперечувати
 Residential area - житловий (спальний) район
 A tycoon - магнат, олігарх
-To be accustomed to ... - звикнув до
+To be accustomed to ... - звикнути до
 A bun - булочка
 A pie - пиріг
 A love affair - роман

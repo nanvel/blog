@@ -11,14 +11,14 @@ place: Phuket, Thailand
 
 [Terraform home page](https://www.terraform.io/)
 [Terraform Documentation](https://www.terraform.io/docs/index.html)
-[Terraform best pratices](https://github.com/hashicorp/best-practices/blob/master/terraform/providers/aws/README.md)
+[Terraform best practices](https://github.com/hashicorp/best-practices/blob/master/terraform/providers/aws/README.md)
 
 Terraform is a tool for building, changing, and versioning infrastructure safely and efficiently.
 
 !!! note "Infrastructure as Code"
     Infrastructure is described using a high-level configuration syntax. This allows a blueprint of your datacenter to be versioned and treated as you would any other code. Additionally, infrastructure can be shared and re-used.
 
-Terraform allows to write code that is specific to each provider, taking advantage of that provicer's unique functionality, but to use the same language and toolset.
+Terraform allows writing code that is specific to each provider, taking advantage of that provider's unique functionality, while using the same language and toolset.
 
 Initial release: 2014.
 
@@ -37,7 +37,7 @@ Commands:
 - get
 - plan
 - apply
-- graph (use [Graphviz](http://dreampuf.github.io/GraphvizOnline/) to vizualize)
+- graph (use [Graphviz](http://dreampuf.github.io/GraphvizOnline/) to visualize)
 - destroy
 
 AWS ENV:
@@ -47,7 +47,7 @@ AWS ENV:
 
 ## Syntax
 
-### Input varaibles
+### Input variables
 
 ```text
 variable "<name>" {
@@ -64,13 +64,13 @@ Providing a variable value:
 - default value
 - user prompt
 
-Type options (terrafomr can gues the type):
+Type options (terraform can guess the type):
 
 - string
 - list
 - map
 
-### Outputs variables
+### Output variables
 
 ```text
 output "<name>" {
@@ -88,7 +88,7 @@ A data source represents a piece of read-only information that is fetched from t
 
 ## Tips
 
-Starting service on image setup:
+Starting a service on image setup:
 ```text
 resource "aws_instance" "app" {
 	...
@@ -101,13 +101,13 @@ resource "aws_instance" "app" {
 ```
 `user_data` - a script that executes when the server is booting.
 
-### Don't put terraform state under version control
+### Don't put the terraform state under version control
 
 Problems:
 
-- someone can forget to push it after changes was applied
-- someone can forget to pull the latest version before applyying new changes
-- all secrets are stored in plain text in state file
+- someone can forget to push it after changes were applied
+- someone can forget to pull the latest version before applying new changes
+- all secrets are stored in plain text in the state file
 
 Use remote state storage. Available options:
 
@@ -153,9 +153,9 @@ Resource folder:
 - `vars.tf`
 - `outputs.tf`
 
-### Templet files
+### Template files
 
-Use templates files instead of interpolation, for large scripts.
+Use template files instead of interpolation for large scripts.
 
 ### Module versioning
 
@@ -187,7 +187,7 @@ Use `count`.
 
 ### Infrastructure as Code
 
-Infrastructure as Code (IAC) - write and execute code to define, deploy, and update your infrastructure.
+Infrastructure as Code (IaC) - write and execute code to define, deploy, and update your infrastructure.
 
 ## Links
 

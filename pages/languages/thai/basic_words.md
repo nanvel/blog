@@ -10,8 +10,8 @@ modified: 2017-11-12T12:15
 
 ## Polite particles
 
-ครับ - for male speaker
-ค่ะ - for female speaker
+ครับ - for male speakers
+ค่ะ - for female speakers
 ... หน่อยครับ - ... please
 
 ## Yes, not
@@ -19,7 +19,7 @@ modified: 2017-11-12T12:15
 ใช่ - yes
 ไม่ - not
 ยังครับ - not yet
-ไน่มีอะไร - there is nothing (an anwer to อะไร)
+ไน่มีอะไร - there is nothing (an answer to อะไร)
 ไม่ใช่ - I am not (negative to be)
 
 ## You, me, he, she, it
@@ -74,7 +74,7 @@ modified: 2017-11-12T12:15
 ## Very much, a little bit
 
 มาก - very much
-นิดหน่อย - a littl bit
+นิดหน่อย - a little bit
 พอแล้ว - enough for now (พอ - enough)
 
 ## Questions
@@ -102,7 +102,7 @@ modified: 2017-11-12T12:15
 วัน - day
 วันนี้ - today (this day)
 พรุ่งนี้ - tomorrow
-เมื่อวานซืน - day before yesterday
+เมื่อวานซืน - the day before yesterday
 สัปดาห์ - week
 สัปดาห์นี้ - this week
 เดือน - month
@@ -120,7 +120,7 @@ you กำลัง do - adds continuous (doing)
 นานเท่าไร - how much time it takes (how long)?
 เช้า - morning
 โมง - o'clock
-กลางคืน - night time
+กลางคืน - nighttime
 หลังจาก - after
 บ่าย - afternoon
 เทียง - midday
@@ -141,7 +141,7 @@ you กำลัง do - adds continuous (doing)
 กลับมา - come back
 ลืน - to forget
 ซื้อ - to buy
-ซื้อของ - to shopping (to buy things)
+ซื้อของ - to go shopping (to buy things)
 เปลี่ยน - to change
 เติม - to fill
 เรียน - to study
@@ -229,7 +229,7 @@ you กำลัง do - adds continuous (doing)
 
 ตัว - for animals, clothes, furniture.
 
-Tip: if don't remember or not sure, use the same word.
+Tip: if you don't remember or not sure, use the same word.
 
 ## Daily
 
@@ -243,19 +243,19 @@ Tip: if don't remember or not sure, use the same word.
 ไม่ครับขอบคุณ - No, thank you!
 คุณมาจากที่ไหนครับ - Where are you from?
 คุณชื่ออะไรครับ - What is your name?
-คุณเป็นอะไร - What happened with you?
+คุณเป็นอะไร - What happened to you?
 คุณอายุเท่าไหร่ - How old are you?
 คุณทำอะไรอยูครับ - What are you doing now?
 คุณกำลังทำอะไร - What are you doing now?
-ไม่เป็นไร - Nevermind, forget it.
+ไม่เป็นไร - Never mind, forget it.
 โอเค - Ok
-ผมอยู่ในภูเก็ตมาหนึ่งปีแล้ว - I live on Phuket for 1 year already
+ผมอยู่ในภูเก็ตมาหนึ่งปีแล้ว - I have lived in Phuket for 1 year already
 คุณช่วยผมได้ไหม - Could you help me?
 ขอโทษ - sorry
-คุณไปไหนมา - where you been
+คุณไปไหนมา - where have you been
 ฝันดี - good night! (good dreams)
 แล้วคุณล่ะ - and what (how) about you?
-ผมอยากให้คุณ ... - I wan't you (do ...)
+ผมอยากให้คุณ ... - I want you to (do ...)
 ไม่มีอะไร - it's nothing (an answer to อะไร)
 ผมแน่ใจ - I am sure.
 ผมมีความสุข - I am happy.

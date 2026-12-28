@@ -8,7 +8,7 @@ place: Starobilsk, Ukraine
 
 ![django-nicedit widget on admin page](django_nicedit.png)
 
-NicEdit widget for django with image upload feature.
+A NicEdit widget for Django with an image upload feature.
 
 NicEdit home: [http://nicedit.com/](http://nicedit.com/)
 django-nicedit on PyPI: [https://pypi.python.org/pypi/django-nicedit/](https://pypi.python.org/pypi/django-nicedit/)
@@ -43,18 +43,18 @@ urlpatterns = patterns('',
 )
 ```
 
-Migrate database:
+Migrate the database:
 ```bash
 python manage.py migrate nicedit
 ```
 
-```MEDIA_ROOT``` should be specified, example:
+```MEDIA_ROOT``` should be specified, for example:
 ```python
 MEDIA_ROOT = os.path.join(os.path.dirname('__file__'), '../media')
 MEDIA_URL = '/media/'
 ```
 
-Add to urls configuration:
+Add to the url configuration:
 ```python
 from django.conf.urls.static import static
 from django.conf import settings
@@ -109,7 +109,7 @@ template:
 </html>
 ```
 
-Usage in admin:
+Usage in the admin:
 ```python
 # -*- coding: utf-8 -*-
 from django import forms
@@ -140,4 +140,4 @@ class ItemAdmin(admin.ModelAdmin):
     form = ItemAdminForm
 ```
 
-See [testproject](https://github.com/nanvel/django-nicedit/tree/master/testproject) for example.
+See the [testproject](https://github.com/nanvel/django-nicedit/tree/master/testproject) for an example.

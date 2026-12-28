@@ -13,7 +13,7 @@ place: Bangkok, Thailand
 
 - (done) Programming Rust (2nd edition) by Jim Blandy, Jason Orendorff, and Leonora F. S. Tindall
 - (done) https://github.com/rust-lang/rustlings
-- (done) [The Rust Prograsmming Language](https://doc.rust-lang.org/book/)
+- (done) [The Rust Programming Language](https://doc.rust-lang.org/book/)
 - (done) Review Programming Rust
 - (done) actix-web docs
 - (done) [Tokio docs](https://docs.rs/tokio/latest/tokio/)
@@ -23,7 +23,7 @@ place: Bangkok, Thailand
 - Check rust std modules https://doc.rust-lang.org/std/#modules
 - [api guidelines](https://rust-lang.github.io/api-guidelines/about.html)
 - [nomicon](https://doc.rust-lang.org/nomicon/vec/vec.html)
-- [bechmark tests](https://doc.rust-lang.org/unstable-book/library-features/test.html)
+- [benchmark tests](https://doc.rust-lang.org/unstable-book/library-features/test.html)
 - [std lib](https://doc.rust-lang.org/std/index.html)
 - [serde](https://serde.rs/)
 
@@ -104,13 +104,13 @@ i8, i32 (default), u32, i64, u64
 
 Handling overflow:
 - `wrapping_*`
-- `checked_*` - Return the None value if there is overflow
+- `checked_*` - return the None value if there is overflow
 - `overflowing_*` - return the value and a boolean indicating whether there was overflow
 - `saturating_*`
 
 #### String
 
-Both String and str slices are utf-8 encoded.
+Both String and str slices are UTF-8 encoded.
 
 String literals are string slices stored in the program binary.
 
@@ -142,7 +142,7 @@ for c in "Word".chars() {}
 for b in "Word".bytes() {}
 ```
 
-String slice (stir):
+String slice (str):
 ```
 &str
 ```
@@ -159,7 +159,7 @@ let five_hundred = tup.0
 
 Zero-tuple, or unit type: `()`.
 
-Rust uses unit type where there is no meaningful value to carry.
+Rust uses the unit type where there is no meaningful value to carry.
 
 #### Array
 
@@ -200,7 +200,7 @@ Smart pointers, on the other hand, are data structures that act like a pointer b
 In many cases, smart pointers own the data they point to.
 
 - Arc - atomic reference count
-- Rc - non thread-safe
+- Rc - non-thread-safe
 
 A value owned by Rc is immutable.
 
@@ -227,7 +227,7 @@ let user1 = User {
 !!! note "Private and public fields"
     A struct's fields, even private fields, are accessible throughout the module where the struct is declared, and its submodules. Outside the module, only public fields are accessible.
 
-    Enum fields are public if enum has pub.
+    Enum fields are public if the enum has pub.
 
 Shorthand:
 ```rust
@@ -269,7 +269,7 @@ impl Rectangle {
 }
 ```
 
-Associated functions (clss methods):
+Associated functions (class methods):
 ```rust
 impl Rectangle {
     fn square(size: u32) -> Self {
@@ -341,9 +341,9 @@ for i in &primes {
 }
 ```
 
-Vectors can store enumes.
+Vectors can store enums.
 
-Buffer large enough to hold the items:
+A buffer large enough to hold the items:
 ```rust
 Vec::with_capacity(1000)
 ```
@@ -388,7 +388,7 @@ type Thunk = Box<dyn Fn() + Send + 'static>;
 
 `!`
 
-Never returns, divergent function:
+Never returns, diverging function:
 ```rust
 fn bar() -> ! {
     // --snip--
@@ -418,7 +418,7 @@ fn main() {
 
 Unlike closures, `fn` is a type rather than a trait.
 
-Closure can be returned:
+A closure can be returned:
 ```rust
 fn returns_closure() -> Box<dyn Fn(i32) -> i32> {
     Box::new(|x| x + 1)
@@ -453,7 +453,7 @@ match (T:from_str(&s[..index]), T::from_str(&s[index + 1..])) {
 
 ### Loops
 
-Loops are expressions, they return `()` by default, by can return something useful using break.
+Loops are expressions; they return `()` by default, but can return something useful using break.
 
 ### Functions
 
@@ -471,7 +471,7 @@ Can be called as if it were a function.
 
 Anonymous functions that capture their environment.
 
-Can create the closure in one place and then call the closure elsewhere to evaluate it in a different context.
+You can create the closure in one place and then call it elsewhere to evaluate it in a different context.
 
 ```rust
 fn  add_one_v1   (x: u32) -> u32 { x + 1 }
@@ -506,8 +506,8 @@ assert_eq!(v1_iter.next(), None);
 ```
 
 - `iter` method produces an iterator over immutable references
-- `into_iter` iterator that takes ownership and returns owned values
-- `iter_mut` iterate over mutable references
+- `into_iter` produces an iterator that takes ownership and returns owned values
+- `iter_mut` iterates over mutable references
 
 ```rust
 let v1: Vec<i32> = vec![1, 2, 3];
@@ -528,7 +528,7 @@ Turn a program into a library:
 
 ### Modules
 
-A package can have only one lib or/and one or more binaries.
+A package can have only one lib and/or one or more binaries.
 A package can have multiple binary crates by placing files in the src/bin directory.
 
 ```text
@@ -559,15 +559,15 @@ use self::image::Sampler;  // image module
 pub use self::image::Sampler;
 ```
 
-Naming a module a `prelude` is just a convention that tells users it's ment to be imported using `*`.
+Naming a module a `prelude` is just a convention that tells users it's meant to be imported using `*`.
 
 #### Pub
 
 `pub` - make it public.
 
-Without pub - can be used in the same module or in children modules.
+Without pub - can be used in the same module or in child modules.
 
-`pub(crate) fn ...` - available anywhere inside crate.
+`pub(crate) fn ...` - available anywhere inside the crate.
 
 `pub(super)` - visible to the parent module.
 
@@ -582,7 +582,7 @@ pub static ROOM_TEMPERATURE: f64 = 20.0;
 
 Constant - similar to `c++ #define` (compiled into code in every place it is used).
 
-Static - a variable that is being set before program start (use for larger amounts of data).
+Static - a variable that is set before program start (use for larger amounts of data).
 
 A subtle difference between constants and immutable static variables is that values in a static variable have a fixed address in memory. Using the value will always access the same data. Constants, on the other hand, are allowed to duplicate their data whenever they’re used. Another difference is that static variables can be mutable. Accessing and modifying mutable static variables is unsafe.
 
@@ -593,7 +593,7 @@ Errors:
 - recoverable
 - unrecoverable
 
-Panic in examples, prototype code, and tests, or when have more information than the compiler.
+Panic in examples, prototype code, and tests, or when you have more information than the compiler.
 
 Option vs Result:
 
@@ -609,7 +609,7 @@ enum Option<T> {
 }
 ```
 
-Do not unwind stack on panic:
+Do not unwind the stack on panic:
 
 ```toml
 [profile.release]
@@ -638,7 +638,7 @@ fn read_username_from_file() -> Result<String, io::Error> {
 
 Traits - defining shared behavior.
 
-A trait as a collection of methods that types can implement.
+A trait is a collection of methods that types can implement.
 
 Traits are similar to a feature often called interfaces in other languages, although with some differences.
 
@@ -670,7 +670,7 @@ impl Iterator for Counter {
 
 ### Lifetimes
 
-lifetimes: a variety of generics that give the compiler information about how references relate to each other.
+Lifetimes: a variety of generics that give the compiler information about how references relate to each other.
 Lifetimes allow us to give the compiler enough information about borrowed values so that it can ensure references will be valid in more situations than it could without our help.
 
 The main aim of lifetimes is to prevent dangling references, which cause a program to reference data other than the data it’s intended to reference.
@@ -809,16 +809,16 @@ Types:
 
 ### Memory management
 
-`move` - indicates that closure takes ownership of the variables it uses.
+`move` - indicates that the closure takes ownership of the variables it uses.
 
 Rust enforces a "single writer or multiple readers" rule: either can read and write the value, or it can be shared by any number of readers, but never both at the same time.
 
 [Stack vs heap](https://web.mit.edu/rust-lang_v1.25/arch/amd64_ubuntu1404/share/doc/rust/html/book/first-edition/the-stack-and-the-heap.html):
 
 - stack objects are copied
-- heap objects are moved (pointer of a moved objects is being invalidated)
-- stack is faster and used for known fixed-size memory allocation
-- heap is slower and used when the memory allocation size is unknown
+- heap objects are moved (pointer of a moved object is invalidated)
+- the stack is faster and used for known fixed-size memory allocation
+- the heap is slower and used when the memory allocation size is unknown
 
 ## Testing
 
@@ -881,8 +881,8 @@ Rust’s privacy rules do allow you to test private functions.
 
 ## [rustup](https://rustup.rs/)
 
-`rustup` - a command line tool for managing Rust versions and associated tools.
-`rustup update` - update to new version.
+`rustup` - a command-line tool for managing Rust versions and associated tools.
+`rustup update` - update to the new version.
 `rustup doc`
 `rustup doc --std`
 
@@ -925,7 +925,7 @@ System programming: resource-constrained programming.
 
 ## Links
 
-[The Rust Prograsmming Language](https://doc.rust-lang.org/book/)
+[The Rust Programming Language](https://doc.rust-lang.org/book/)
 [Programming Rust (2nd edition)](https://www.amazon.com/Programming-Rust-Fast-Systems-Development-ebook/dp/B0979PWD4Z/) by Jim Blandy, Jason Orendorff, and Leonora F. S. Tindall
 [Let's Get Rusty](https://www.youtube.com/@letsgetrusty) on YouTube
 [Rust Language Cheat Sheet](https://cheats.rs/)

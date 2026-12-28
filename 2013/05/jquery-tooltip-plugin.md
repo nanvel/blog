@@ -8,7 +8,7 @@ place: Starobilsk, Ukraine
 
 Usage:
 
-Include source and styles files
+Include the source and style files
 ```html
 <link rel="stylesheet" type="text/css" href="tooltip.css" media="all">
 <script src="tooltip.js"></script>

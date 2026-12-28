@@ -11,7 +11,7 @@ A tool for:
 
 - Recording supports/resistances
 - Trading based on support/resistance
-- Account and trades analytics
+- Account and trade analytics
 
 Pairs:
 ![pairs](pairs.png)

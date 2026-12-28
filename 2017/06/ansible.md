@@ -13,7 +13,7 @@ Agentless automation.
 
 Ansible is a tool for provisioning servers, managing their configuration, and deploying applications.
 
-Ansible = configuration management (Pupet, Chef) + deployment (Capistrano, Fabric) + ad-hoc task execution (Func, ssh).
+Ansible = configuration management (Puppet, Chef) + deployment (Capistrano, Fabric) + ad-hoc task execution (Func, ssh).
 
 Ansible aims to be:
 
@@ -70,9 +70,9 @@ See [Ansible modules](http://docs.ansible.com/ansible/modules_by_category.html):
 - [`file`](http://docs.ansible.com/ansible/file_module.html) - create directories and files
 - `copy` - can copy app folder
 - `cron`
-- [`lineinfile`](http://docs.ansible.com/ansible/lineinfile_module.html) - find a line using regexp and replace
+- [`lineinfile`](http://docs.ansible.com/ansible/lineinfile_module.html) - find a line using a regexp and replace it
 - [`shell`](http://docs.ansible.com/ansible/shell_module.html) - ansible's command module is the preferred option for running commands on a host. However, command doesn't run the command via the remote shell `/bin/sh`, so options like `<>|&` and local environment variables won't work
-- `raw` - raw command via ssh
+- `raw` - a raw command via ssh
 - `script`
 - [`set_fact`](http://docs.ansible.com/ansible/set_fact_module.html) - dynamically define variables
 - [`debug`](http://docs.ansible.com/ansible/debug_module.html)
@@ -134,7 +134,7 @@ become: yes
 
 `changed_when`
 `failed_when`
-`wait_for` - e.g. wait for a server start listening on a port
+`wait_for` - e.g. wait for a server to start listening on a port
 
 #### Join playbooks
 
@@ -148,7 +148,7 @@ become: yes
     - myvar: myvalue
 ```
 
-And can combine with `when` and `with` loop statements.
+You can also combine them with `when` and `with` loop statements.
 
 Or use ansible roles.
 
@@ -172,7 +172,7 @@ ansible_ssh_user=myuser
 ansible_ssh_private_key_file=~/...
 ```
 
-Can specify which inventory to use:
+You can specify which inventory to use:
 ```bash
 ansible-playbook myplaybook.yml -i inventories/myinventory
 ```
@@ -203,7 +203,7 @@ ansible-playbook playbook.yaml --extra-vars "@vars.yml"
 
 #### Passing configuration through ENV variables
 
-Ansible set ENV variables -> the app loads configuration from ENV variables.
+Ansible sets ENV variables -> the app loads configuration from ENV variables.
 
 Using `~/.bash_profile`:
 ```yaml
@@ -224,7 +224,7 @@ Per play:
     my_env_var: my_value
 ```
 
-Per shell command can use templates:
+Per shell command (you can use templates):
 ```jinja2
 cd {{ app_home }} && ENV_KEY1={{ env_val1 }} ENV_KEY2={{ env_val2 }} {{ app_venv }}/bin/python myapp.py
 ```
@@ -362,7 +362,7 @@ ansible-playbook playbook.yml -v
 
 ### Environments
 
-Can specify environment inside inventories:
+You can specify the environment inside inventories:
 ```conf
 # ...
 [all:vars]
@@ -377,7 +377,7 @@ vars_files:
 
 ### Tags
 
-Allow to run (or exclude) subset of a playbook's tasks, roles, and handlers.
+Allow running (or excluding) a subset of a playbook's tasks, roles, and handlers.
 
 ```yaml
 roles:
@@ -396,9 +396,9 @@ ansible-playbook myplaybook.yml --skip-tags "install"
 
 ### Vagrant
 
-Use for testing on development machine.
+Use for testing on a development machine.
 
-Vagrant is a server templating tool (other are Docker, Packer), create an image instead of configuring each server.
+Vagrant is a server templating tool (others are Docker, Packer); they create an image instead of configuring each server.
 
 Working with [Vagrant](https://www.vagrantup.com/):
 ```bash
@@ -452,7 +452,7 @@ end
 ```
 
 !!! tip "Reach host machine"
-    Host machine is available at `10.0.2.2`.
+    The host machine is available at `10.0.2.2`.
 
 [Download Vagrant](https://www.vagrantup.com/downloads.html).
 
@@ -489,11 +489,11 @@ ssh_args = -F ./ssh.cfg -o ControlMaster=auto -o ControlPersist=30m
 control_path = ~/.ssh/ansible-%%r@%%h:%%p
 ```
 
-Doesn't work for me ^, so I just put the configuration to `~/.ssh/config`.
+Doesn't work for me ^, so I just put the configuration in `~/.ssh/config`.
 
 ### Python3
 
-Specify it in inventories:
+Specify it in the inventories:
 ```conf
 [all:vars]
 ansible_python_interpreter=/usr/bin/python3

@@ -13,8 +13,8 @@ place: Alchevs'k, Ukraine
 Usage:
 
 - include ```pagination.js```
-- add ```<div class="pagination" data-pages="10"></div>``` where you want to see paginator
-- specify pages count by data-pages attribute
+- add ```<div class="pagination" data-pages="10"></div>``` where you want to see the paginator
+- specify the page count with the data-pages attribute
 
 ```diff
 +    'js/pagination.js',

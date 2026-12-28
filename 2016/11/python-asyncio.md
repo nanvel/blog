@@ -25,11 +25,11 @@ Implements cooperative multitasking. Unlike preemptive multitasking, cooperative
 
 [Presentation on concurrency in Python](concurrency_in_python.pdf).
 
-[[2022/11/talk-async|A Brief History of Async]] talk on ThaiPy. 
+[[2022/11/talk-async|A Brief History of Async]] talk at ThaiPy. 
 
 ## New syntax for generators/coroutines
 
-There is a great [talk by David Beazley on PyCon 2015](https://www.youtube.com/watch?v=MCs5OvhV9S4) that shows how to use generators to simplify asynchronous code.
+There is a great [talk by David Beazley at PyCon 2015](https://www.youtube.com/watch?v=MCs5OvhV9S4) that shows how to use generators to simplify asynchronous code.
 
 My notes on [[2015/11/python-the-language#generators|generators]] and [[2015/11/python-the-language#coroutines|coroutines]].
 
@@ -66,7 +66,7 @@ if __name__ == '__main__':
 # 3
 ```
 
-In case of coroutine:
+In the case of a coroutine:
 
 ```python
 def subcoroutine():
@@ -99,9 +99,9 @@ if __name__ == '__main__':
 		c.send(i)
 ```
 
-Subgenerator is allowed to return with a value, and the value is made available to the delegating generator.
+A subgenerator is allowed to return with a value, and the value is made available to the delegating generator.
 
-`return` statement:
+The `return` statement:
 
 ```python
 def subgenerator():
@@ -142,7 +142,7 @@ if __name__ == '__main__':
 
 ### async/await
 
-asyncio required that all generators meant to be used as a coroutine had to be decorated with asyncio.coroutine.
+asyncio required that all generators meant to be used as coroutines had to be decorated with asyncio.coroutine.
 
 ```python
 @asyncio.coroutine
@@ -150,7 +150,7 @@ def py34_coroutine():
     yield from avaitable()
 ```
 
-Since Python 3.5 native coroutines are their own completely distinct type, before they were just [enhanced generators](https://www.python.org/dev/peps/pep-0342/). `async` syntax makes coroutines a native Python language feature, and clearly separates them from generators.
+Since Python 3.5, native coroutines are their own completely distinct type; before they were just [enhanced generators](https://www.python.org/dev/peps/pep-0342/). `async` syntax makes coroutines a native Python language feature, and clearly separates them from generators.
 
 ```
 async def py35_coroutine():
@@ -161,9 +161,9 @@ Features:
 
 - async def functions are always coroutines, even if they do not contain await expressions
 - It is a `SyntaxError` to have yield or yield from expressions in an async function
-- It is a `SyntaxError` to use await outside of an async def function (like it is a `SyntaxError` to use yield outside of def function)
+- It is a `SyntaxError` to use await outside of an async def function (just as it is a `SyntaxError` to use yield outside of a def function)
 - It is a `TypeError` to pass anything other than an awaitable object to an await expression
-- await expressions do not require parentheses around them most of the times
+- await expressions do not require parentheses around them most of the time
 
 ### async for, async with
 
@@ -180,7 +180,7 @@ class AsyncContextManager:
         await log('exiting context')
 ```
 
-An asynchronous iterable is able to call asynchronous code in its iter implementation, and asynchronous iterator can call asynchronous code in its next method.
+An asynchronous iterable is able to call asynchronous code in its iter implementation, and an asynchronous iterator can call asynchronous code in its next method.
 
 ```python
 class AsyncIterable:
@@ -208,7 +208,7 @@ See [Python Tasks and coroutines documentation](https://docs.python.org/3/librar
 loop.set_debug(True)
 ```
 
-In debug mode many additional checks are enabled.
+In debug mode, many additional checks are enabled.
 
 ```python
 import gc
@@ -249,7 +249,7 @@ my_web_app = web.Application()
 my_web_app.router.add_route('GET', '/', index)
 ```
 
-#### Static files serving while development
+#### Static files serving during development
 
 ```python
 app.router.add_static('/static', '/path/to/static', name='static')
@@ -335,11 +335,11 @@ with (yield from sem):
 ThreadPoolExecutor:
 
 - Less overhead
-- GIL still there
+- The GIL is still there
 - Passes arbitrary arguments
 - Based on threading
 
-Use for networking, if no async client available.
+Use for networking, if no async client is available.
 
 ProcessPoolExecutor:
 
@@ -348,7 +348,7 @@ ProcessPoolExecutor:
 - Passes only picklable arguments
 - Based on multiprocessing
 
-Use for CPU heavy jobs.
+Use for CPU-heavy jobs.
 
 ### UVLoop
 
@@ -486,7 +486,7 @@ Native vs green threading.
 
 ## Links
 
-["Think in coroutines" talk on PyCon Ukraine 2017](https://www.youtube.com/watch?v=jutk9tHMi5U) by Lukash Langa
+["Think in coroutines" talk at PyCon Ukraine 2017](https://www.youtube.com/watch?v=jutk9tHMi5U) by Lukash Langa
 [«Asyncio stack для веб разработчика» Ігор Давиденко LvivPy#4](https://www.youtube.com/watch?v=jqU8l9EBQ54) at YouTube, [slides](http://igordavydenko.com/talks/lvivpy-4/)
 [«Продвинутый async/await в Python 3.5» Igor Davydenko LvivPy#5](https://www.youtube.com/watch?v=8-PxeTgTx6s) at YouTube
 [Введение в aiohttp. Андрей Светлов](https://www.youtube.com/watch?v=F6sa6G0lJCk) at YouTube

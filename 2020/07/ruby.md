@@ -9,7 +9,7 @@ place: Phuket, Thailand
 
 [TOC]
 
-Expression oriented.
+Expression-oriented.
 
 ## Program structure
 
@@ -44,14 +44,14 @@ END {
 
 Load path: `$LOAD_PATH` or `$:`.
 
-Autoloading, register name of the undefined constant and library to load:
+Autoloading, register the name of the undefined constant and the library to load:
 ```ruby
 autoload :TCPSocket, 'socket'
 ```
 
 ## Syntax
 
-Break to new line:
+Break to a new line:
 
 ```ruby
 a = 1 +
@@ -83,9 +83,9 @@ x, *y = 1, 2, 3 # x = 1, y = [2, 3]
 
 ### Loops
 
-Statements: while, until, and for. Also custom looping using iterators.
+Statements: while, until, and for. Also, custom looping using iterators.
 
-The loop variables of a for loop are not local to the loop, they remain defined even after the loop exits!
+The loop variables of a for loop are not local to the loop; they remain defined even after the loop exits!
 
 ```ruby
 for i in arr do
@@ -129,7 +129,7 @@ x = 0
 puts x = x + 1 while x < 10
 ```
 
-Break out from nested loops:
+Break out of nested loops:
 ```ruby
 for a in aa do
   catch :my_error do
@@ -161,7 +161,7 @@ Parallel assignment:
 x, y = 1, 2
 ```
 
-Constans can be defined outside class:
+Constants can be defined outside a class:
 ```ruby
 MyClass::MY_CONST = 1
 ```
@@ -186,7 +186,7 @@ Ruby methods are not objects.
 
 Methods are defined with the `def` keyword. The return value of a method is the value of the last expression evaluated in its body.
 
-Methods are always invoked on an object (the receiver, and methods are called messages, messages are sent to receiver).
+Methods are always invoked on an object (the receiver; method calls are called messages, and messages are sent to the receiver).
 
 ```ruby
 def say
@@ -194,7 +194,7 @@ def say
 end
 ```
 
-When a method is defined outside a class or module, it is effectively a global function (technically, becomes a private method of the Object class).
+When a method is defined outside a class or module, it is effectively a global function (technically, it becomes a private method of the Object class).
 
 Methods can be defined on individual objects (singleton methods):
 ```ruby
@@ -234,7 +234,7 @@ end
 # my_object.a = 10  # => 11
 ```
 
-Qustion mark suffix:
+Question mark suffix:
 ```ruby
 def can_call?
   true
@@ -243,14 +243,14 @@ end
 
 A question mark is used to mark predicates - methods that return a Boolean value.
 
-Exclamation mark suffix: is used to indicate that caution is required with the use of the method.
+Exclamation mark suffix is used to indicate that caution is required with the use of the method.
 
 ```ruby
 def delete!
 end
 ```
 
-Often exclamation mark is used in mutator method that alters the objects in place.
+Often, the exclamation mark is used in mutator methods that alter the objects in place.
 Example: `#sort` vs `#sort!`.
 
 Singleton methods are available on a single object:
@@ -262,15 +262,15 @@ def o.printme
 end
 ```
 
-Undefine method:
+Undefine a method:
 
 ```ruby
 undef my_method
 ```
 
-When method name resolution algorithm fails to find a method, it looks up a method named method_missing instead.
+When the method name resolution algorithm fails to find a method, it looks up a method named method_missing instead.
 
-Alias method:
+Alias a method:
 ```ruby
 def my_method
 end
@@ -298,7 +298,7 @@ unbound_m.bind(2).call
 
 Methods are not closures. The only binding is self - the object on which the method is to be invoked.
 
-A private method is internal to the implementation of a class, and it can only be called by other instance methods of the class (or, its subclasses).
+A private method is internal to the implementation of a class, and it can only be called by other instance methods of the class (or its subclasses).
 
 A protected method is like a private method in that it can only be invoked from within the implementation of a class or its subclasses.
 
@@ -309,14 +309,14 @@ obj.public_send(:abc)
 obj.instance_eval { ... }
 ```
 
-Chaining (overriding methods with original call):
+Chaining (overriding methods with the original call):
 ```ruby
 def my_method(a, b)
   super(a, b + 1)
 end
 ```
 
-If you use super without arguments (bare keywords) - then all the arguments that were passed to the current method are passed to the superclass method.
+If you use super without arguments (a bare keyword), then all the arguments that were passed to the current method are passed to the superclass method.
 
 ### Flow control
 
@@ -353,18 +353,18 @@ code unless expression
 
 #### Altering control flow
 
-`return` - method exit and return a value to its caller.
+`return` - exit the method and return a value to its caller.
 
 !!! tip "Nested within blocks"
-    Return is remarkably consistent, it always causes the enclosing method to return, regardless of how deeply nested within blocks it is.
+    Return is remarkably consistent: it always causes the enclosing method to return, regardless of how deeply nested within blocks it is.
 
-`break` - exit loop (or iterator).
+`break` - exit the loop (or iterator).
 
 `next` - skip the rest of the current iteration and move to the next iteration.
 
-`redo` - restart loop (or iterator) from the beginning.
+`redo` - restart the loop (or iterator) from the beginning.
 
-`retry` - restart an iterator, reevaluate the entire expression (can also be used in exception handling).
+`retry` - restart an iterator, reevaluating the entire expression (can also be used in exception handling).
 
 `throw/catch` - exception propagation and handling.
 
@@ -436,7 +436,7 @@ The key feature of Queue that makes it suitable for concurrent programming is th
 
 ### Fibers
 
-Ruby's fibers are coroutines (semicoroutines), they are no lightweight threads.
+Ruby's fibers are coroutines (semicoroutines), they are not lightweight threads.
 
 ```ruby
 f = Fiber.new do |message|
@@ -446,7 +446,7 @@ end
 
 ### Introspection (reflection)
 
-Set instance variable:
+Set an instance variable:
 ```ruby
 obj.instance_variable_set(:@a, 0)
 Math.const_set(:EPI, Math::E * Math::PI)
@@ -464,7 +464,7 @@ end
 ```
 
 Module, Class and Object implement several callback methods, or hooks. These methods are not defined by default.
-Using hooks we can extend Ruby's behavior when classes are subclassed, when modules are included, or when methods are defined.
+Using hooks, we can extend Ruby's behavior when classes are subclassed, when modules are included, or when methods are defined.
 
 For tracing: `__FILE__`, `__LINE__`.
 
@@ -477,9 +477,9 @@ o.instance_if? String # o.class == String
 o.is_a? String # instance of any subclass os String, String === o
 ```
 
-Example of metaprogramming in ruby: attr_readers/attr_accessor.
+An example of metaprogramming in Ruby: attr_readers/attr_accessor.
 
-Attributes (creates methods to access `@x`, `@y`):
+Attributes (create methods to access `@x`, `@y`):
 ```ruby
 class Point
   # attributes :x => 0, :y => 0
@@ -516,7 +516,7 @@ ri Math::sqrt
 
 ## Types
 
-Type of an object - set of behaviors that characterize the object (the set of methods it responds to).
+The type of an object is the set of behaviors that characterize the object (the set of methods it responds to).
 
 TRUE, FALSE, NIL constants, but lowercase is preferred.
 
@@ -530,11 +530,11 @@ Literals = appear directly in source code:
 
 ### Boolean
 
-Evaluates to false: nil, false. Other - true.
+Evaluates to false: nil, false. Everything else - true.
 
 `and`, `or` and `not` are low-precedence versions of `&&`, `||`, `!`.
 
-Bool operators precedence:
+Boolean operator precedence:
 
 - `&&`
 - `||`
@@ -656,14 +656,14 @@ has two lines \
 but is written on three."
 ```
 
-Double quoted `"` string literals support `\t`, `\n`, `\r`, `\"`.
+Double-quoted `"` string literals support `\t`, `\n`, `\r`, `\"`.
 
 Unicode:
 ```ruby
 "\u{A5}"  # same as \u00A5
 ```
 
-Edit string:
+Edit a string:
 ```ruby
 s[-1] = 'x'
 
@@ -698,7 +698,7 @@ Regular expressions:
 s[/[aeiou]/] = '*' # replace
 ```
 
-`sub` (substitute - replace the first occurrence), `gsug` (global substitute - replace all), `sub!`, `gsub!` for replace:
+`sub` (substitute - replace the first occurrence), `gsub` (global substitute - replace all), `sub!`, `gsub!` for replacing:
 ```ruby
 phone.sub!(/#.*$/, '')
 ```
@@ -706,12 +706,12 @@ phone.sub!(/#.*$/, '')
 Regular expression modifier characters:
 
 - `i`: Ignore case
-- `m`: Matched against multiline text, treat newline as an ordinary character
+- `m`: Match against multiline text, treat newline as an ordinary character
 - `x`: Extended syntax (allow space and comments)
 - `o`: Perform `#{}` interpolation only once
 - `u`, `e`, `s`, `n`: Interpret as Unicode (UTF-8), EUC, SJIS, ASCII
 
-Regular rxpression syntax:
+Regular expression syntax:
 ```text
 . - Any single character except newline.
 \w - Word characters.
@@ -752,7 +752,7 @@ Character literals:
 ?A # equal to char('A')
 ```
 
-Succ method:
+The succ method:
 ```ruby
 'a'.succ # 'b'
 'b'.succ # 'c'
@@ -817,7 +817,7 @@ name = 'my_symbol'
 { a: 1 } # same as { :a => 1 }, just colon moves to the end of the hash key and replaces the arrow.
 ```
 
-Hash keys must be hashable (should have method `hash`, returns fixnum hashcode).
+Hash keys must be hashable (should have a method `hash`, which returns a fixnum hashcode).
 
 Methods:
 ```ruby
@@ -839,7 +839,7 @@ In order for an object to be used as a hash key, it must have a hash method that
 
 Because strings are mutable but commonly used as hash keys, Ruby treats them as a special case and makes private copies of all strings used as keys.
 
-Consider making a private copy or calling the freeze method. If you must use mutable hash keys, call the rehash method of the Hash every you mutate a key.
+Consider making a private copy or calling the freeze method. If you must use mutable hash keys, call the rehash method of the Hash every time you mutate a key.
 
 ### Ranges
 
@@ -848,8 +848,8 @@ Consider making a private copy or calling the freeze method. If you must use mut
 (1...2)  # excludes ending values
 ```
 
-`==` test equally.
-`===` for matching and membership.
+`==` tests equality.
+`===` is for matching and membership.
 
 ### Procs (procedures)
 
@@ -860,11 +860,11 @@ Consider making a private copy or calling the freeze method. If you must use mut
 
 #### Procs vs Lambdas
 
-Blocks are syntactic structures in Ruby, can not be manipulated as objects.
+Blocks are syntactic structures in Ruby; they cannot be manipulated as objects.
 
-Depending on how the block is created, it is called a proc or lambda.
+Depending on how the block is created, it is called a proc or a lambda.
 
-Procs have block-like behavior and lambdas - method-like behavior.
+Procs have block-like behavior and lambdas have method-like behavior.
 
 ```ruby
 p = Proc.new { |x, y| x + y }
@@ -879,9 +879,9 @@ lambda?(p) # false
 lambda?(l) # true
 ```
 
-`proc` method in `lambda` in 1.8 and `Proc.new` in 1.9.
+the `proc` method is `lambda` in 1.8 and `Proc.new` in 1.9.
 
-A Proc is like a block, if you call return - it will return from the method that encloses the block.
+A Proc is like a block, if you call return, it will return from the method that encloses the block.
 
 Proc and lambda are closures. Methods are not closures.
 
@@ -889,9 +889,9 @@ Proc and lambda are closures. Methods are not closures.
 
 Unlike methods, blocks do not have names, and they can only be invoked indirectly through an iterator method.
 
-Define variable scope.
+Blocks define variable scope.
 
-Block parameters are always local to their block, never assigns values to existing variables (Ruby 1.9).
+Block parameters are always local to their block and never assign values to existing variables (Ruby 1.9).
 
 Use `{ }` or `do/end`.
 
@@ -901,7 +901,7 @@ do |var|
 end
 ```
 
-Accept block:
+Accept a block:
 
 ```ruby
 def print_message(&b)
@@ -909,13 +909,13 @@ def print_message(&b)
 end
 ```
 
-Check if block given:
+Check if a block is given:
 
 ```ruby
 yield y if block_given? # iterator?
 ```
 
-Block local variables:
+Block-local variables:
 ```ruby
 1.upto(4) { |x; y, z| p x } # y and z - are block local variables
 ```
@@ -970,7 +970,7 @@ Rhyming methods:
 - `reject`
 - `inject`
 
-Turn array into enumerable when passing for processing:
+Turn an array into an enumerable when passing for processing:
 ```ruby
 process(data.to_enum)
 ```
@@ -982,7 +982,7 @@ for line, number in text.each_line.with_index
 end
 ```
 
-Turning externally iterable into an Enumerable:
+Turning an external iterable into an Enumerable:
 
 ```ruby
 module Iterable
@@ -996,14 +996,14 @@ end
 
 ### Iterators
 
-In Ruby, the iterator method is in control and "pushes" values to the block that wants them. The most of other languages do the opposite: the client code that uses the iterator is in control and "pulls" values from the iterator when it needs them.
+In Ruby, the iterator method is in control and "pushes" values to the block that wants them. Most other languages do the opposite: the client code that uses the iterator is in control and "pulls" values from the iterator when it needs them.
 
 ```ruby
 numbers = [1, 2, 3]
 numbers.each { |n| puts n }
 ```
 
-Use `next` instead of return if want to return specific value(s) from the block.
+Use `next` instead of return if you want to return specific value(s) from the block.
 
 ### Exceptions
 
@@ -1032,10 +1032,10 @@ end
     If the body of a begin statement includes a return statement, the code in the ensure clause will be run before the method can actually return to its caller. Furthermore, if an ensure clause contains a return statement of its own, it will change the return value of the method.
 
 "Normal" errors, which typical Ruby programs try to handle, are subclasses of `StandardError`.
-If called with Exception object as a single argument - it raises that exception.
-If with string - created `StandardError` with messages = given text and raises it.
-Excption class can be given as argument because it has `exception` method, also string can be passed as the second argument and will be used as message.
-The third argument is backtrace (array if strings).
+If called with an Exception object as a single argument, it raises that exception.
+If called with a string, it creates a `StandardError` with the given text as the message and raises it.
+An exception class can be given as an argument because it has an `exception` method; also, a string can be passed as the second argument and will be used as the message.
+The third argument is a backtrace (an array of strings).
 
 ```ruby
 raise ValueError
@@ -1058,14 +1058,14 @@ The code in the ensure clause is guaranteed to run, but it does not affect the v
 
 #### Raise
 
-If raise is called without arguments - it creates a new RuntimeError without message and raises it.
+If raise is called without arguments, it creates a new RuntimeError without a message and raises it.
 
 ### Modules
 
-Similar to class but can not be instantiated and can not be subclassed.
+Similar to a class but cannot be instantiated and cannot be subclassed.
 
 Modules are used as namespaces and as mixins.
-If a module defines instance methods instead of the class methods, those instance methods can be mixed into other classes.
+If a module defines instance methods instead of class methods, those instance methods can be mixed into other classes.
 
 ```ruby
 class MyCls
@@ -1077,13 +1077,13 @@ end
 MyCls.new.extend(Enumerable)
 ```
 
-It is legal to include one module into another.
+It is legal to include one module in another.
 
 Modules can contain constants.
 
-Class is a subclass of Module, so classes can be used as namespace, but can not be used as mixins.
+Class is a subclass of Module, so classes can be used as namespaces, but cannot be used as mixins.
 
-Methods inside module:
+Methods inside a module:
 ```ruby
 module Base64
   MY_CONST = 1
@@ -1096,7 +1096,7 @@ Base64.encode(data)
 Base64::MY_CONST
 ```
 
-Creating modules like Math or Kernel: define your methods as instance methods of the module. Then use module_function to convert those methods to "modulefunctions" (module_function is similar to private, protected).
+Creating modules like Math or Kernel: define your methods as instance methods of the module. Then use module_function to convert those methods to "module functions" (module_function is similar to private, protected).
 
 ### Classes
 
@@ -1104,13 +1104,13 @@ A class is a collection of related methods that operate on the state of an objec
 
 Class instances may encapsulate any number of internal instances, but they expose only methods to the outside world.
 
-Assignment to an attribute of array element is actually Ruby shorthand for method invocation.
+Assignment to an attribute of an array element is actually Ruby shorthand for method invocation.
 
 Classes and modules are "open", and can be modified and extended at runtime.
 
 Classes can include or inherit methods from modules.
 
-It is possible to define getters and setters for accessing state directly. These pairs of accessor methods are known as attributes and distinct from instance variables.
+It is possible to define getters and setters for accessing state directly. These pairs of accessor methods are known as attributes and are distinct from instance variables.
 
 Any ruby program can add methods to existing classes, and it is even possible to add "singleton methods" to individual objects.
 
@@ -1129,7 +1129,7 @@ class Customer
 end
 ```
 
-Class can be reopened (take existing class and open it).
+A class can be reopened (take an existing class and open it).
 
 Extending a class:
 
@@ -1149,7 +1149,7 @@ def *(factor)
 end
 ```
 
-`new` method - allocates memory to hold the new object, initializes the state of that newly allocated "empty" object by invoking `initialize` method with `new` arguments.
+The `new` method - allocates memory to hold the new object, initializes the state of that newly allocated "empty" object by invoking the `initialize` method with `new`'s arguments.
 
 Getter/setter:
 ```ruby
@@ -1168,7 +1168,7 @@ class Value
 end
 ```
 
-Using setter within class:
+Using a setter within a class:
 ```ruby
 self.x=1
 ```
@@ -1195,11 +1195,11 @@ end
 
 If a subclass assigns a value to a class variable already in use by a superclass, it does not create its own private copy of the class variable, but instead alters the value seen by the superclass.
 
-If a constant is averrided in a subclass - a new constant will be created instead, so the class and its parent will have different constants.
+If a constant is overridden in a subclass, a new constant will be created instead, so the class and its parent will have different constants.
 
 #### Self
 
-In singleton methods - refers to the class:
+In singleton methods, it refers to the class:
 ```ruby
 class Dog
   def self.about
@@ -1244,10 +1244,10 @@ obj.clone
 obj.dup
 ```
 
-If an object defines `initialize_copy` - it will be used to create a copy.
+If an object defines `initialize_copy`, it will be used to create a copy.
 
 Clone: copies both frozen and tainted objects.
-Dup: copies tainted state, copying a frozen object - returns an unfrozen copy.
+Dup: copies tainted state, copying a frozen object returns an unfrozen copy.
 Clone: copies any singleton methods.
 Dup: does not copy singleton methods of an object.
 
@@ -1292,19 +1292,19 @@ The `arity` of an operator - the number of operands it operates on.
 
 Iterator - any method that uses the `yield` statement.
 
-External iterator - when the client controls the iteration (we call next when we need the next element, raises `StopIteration` when no more elements).
+External iterator - when the client controls the iteration (we call next when we need the next element, raises `StopIteration` when there are no more elements).
 
 Internal iterator - when the iterator controls the iteration.
 
-Lambda - a function that can be manipulated as objects.
+Lambda - a function that can be manipulated as an object.
 
 A singleton - a class that has only a single instance. Singletons can be used to store global program state within an object-oriented framework and can be useful alternatives to class methods and class variables.
 
-Metaprogramming - writing programs that help you write programs. Is a set of techniques for extending Ruby's syntax in ways that make programming easier.
+Metaprogramming - writing programs that help you write programs. It is a set of techniques for extending Ruby's syntax in ways that make programming easier.
 
-Weak reference - object which holds a reference to a value without preventing the value from being garbage collected if they become otherwise unreachable.
+Weak reference - an object that holds a reference to a value without preventing the value from being garbage collected if it becomes otherwise unreachable.
 
-Deadlock - is the condition that occurs when all threads are waiting to acquire a resource held by another thread.
+Deadlock - the condition that occurs when all threads are waiting to acquire a resource held by another thread.
 
 ## Libs
 
@@ -1373,7 +1373,7 @@ expect().to match_array
 `describe` and `it` - organization.
 `expect` - verification.
 `let` - initializes data on demand.
-`context` (lias to `describe`) - grouping for setup and examples.
+`context` (alias to `describe`) - grouping for setup and examples.
 `before` hook - run before each example (can be inside context).
 
 Expect:
@@ -1386,13 +1386,13 @@ Expect:
 
 `gem install rails` - package manager.
 
-## Compare to Python
+## Compared to Python
 
 Objects in ruby do not expose attributes, only methods.
 
 The fact that top-level methods are private means that they must be invoked like functions, without an explicit receiver. In this way, Ruby mimics a procedural programming paradigm within its strictly object-oriented framework.
 
-Blocks in Ruby is a powerful and popular. A similar, less functional thing in Python is lambda.
+Blocks in Ruby are powerful and popular. A similar, less functional thing in Python is lambda.
 
 Braces in method calls are optional.
 
@@ -1406,7 +1406,7 @@ Python namedtuple = Ruby Struct.new.
 
 Python coroutines = Ruby fibers.
 
-String are mutable in Ruby.
+Strings are mutable in Ruby.
 
 ## Links
 

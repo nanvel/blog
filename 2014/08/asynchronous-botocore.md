@@ -11,13 +11,13 @@ place: Kyiv, Ukraine
 
 ## `tornado-botocore`
 
-AWS services and boto project are great things, but that we can't use them asynchronously in tornado is a big disadvantage.
+AWS services and the boto project are great things, but the fact that we can't use them asynchronously in tornado is a big disadvantage.
 
 This article inspired me to search for a way to use boto asynchronously:
 [http://blog.joshhaas.com/2011/06/marrying-boto-to-tornado-greenlets-bring-them-together/](http://blog.joshhaas.com/2011/06/marrying-boto-to-tornado-greenlets-bring-them-together/)
 
-I found that it is easy to rewrite code in botocore and use tornado ```AsyncHTTPClien``` instead of ```urllib```.
-The idea is to rewrite ```botocore.operation.call``` to make it uses ```tornado.httpclient.AsyncHTTPClient```. After some experiments I got a simple wrapper for botocore that allows to use it in tornado asynchronously.
+I found that it is easy to rewrite code in botocore and use tornado ```AsyncHTTPClient``` instead of ```urllib```.
+The idea is to rewrite ```botocore.operation.call``` to make it use ```tornado.httpclient.AsyncHTTPClient```. After some experiments I got a simple wrapper for botocore that allows using it in tornado asynchronously.
 
 Repository: [https://github.com/nanvel/tornado-botocore](https://github.com/nanvel/tornado-botocore)
 
@@ -28,7 +28,7 @@ Installation:
 pip install tornado-botocore
 ```
 
-Usage example:
+A usage example:
 ```python
 from tornado.ioloop import IOLoop
 from tornado_botocore import Botocore
@@ -77,7 +77,7 @@ def send(self, ...):
     raise gen.Return(res)
 ```
 
-## HTTP client independent approach
+## An HTTP client independent approach
 
 UPD: 2017-05-14
 

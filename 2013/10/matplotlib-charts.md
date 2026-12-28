@@ -7,7 +7,7 @@ place: Starobilsk, Ukraine
 
 # Displaying charts with Matplotlib
 
-For beginning:
+To begin with:
 ```python
 from matplotlib import pyplot as plt
 from numpy import sin, arange, pi
@@ -23,7 +23,7 @@ if __name__ == '__main__':
 
 ![Charts using matplotlib, example 1](gr_mpl_1.png)
 
-Let's prettify charts:
+Let's prettify the charts:
 ```python
 if __name__ == '__main__':
     T = 5.

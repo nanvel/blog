@@ -14,15 +14,15 @@ There are two variants of [DynamoDB table primary keys](http://docs.aws.amazon.c
 
 A few points to understand about DynamoDB primary keys:
 
-- HASH key generates from content inside HASH field (hash field may contains string, number, binary data, etc.) using [hash function](http://en.wikipedia.org/wiki/Hash_function)
-- depends on hash key DynamoDB selects server to store the item. It allows to scale horizontally with easily (see [hash ring](http://en.wikipedia.org/wiki/Consistent_hashing))
-- HASH field is unsorted and RANGE - sorted
-- RANGE field index stores on a single server (selected by HASH key)
+- the HASH key is generated from the content inside the HASH field (the hash field may contain a string, number, binary data, etc.) using a [hash function](http://en.wikipedia.org/wiki/Hash_function)
+- depending on the hash key, DynamoDB selects a server to store the item. This allows it to scale horizontally with ease (see [hash ring](http://en.wikipedia.org/wiki/Consistent_hashing))
+- the HASH field is unsorted and the RANGE field is sorted
+- the RANGE field index is stored on a single server (selected by the HASH key)
 
 These points will help us to find out which key schema will work best for us.
-For now, it should be clear that table items may be distributed across a great number of servers and to count them would be a time and resources consuming task. So DynamoDB haven't items count feature (like ```SELECT count(*) FROM page_views WHERE page_id = '{page_id}'```; actually, we can see items count in dynamodb table console, but it updates only once per day).
+For now, it should be clear that table items may be distributed across a great number of servers, and counting them would be a time- and resource-consuming task. So DynamoDB doesn't have an item count feature (like ```SELECT count(*) FROM page_views WHERE page_id = '{page_id}'```; actually, we can see the item count in the DynamoDB table console, but it updates only once per day).
 
-With current ```page_views``` table implementation, the only way to count particular page views count is [scan](http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_Scan.html) all items:
+With the current ```page_views``` table implementation, the only way to count a particular page's views is to [scan](http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_Scan.html) all items:
 ```python
 class DDBPageView(DDBTable):
 
@@ -75,11 +75,11 @@ if __name__ == '__main__':
     # we will need to retrive and process about half of megabite of data
 ```
 
-**DON'T DO LIKE THIS! ^**
+**DON'T DO IT LIKE THIS! ^**
 
-If we will have an index on `page_id`, it may be much more efficient (and also we can use `FilterExpression`), but still not good enough.
+If we have an index on `page_id`, it may be much more efficient (and we can also use `FilterExpression`), but it is still not good enough.
 
-As for counts, if you need to know views count only once per year, it may be the best solution. But if you need these numbers to be uptodate, the best way is to implement counters.
+As for counts, if you need to know the view count only once per year, it may be the best solution. But if you need these numbers to be up to date, the best way is to implement counters.
 
 ```python
 from uuid import uuid4
@@ -201,4 +201,4 @@ if __name__ == '__main__':
     # 34
 ```
 
-Be careful selecting a place for counters: in my example, if a single page will have a lot of views same time, we may face a throttled writes issue.
+Be careful selecting a place for counters: in my example, if a single page gets a lot of views at the same time, we may face a throttled writes issue.

@@ -7,9 +7,9 @@ place: Alchevs'k, Ukraine
 
 # PostgreSQL dump
 
-Setup password according to [http://www.postgresql.org/docs/8.4/static/libpq-pgpass.html](http://www.postgresql.org/docs/8.4/static/libpq-pgpass.html) to disable password prompt:
+Set up a password according to [http://www.postgresql.org/docs/8.4/static/libpq-pgpass.html](http://www.postgresql.org/docs/8.4/static/libpq-pgpass.html) to disable the password prompt:
 
-create ```.pgpass``` file in home directory and add next line:
+create a ```.pgpass``` file in the home directory and add the following line:
 ```
 hostname:port:database:username:password
 ```
@@ -33,7 +33,7 @@ filename="$BACKUPS_DIR/$DB_NAME_"`eval date +%Y_%m_%d`".dump.gz"
 pg_dump $DB_NAME --username $DB_USER | gzip -c > $filename
 ```
 
-Add task to crontab:
+Add a task to crontab:
 ```bash
 crontab -e
 ```
@@ -46,12 +46,12 @@ psql -d db_name -f dump_name.dump
 
 **UPD 2015-02-21**
 
-Binary dump create:
+Create a binary dump:
 ```bash
 pg_dump -h {hostname} -U {username} -F c -b -v -f {path to destination file} {database name}
 ```
 
-Binary dump restore:
+Restore a binary dump:
 ```bash
 pg_restore -h {hostname} -d {database name} -c -U {username} {path to source file}
 ```

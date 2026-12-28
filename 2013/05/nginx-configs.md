@@ -20,7 +20,7 @@ server {
 }
 ```
 
-Dot at the end of site domain can cause problems.
+A dot at the end of the site domain can cause problems.
 
 ```nginx
 server {

@@ -8,7 +8,7 @@ place: Alchevs'k, Ukraine
 
 ## Fullscreen mode
 
-Switch to fullscreen:
+Switch to fullscreen mode:
 ```js
 var docElm = document.documentElement;
 if (docElm.requestFullscreen) {
@@ -22,7 +22,7 @@ else if (docElm.webkitRequestFullScreen) {
 }
 ```
 
-Cancel fullscreen:
+Exit fullscreen mode:
 ```js
 if (document.exitFullscreen) {
     document.exitFullscreen();
@@ -61,7 +61,7 @@ button::-moz-focus-inner {
 }
 ```
 
-## Remove outline for button
+## Remove outline for a button
 
 ```js
 $('button').focus(function(){
@@ -98,7 +98,7 @@ css:
 }
 ```
 
-## Prevent putting IE into compatibility mode
+## Prevent IE from entering compatibility mode
 
 ```html
 <meta http-equiv="X-UA-Compatible" content="IE=8" />
@@ -110,20 +110,20 @@ css:
 <input type="text" autocomplete="off">
 ```
 
-## Open link in new tab
+## Open a link in a new tab
 
 ```js
 window.open(url, '_blank');
 window.focus();
 ```
 
-## Check browser is Chrome
+## Check that the browser is Chrome
 
 ```js
 var is_chrome = /chrome/.test(navigator.userAgent.toLowerCase()
 ```
 
-## Submit form in new tab
+## Submit a form in a new tab
 
 ```html
 <form target="_blank">...</form>

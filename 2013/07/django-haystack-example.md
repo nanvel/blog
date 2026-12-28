@@ -9,12 +9,12 @@ place: Starobilsk, Ukraine
 
 ![Search with haystack](search_example.png)
 
-This article was entitled 'Django + haystack + whoosh simple example project' yesterday. But after I tried to use whoosh on `amvhub.com`, it turned out that it has a few nasty sides:
+This article was entitled 'Django + haystack + whoosh simple example project' yesterday. But after I tried using whoosh on `amvhub.com`, it turned out that it has a few nasty sides:
 
-- SpellChecker class was removed from latest version of whoosh but haystack still needs it. Switching to ```whoosh==2.4``` solves the problem.
-- ```update_index``` causes adding repeating entries to SearchQuerySet. And I didn't found a way how to it. There is ticket in whoosh issues tracker: [https://bitbucket.org/mchaput/whoosh/issue/97/search-index-contains-a-lot-of-duplicates](https://bitbucket.org/mchaput/whoosh/issue/97/search-index-contains-a-lot-of-duplicates).
+- The SpellChecker class was removed from the latest version of whoosh but haystack still needs it. Switching to ```whoosh==2.4``` solves the problem.
+- ```update_index``` adds repeated entries to the SearchQuerySet. And I didn't find a way to fix it. There is a ticket in the whoosh issue tracker: [https://bitbucket.org/mchaput/whoosh/issue/97/search-index-contains-a-lot-of-duplicates](https://bitbucket.org/mchaput/whoosh/issue/97/search-index-contains-a-lot-of-duplicates).
 
-So I decide to give a try for elasticsearch.
+So I decided to give elasticsearch a try.
 
 Here is a spike project that I created to experiment with haystack before using it in other projects: [https://bitbucket.org/nanvel/hstest/](https://bitbucket.org/nanvel/hstest/).
 
@@ -29,7 +29,7 @@ class Note(models.Model):
         return self.title
 ```
 
-Next I put few steps that lead to search feature implementation.
+Below are a few steps that lead to the search feature implementation.
 
 **1. Requirements**
 
@@ -53,7 +53,7 @@ wget https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearc
 sudo dpkg -i elasticsearch-0.90.0.deb
 ```
 
-**2. Update django settings**
+**2. Update Django settings**
 
 ```python
 INSTALLED_APPS = (
@@ -82,7 +82,7 @@ HAYSTACK_CONNECTIONS = {
 HAYSTACK_SIGNAL_PROCESSOR = 'haystack.signals.RealtimeSignalProcessor'
 ```
 
-The last line will enable signal processor that for every change in the models will run ```update_index```: [https://django-haystack.readthedocs.org/en/latest/signal_processors.html#realtime-realtimesignalprocessor](https://django-haystack.readthedocs.org/en/latest/signal_processors.html#realtime-realtimesignalprocessor).
+The last line will enable a signal processor that will run ```update_index``` on every change in the models: [https://django-haystack.readthedocs.org/en/latest/signal_processors.html#realtime-realtimesignalprocessor](https://django-haystack.readthedocs.org/en/latest/signal_processors.html#realtime-realtimesignalprocessor).
 
 **3. Create search_indexes.py**
 
@@ -107,7 +107,7 @@ class NoteIndex(indexes.SearchIndex, indexes.Indexable):
 ```
 
 This was a little bit confusing for me.
-The text field here is the most important. All You want to be available for search should be here.
+The text field here is the most important. Everything you want to be available for search should be here.
 I want to search by Note.title and Note.body. To add them to the text field, I need to edit notes_text.txt.
 Let's create it.
 
@@ -117,16 +117,16 @@ Let's create it.
 {{ object.body }}
 ```
 
-Then why we need the rest of fields? They will be present in search results. If the title field will be missing here, ```results[n].title``` will cause an exception.
+Then why do we need the rest of the fields? They will be present in search results. If the title field is missing here, ```results[n].title``` will cause an exception.
 
 **4. Use haystack forms or views**
 
 [http://django-haystack.readthedocs.org/en/latest/views_and_forms.html](http://django-haystack.readthedocs.org/en/latest/views_and_forms.html)
 
-I think that forms is more flexible, so this example will use SearchForm.
-This form accepts query from ```request.GET['q']```.
+I think that forms are more flexible, so this example will use SearchForm.
+This form accepts a query from ```request.GET['q']```.
 
-SearchForm returns no results if query was not specified, this behavior is not satisfied me, so I overrided the form:
+SearchForm returns no results if a query was not specified; this behavior did not satisfy me, so I overrode the form:
 ```python
 # forms.py
 from haystack.forms import SearchForm
@@ -151,7 +151,7 @@ def notes(request):
     return render_to_response('notes.html', {'notes': notes})
 ```
 
-**5. Add the form to search page template**
+**5. Add the form to the search page template**
 
 ```django
 {% extends 'base.html' %}
@@ -171,13 +171,13 @@ def notes(request):
 {% endblock %}
 ```
 
-**6. Before using search we need to create index**
+**6. Before using search, we need to create an index**
 
 ```bash
 python manage.py rebuild_index
 ```
 
-After every data update should be launched:
+After every data update, this should be launched:
 ```bash
 python manage.py update_index
 ```
@@ -190,7 +190,7 @@ Links:
 
 **UPD 2014-07-13**
 
-!!! attension "Elasticsearch has a flaw in its default configuration"
+!!! attention "Elasticsearch has a flaw in its default configuration"
     [Elasticsearch has a flaw in its default configuration which makes it possible for any webpage to execute arbitrary code on visitors with Elasticsearch installed](http://bouk.co/blog/elasticsearch-rce/).
 
 Add
@@ -202,5 +202,5 @@ to ```/etc/elasticsearch/elasticsearch.yml```
 
 **UPD 2016-03-26**
 
-Elsticsearch has a beautiful http rest api. I don't see any benefits in using haystack, just talk to elasticsearch directly using your favourite http client.
+Elasticsearch has a beautiful http rest api. I don't see any benefits in using haystack, just talk to elasticsearch directly using your favourite http client.
 Read [Elasticsearch: The Definitive Guide](https://www.elastic.co/guide/en/elasticsearch/guide/current/index.html) first.

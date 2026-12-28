@@ -82,7 +82,7 @@ const i = 10;
 i = 20;  // TypeError: Assignment to constant variable.
 ```
 
-### Constant objects could be modified
+### Constant objects can be modified
 
 ```js
 const i = {
@@ -188,8 +188,8 @@ console.log(a);  // Uncaught ReferenceError: a is not defined
 
 ### Arrow functions
 
-A function expressin always defines its own this object (but you can use bind).
-Arrow function still have the this object of the enclosing context.
+A function expression always defines its own this object (but you can use bind).
+Arrow functions still have the `this` object of the enclosing context.
 
 ```js
 const sum1 = (a, b) => a + b;
@@ -337,7 +337,7 @@ Object.setPrototypeOf(obj, proto);
 obj.f();  // 1\nAdd some text.
 ```
 
-### Object destructing
+### Object destructuring
 
 ```js
 const obj = {
@@ -387,7 +387,7 @@ All object properties are public in ES6.
 ### Spread syntax
 
 !!! attention "ES7"
-    Awailable with Babel.
+    Available with Babel.
 
 ```js
 return Object.assign({}, state, {
@@ -430,7 +430,7 @@ const [a1, ...aRest] = a;
 console.log(a1, aRest);  // one ["two", "three"]
 ```
 
-Clone list:
+Clone a list:
 ```js
 const a = ["one", "two", "three"];
 const [...aClone] = a
@@ -446,7 +446,7 @@ a = Array.of(1, 2);
 console.log(a);  // [1, 2]
 ```
 
-Converting an Array-like object (or iterable) into the Array:
+Converting an Array-like object (or iterable) into an Array:
 ```js
 function f() {
   let a = Array.from(arguments);
@@ -464,7 +464,7 @@ console.log(a.find(i => i > 3), a.findIndex(i => i > 3));  // 4 3
 
 ### fill method
 
-Changes all values to specified one.
+Changes all values to the specified one.
 
 ```js
 const a = [1, 2, 3];
@@ -514,7 +514,7 @@ console.log(myWeakSet);  // WeakSet {Object {}}
 
 ### Maps
 
-An ordered list of key-value pairs. Key and the value can have any type.
+An ordered list of key-value pairs. The key and the value can have any type.
 
 ```js
 const myMap = new Map();
@@ -531,7 +531,7 @@ Methods:
 - ```delete(key)```
 - ```clear()```
 
-There is ```WeakMap``` exists (**un** ordered list of key-value pairs).
+There is also ```WeakMap``` (an **un**ordered list of key-value pairs).
 
 ## Iterators and generators
 
@@ -598,7 +598,7 @@ console.log(iterator.next(20));  // Object {value: 20, done: false}
 console.log(iterator.next(30));  // Object {value: undefined, done: true}
 ```
 
-### Throwing an error inside iterator
+### Throwing an error inside an iterator
 
 ```js
 function *myIterator() {
@@ -882,10 +882,10 @@ Build:
 babel -w source/ -d build -s"
 ```
 
-Key `-w` - watch changes.
-Key `-s` - generate sourcemaps.
+The `-w` key - watch changes.
+The `-s` key - generate sourcemaps.
 
-For single file:
+For a single file:
 ```bash
 babel static/app.js -o static/app.min.js -s --presets=es2015,stage-0 --no-babelrc
 ```
@@ -929,7 +929,7 @@ module.exports = {
 }
 ```
 
-Watch changes:
+Watch for changes:
 ```
 webpack --watch
 ```
@@ -943,7 +943,7 @@ webpack -p --progress
 
 ### Pure function
 
-Returns a value depends only on passed arguments and has no side effects.
+Returns a value that depends only on the passed arguments and has no side effects.
 
 ### Bindings
 

@@ -23,10 +23,10 @@ Patterns: fan-out, pub-sub, task distribution, request-reply.
 
 ### Publish/subscribe
 
-One way data distribution.
+One-way data distribution.
 
-Server pushes updates to a set of clients.
-A subscribed can set many subscriptions.
+The server pushes updates to a set of clients.
+A subscriber can set many subscriptions.
 
 ### Parallel pipeline
 
@@ -55,7 +55,7 @@ Messages from a queue can be 'dead-lettered'; that is, republished to another ex
 
 ### Context
 
-Context is a container for all sockets in single process and acts as as the transport for inproc sockets, which are the fastest way to connect threads in one process.
+A context is a container for all sockets in a single process and acts as the transport for inproc sockets, which are the fastest way to connect threads in one process.
 
 ### HWM (high-water mark)
 

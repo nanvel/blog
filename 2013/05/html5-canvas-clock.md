@@ -6,7 +6,7 @@ place: Starobilsk, Ukraine
 
 # [HTML5] Canvas, first steps
 
-Simple example: display second arrow.
+A simple example: display the second hand.
 
 ![Second arrow](second_arrow.png)
 

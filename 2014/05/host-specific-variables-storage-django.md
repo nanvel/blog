@@ -4,7 +4,7 @@ created: 2014-05-11T00:00
 place: Kyiv, Ukraine
 ---
 
-# [Django] Where to store host specific variables
+# [Django] Where to store host-specific variables
 
 ## 1. ```settings/local.py```
 
@@ -29,21 +29,21 @@ except ImportError:
     logger.error("settings/local.py was not found!")
 ```
 
-```local.py``` shouldn't be under git index.
+```local.py``` shouldn't be in the git index.
 
-Useful practice to add few patterns of local.py for different hosts:
+It is a useful practice to add a few templates of local.py for different hosts:
 
 - ```settings/local.py.development```
 - ```settings/local.py.staging```
 - ```settings/local.py.production```
 
-Keep in mind, don't store sensitive information in files under git index.
+Keep in mind, don't store sensitive information in files in the git index.
 
 ## 2. ```~/.bashrc```
 
-Unix shell, when starting, reads ```.bashrc``` file and executes commands it contains.
-First, reads file ```/etc/.bashrc``` and next - ```~/.bashrc```.
-My ```.bashrc``` on dev laptop looks like:
+The Unix shell, when starting, reads the ```.bashrc``` file and executes the commands it contains.
+First, it reads the file ```/etc/.bashrc``` and then ```~/.bashrc```.
+My ```.bashrc``` on my dev laptop looks like:
 ```bash
 export VIRTUALENV_DISTRIBUTE=true
 export PIP_REQUIRE_VIRTUALENV=true

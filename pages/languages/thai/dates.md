@@ -5,7 +5,7 @@ created: 2015-10-24T22:52
 
 # Dates
 
-## Days of a week
+## Days of the week
 
 Sunday - wan Athit
 Monday - wan Jan

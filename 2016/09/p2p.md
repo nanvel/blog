@@ -9,7 +9,7 @@ place: Phuket, Thailand
 
 [TOC]
 
-A peer-to-peer system is a collection of peer nodes, that act both as servers and as clients.
+A peer-to-peer system is a collection of peer nodes that act both as servers and as clients.
 
 ## Usage
 

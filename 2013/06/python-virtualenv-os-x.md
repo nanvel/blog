@@ -8,8 +8,8 @@ place: Starobilsk, Ukraine
 
 Installation (version 10.8):
 
-**1. Install XCode from apple store**
-**2. Additionally install Xcode Command Line Tools (see screenshot)**
+**1. Install XCode from the App Store**
+**2. Additionally install the Xcode Command Line Tools (see screenshot)**
 
 ![XCode packages, command line tools](xcode_packages.png)
 
@@ -27,14 +27,14 @@ test -f ~/.bashrc && source ~/.bashrc
 ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
 ```
 
-Homebrew is a package management system that simplifies software installation on the Mac OS X operating system. It is a free/open source software project with goal to simplify installation of other free/open source software.
-Homebrew installs packages to his own directory and then symlinks their files into ```/usr/local```.
-Run to ensure that installation passed without errors:
+Homebrew is a package management system that simplifies software installation on the Mac OS X operating system. It is a free/open source software project with the goal to simplify installation of other free/open source software.
+Homebrew installs packages to its own directory and then symlinks their files into ```/usr/local```.
+Run this to ensure that the installation completed without errors:
 ```bash
 brew doctor
 ```
 
-**5. Install latest python**
+**5. Install the latest Python**
 ```bash
 brew install python --with-brewed-openssl
 brew install python3 --with-brewed-openssl
@@ -51,7 +51,7 @@ export PIP_REQUIRE_VIRTUALENV=true
 export PIP_DOWNLOAD_CACHE=$HOME/.pip/cache
 ```
 
-**7. Install virtualenv and other packages You need**
+**7. Install virtualenv and other packages you need**
 
 ```bash
 pip install virtualenv

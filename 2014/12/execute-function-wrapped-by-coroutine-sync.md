@@ -5,9 +5,9 @@ modified: 2014-12-27T00:00
 place: Kyiv, Ukraine
 ---
 
-# Execute function wrapped by tornado.gen.coroutine synchronously
+# Execute a function wrapped by tornado.gen.coroutine synchronously
 
-It turned out a simple task, just use ```IOLoop.run_sync```:
+It turned out to be a simple task, just use ```IOLoop.run_sync```:
 
 ```python
 import datetime
@@ -35,7 +35,7 @@ if __name__ == "__main__":
 
 **UPD 2014-12-27**
 
-It turned out, that run_sync doesn't work in celery tasks if Kqueue used(didn't tested it with epoll), simple workaround - just use Select instead:
+It turned out that run_sync doesn't work in celery tasks if Kqueue is used (I didn't test it with epoll); a simple workaround is to just use Select instead:
 ```python
 from tornado.platform.select import SelectIOLoop
 

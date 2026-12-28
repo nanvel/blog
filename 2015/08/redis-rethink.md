@@ -11,7 +11,7 @@ place: Kyiv, Ukraine
 
 ## Cache for reads
 
-Lets imagine that we have some heavy task that returns a number that we need to show to our customer. Instead of to run this task on every request (with same parameters), we save result to memory and return it next time without task execution. Periodically, when we need to refresh data, we run task again.
+Let's imagine that we have some heavy task that returns a number that we need to show to our customer. Instead of running this task on every request (with the same parameters), we save the result to memory and return it next time without executing the task. Periodically, when we need to refresh the data, we run the task again.
 
 ### 1. Using setex/get
 
@@ -70,10 +70,10 @@ Pros:
 
 Cons:
 
-- user needs to wait for cache restore
-- a lot of instances of workers may start restore procedure
+- the user needs to wait for the cache to be restored
+- a lot of worker instances may start the restore procedure
 
-### 2. Reload cache in background periodically
+### 2. Reload the cache in the background periodically
 
 ![Update cache in background](cache2.png)
 
@@ -146,18 +146,18 @@ if __name__ == '__main__':
     # 2015-08-24 17:30:39,483 Get cache: 10.
 ```
 
-```update_hard_task_cache``` executes every 2 seconds.
+```update_hard_task_cache``` is executed every 2 seconds.
 
 Pros:
 
-- user doesn't wait for cache restore
+- the user doesn't wait for the cache to be restored
 
 Cons:
 
-- we run periodical task all the time, even if no one requests the data
-- number of updates multiplies on number of application instances running
+- we run a periodic task all the time, even if no one requests the data
+- the number of updates is multiplied by the number of application instances running
 
-The second issue is easy to fix: use flag in redis that shows that one of instances already took this task.
+The second issue is easy to fix: use a flag in redis that shows that one of the instances has already taken this task.
 
 ### 3. Combining 1 and 2
 
@@ -249,12 +249,12 @@ if __name__ == '__main__':
     # 2015-08-24 18:28:26,703 Get cache: 10.
 ```
 
-The idea that we check for time expiration manually and run update task if required while returning expired cache to user.
+The idea is that we check for time expiration manually and run the update task if required while returning the expired cache to the user.
 
 Cons:
 
-- we need to select timings depends on task execution duration and cache renew rate
-- we need to set task flag only if it doesn't exists (otherwise we will be in loop if task fails)
+- we need to select timings depending on the task execution duration and the cache renewal rate
+- we need to set the task flag only if it doesn't exist (otherwise we will be in a loop if the task fails)
 
 ### 4. Scripting
 
@@ -450,11 +450,11 @@ if __name__ == '__main__':
 
 ## Cache for writes
 
-If some data updates a lot, it may be more efficient to keep the most recent data in redis and push it to RDB periodically.
+If some data is updated a lot, it may be more efficient to keep the most recent data in redis and push it to the RDB periodically.
 
 ### 1. Password reset
 
-In this example we will allow to user to send password reset request only once per 5s.
+In this example, we will allow a user to send a password reset request only once per 5s.
 
 ```python
 import logging
@@ -497,9 +497,9 @@ if __name__ == '__main__':
 
 ### 2. Counters
 
-Let's count views of job posting. We will store relations (job_id/user_id) in RDB to be sure that views are unique.
-The problem here is that we need to run count query against particular job_id to get job views count. Imagine if we have page with dozens of jobs where we need to show views counts ...
-We can solve this problem keeping counters in redis.
+Let's count the views of a job posting. We will store relations (job_id/user_id) in the RDB to be sure that views are unique.
+The problem here is that we need to run a count query against a particular job_id to get the job's view count. Imagine if we have a page with dozens of jobs where we need to show view counts ...
+We can solve this problem by keeping counters in redis.
 
 ```python
 import logging
@@ -547,9 +547,9 @@ if __name__ == '__main__':
     # 2015-08-24 21:15:43,980 {1: b'2', 2: b'1', 3: None}
 ```
 
-What if counter expire or someone will flush redis db?
+What if a counter expires or someone flushes the redis db?
 
-In this case we can easily restore count from RDB. If we haven't ability to restore counters easily, we need to backup counters values to RDB periodically.
+In this case, we can easily restore the count from the RDB. If we don't have the ability to restore counters easily, we need to back up the counter values to the RDB periodically.
 
 ```python
 import logging
@@ -615,11 +615,11 @@ if __name__ == '__main__':
     # 2015-08-24 21:22:08,449 {1: 17, 2: 13, 3: 10}
 ```
 
-Another key point about restore function is that we don't want to keep all data from RDB in redis, we need only one that our customers ask for. So, if no one asks particular data, we can remove it from cache. In case if someone will ask it again, our restore function will put the data back to redis.
+Another key point about the restore function is that we don't want to keep all data from the RDB in redis; we need only the data that our customers ask for. So, if no one asks for particular data, we can remove it from the cache. In case someone asks for it again, our restore function will put the data back to redis.
 
 ### 3. Combine counters and simple cache
 
-What if we keep user session in redis and we need to show these jobs with views counts. Will we do two requests to redis?
+What if we keep the user session in redis and we need to show these jobs with view counts? Will we make two requests to redis?
 
 ```python
 import logging
@@ -736,7 +736,7 @@ if __name__ == '__main__':
 
 ## Lists, Sets, Sorted sets
 
-### 1. Let's use lists to show latest 3 job views.
+### 1. Let's use lists to show the latest 3 job views.
 
 ```python
 import logging
@@ -769,7 +769,7 @@ if __name__ == '__main__':
     # 2015-08-24 22:26:12,127 [b'9', b'8', b'7']
 ```
 
-### 2. Use sorted set to show top 3 jobs by views
+### 2. Use a sorted set to show the top 3 jobs by views
 
 ```python
 import logging
@@ -809,7 +809,7 @@ See also [how twitter uses redis to store user feeds](http://highscalability.com
 
 ## Other
 
-### 1. In some cases redis/cache may be more efficient then replication for RDB.
+### 1. In some cases redis/cache may be more efficient than replication for an RDB.
 
 ### 2. Tornado-redis vs redis-py
 
@@ -817,13 +817,13 @@ See: [Tornado-Redis vs Redis-py](https://github.com/leporo/tornado-redis#tornado
 
 "I recommend using both tornado-redis and redis-py clients for your Tornado Web Application. Use tornado-redis to subscribe to Pub/Sub notifications and for blocking commands such as BLPOP, BRPOP, BRPOPLPUSH. You may safely use redis-py for most of other cases."
 
-#### UPD 2016-02-20: cases when asynchronous client is better solution
+#### UPD 2016-02-20: cases when an asynchronous client is a better solution
 
 1. When we use operations more complicated than get/set (run a lua script, hmget/hmset, etc.)
-2. When we use proxy (like twemproxy) or network latency is high as it increases response time
-3. When we need to execute many requests separately (we can yield list of futures instead of run chain of requests)
+2. When we use a proxy (like twemproxy) or the network latency is high as it increases response time
+3. When we need to execute many requests separately (we can yield a list of futures instead of running a chain of requests)
 
-### 3. If redis works slow
+### 3. If redis is slow
 
 ```bash
 redis-cli
@@ -833,7 +833,7 @@ redis-cli
 > # see which commands executes (use grep to filter output)
 ```
 
-### 4. Don't use KEYS command in your code
+### 4. Don't use the KEYS command in your code
 
 ```python
 keys = redis.keys('jobs:{job_id}:*')
@@ -844,12 +844,12 @@ for key in keys:
 
 Time complexity for keys is O(N) with N being the number of keys in the database!
 
-### 5. Use expire to be sure that database contains only data that actively in use
+### 5. Use expire to be sure that the database contains only data that is actively in use
 
-### 6. Use HGET, HSET to decrease number of keys
+### 6. Use HGET, HSET to decrease the number of keys
 
 ### 7. Twemproxy
 
 [https://github.com/twitter/twemproxy](https://github.com/twitter/twemproxy)
 
-Allows to scale horizontally.
+Allows scaling horizontally.

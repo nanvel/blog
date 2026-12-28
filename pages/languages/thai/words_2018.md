@@ -31,11 +31,11 @@ Answer - คำตอบ
 
 ## See/watch/look
 
-ดู - look (ow watch movie)
+ดู - look (or watch a movie)
 เห๊น - to see something or someone
 มอง - to look at
 เจอ - to meet, find (to meet a friend)
-พบ - to find (or to meet polite)
+พบ - to find (or to meet, polite)
 หา - to look for something
 
 ## Particles

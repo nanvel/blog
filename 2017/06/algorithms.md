@@ -17,4 +17,4 @@ HdrHistogram.
 Databases: LSMTree (Log-Structured Merge-Tree), SSTable.
 
 The most widely used indexing structure: B-tree.
-B-trees break the database into down into fixed-size blocks or pages.
+B-trees break the database down into fixed-size blocks or pages.

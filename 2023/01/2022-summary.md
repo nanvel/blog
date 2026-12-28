@@ -21,13 +21,13 @@ Visited Hat Yai, Surat Thani, Pattaya, Chiang Mai.
 
 ## Social
 
-Visiting social events, meetups, speaking on ThaiPy and Ruby Tuesday.
+Visiting social events, meetups, speaking at ThaiPy and Ruby Tuesday.
 
 ## Exercise
 
-Yoga and other classes in Connext storts club.
+Yoga and other classes at Connext sports club.
 
-Started to run again, Chatuchak park.
+Started running again in Chatuchak park.
 
 ![Chatuchak](chatuchak.jpg)
 
@@ -35,10 +35,10 @@ Started to run again, Chatuchak park.
 
 Quorum.
 
-From coworkings, Bangkok office, AIS D.C.
+From coworking spaces, the Bangkok office, AIS D.C.
 
 ![AIS D.C.](ais_dc.jpg)
 
 ## Plans
 
-Work on trading bots.
+Worked on trading bots.

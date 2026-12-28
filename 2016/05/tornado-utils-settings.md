@@ -8,11 +8,11 @@ place: Kyiv, Ukraine
 
 [TOC]
 
-There is [options](http://www.tornadoweb.org/en/stable/options.html) module in tornado similar to what I call settings, it allows to parse options passed via command line or settings file. The options module doesn't cover a few features I use widely: load settings from environ variables and initialize class variables with settings values (options must be available on class initialization, i.e. import). Things I don't like from the options: I usually must execute ```parse_command_line``` or ```parse_config_file``` before using options, there are two options (```tornado.options``` and ```tornado.options.options```) that confuses a bit, I want options to be immutable (there must be a special method to change them in runtime). I had tried different approaches to overcome the issues and came up with small patch of tornado options and few conventions.
+There is an [options](http://www.tornadoweb.org/en/stable/options.html) module in tornado similar to what I call settings; it allows parsing options passed via the command line or a settings file. The options module doesn't cover a few features I use widely: loading settings from environment variables and initializing class variables with settings values (options must be available at class initialization, i.e. import). Things I don't like about options: I usually must execute ```parse_command_line``` or ```parse_config_file``` before using options, there are two options (```tornado.options``` and ```tornado.options.options```), which is a bit confusing; I want options to be immutable (there must be a special method to change them at runtime). I have tried different approaches to overcome the issues and came up with a small patch of tornado options and a few conventions.
 
 ## Usage example
 
-All settings located in the ```defines.py``` file, similar to what we have in options:
+All settings are located in the ```defines.py``` file, similar to what we have in options:
 ```python
 # ...
 Setting(name='MY_SETTING', content_type=int, default=100, description="My setting.")
@@ -20,10 +20,10 @@ Setting(name='MY_SETTING', content_type=int, default=100, description="My settin
 
 There are two ways to change the default setting value:
 
-- set environment variable (```export PROJECT_MY_SETTING=101```)
+- set an environment variable (```export PROJECT_MY_SETTING=101```)
 - execute app.py with arguments (```app.py --MY_SETTING=101```)
 
-To retrieve setting value just get attribute with the same name:
+To retrieve a setting value, just get attribute with the same name:
 ```
 from project.settings import settings
 

@@ -25,9 +25,9 @@ Won't you please ...
 Would you mind ...
 Thank You.
 
-Well, now, look. I thought otherwise, but I may be wrong. I frequently am. And if I am wrong, I want to be put right. Le's examine the facts.
+Well, now, look. I thought otherwise, but I may be wrong. I frequently am. And if I am wrong, I want to be put right. Let's examine the facts.
 
-This is my honor to be here.
+It is my honor to be here.
 
 ## How to Win Friends & Influence People notes
 
@@ -35,7 +35,7 @@ This is my honor to be here.
 
 - Don't criticize, condemn or complain
 - Give honest and sincere appreciation
-- Arose in the other person an eager want
+- Arouse in the other person an eager want
 
 > Criticism is futile because it puts a person on the defensive and usually makes him strive to justify himself.
 > Criticism is dangerous, because it wounds a person's precious pride, hurts his sense of importance, and arouses resentment.
@@ -81,7 +81,7 @@ This is my honor to be here.
 
 **Win people to your way of thinking:**
 
-- The only way to get best of an argument is to avoid it
+- The only way to get the best of an argument is to avoid it
 - Show respect for the other person's opinions. Never say, "You're wrong"
 - If you are wrong, admit it quickly and emphatically
 - Begin in a friendly way
@@ -98,12 +98,12 @@ This is my honor to be here.
 
 **Be a leader:**
 
-- Begin with prise and honest appreciation
+- Begin with praise and honest appreciation
 - Call attention to people's mistakes indirectly
 - Talk about your own mistakes before criticizing the other person
 - Ask questions instead of giving direct orders
 - Let the other person save face
-- Price the slightest improvement and praise every improvement. Be "hearty in your approbation and lavish in your praise
+- Praise the slightest improvement and praise every improvement. Be "hearty in your approbation and lavish in your praise"
 - Give the other person a fine reputation to live up to
 - Use encouragement. Make the fault seem easy to correct
 - Make the other person happy about doing the thing you suggest
@@ -128,13 +128,13 @@ To focus on:
 
 ## Dating
 
-If they ignore you, just quietly move on, don't need to send long messages, just take your dignity and go.
-How you meet is irrelevant, stop romanticizing it, important - you meet your person, not how you meet them.
-Don't assume is a handful of good qualities are good then everything else is great, don't have the full picture.
-If not clear about the type of person you want to attract - wasting a lot of time with unsuitable people.
-The right person doesn't put you in a position where you stand. Right people give clarity, not confusion.
-Date people who share similar values. Mialign in values causes conflicts.
-Have to be visible. Presentation is important.
+If they ignore you, just quietly move on; you don't need to send long messages, just take your dignity and go.
+How you meet is irrelevant, stop romanticizing it; what matters is that you meet your person, not how you meet them.
+Don't assume that if a handful of qualities are good then everything else is great; you don't have the full picture.
+If you are not clear about the type of person you want to attract, you are wasting a lot of time with unsuitable people.
+The right person doesn't put you in a position where you have to wonder where you stand. The right people give clarity, not confusion.
+Date people who share similar values. Misalignment in values causes conflicts.
+You have to be visible. Presentation is important.
 ...
 
 ## Links

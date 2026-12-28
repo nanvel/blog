@@ -11,23 +11,23 @@ place: Phuket, Thailand
 
 ## The place
 
-Another year on Phuket.
+Another year in Phuket.
 
 Phuket town condo -> townhouse.
 
 ![townhouse](house.jpeg)
 
-One road trip to Bangkok with 2 weeks airbnb.
+One road trip to Bangkok with a 2-week Airbnb stay.
 
 ![bangkok](bangkok.jpeg)
 
 ## Exercise
 
-Little running, got knee pain.
+A little running, got knee pain.
 
 Bicycle in Bang Wad.
 
-Yoga and other classes in Connext storts club.
+Yoga and other classes at Connext sports club.
 
 ![connext](connext.jpeg)
 
@@ -45,14 +45,14 @@ Built some trading tools:
 
 - ees bot
 - backtester
-- jobs manager
+- job manager
 - scanner/visualizer
-- oreder book scalp helper
+- order book scalp helper
 - portfolio tracking app
 
-Read many books trading related.
+Read many trading-related books.
 
-Started stock investment.
+Started a stock investment.
 
 ## Plans
 

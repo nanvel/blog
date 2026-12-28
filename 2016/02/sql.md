@@ -12,7 +12,7 @@ place: New York, USA
 SQL (**S**tructured **Q**uery **L**anguage) is a declarative programming language.
 Pronunciation: ```/ˈɛs kjuː ˈɛl/``` (**an** SQL query).
 
-## Database I use in examples
+## The database I use in the examples
 
 ```bash
 psql template1
@@ -41,7 +41,7 @@ Disadvantages are:
 
 - Performance
 - Database network usage
-- Backups size
+- Backup size
 
 ### CHECK constraint
 
@@ -61,7 +61,7 @@ ERROR:  new row for relation "daysofweek" violates check constraint "daysofweek_
 DETAIL:  Failing row contains (Another             ).
 ```
 
-Use it only if You are 100% sure that the list of allowed options will be constant, otherwise - use ```FOREIGN KEY```:
+Use it only if you are 100% sure that the list of allowed options will be constant, otherwise use a ```FOREIGN KEY```:
 ```sql
 CREATE TABLE GenderChoices (
     gender VARCHAR(20) PRIMARY KEY
@@ -83,15 +83,15 @@ ERROR:  insert or update on table "users" violates foreign key constraint "users
 DETAIL:  Key (gender)=(other) is not present in table "genderchoices".
 ```
 
-There are other ways to solve the problem: ```ENUM``` field and restriction on the client side.
+There are other ways to solve the problem: an ```ENUM``` field or a restriction on the client side.
 
 ### DEFAULT
 
-Be careful when you alter existing table with a great number of rows, it locks the database.
+Be careful when you alter an existing table with a great number of rows; it locks the database.
 
 ### DISTINCT
 
-Use it carefully, may cause performance problems on large data sets.
+Use it carefully, as it may cause performance problems on large data sets.
 
 ### INDEX
 
@@ -103,8 +103,8 @@ Mistakes in defining indexes:
 
 MENTOR - technique to maintain indexes:
 
-- **M**easure (analyze logs, search for slowest/most time consuming/most popular queries)
-- **E**xplain (analyze query execution plan using ```EXPLAIN```)
+- **M**easure (analyze logs, search for the slowest/most time consuming/most popular queries)
+- **E**xplain (analyze the query execution plan using ```EXPLAIN```)
 - **N**ominate
 - **T**est
 - **O**ptimize
@@ -116,11 +116,11 @@ MENTOR - technique to maintain indexes:
 
 !!! alert "Create index concurrently"
 
-    Creating new indexes blocks the table. Use [CONCURRENTLY](http://www.postgresql.org/docs/9.5/static/sql-createindex.html) to run it in background.
+    Creating new indexes blocks the table. Use [CONCURRENTLY](http://www.postgresql.org/docs/9.5/static/sql-createindex.html) to run it in the background.
 
 ### FLOAT VS NUMERIC (DECIMAL)
 
-The advantage of ```NUMERIC``` (```DECIMAL```) are that they store rational numbers without rounding, as the ```FLOAT``` data types do.
+The advantages of ```NUMERIC``` (```DECIMAL```) are that it stores rational numbers without rounding them, as the ```FLOAT``` data types do.
 
 Example:
 ```sql
@@ -145,11 +145,11 @@ SELECT SUM(value_float) * 1000 as sum_float, SUM(value_decimal) * 1000 as sum_de
 
 One advantage of IEEE-754 is that by using the exponent, it can represent fractional values that are both very small and very large.
 
-```DECIMAL``` is appropriate type for an amount of money because it can handle money values just as easy as ```FLOAT``` and more accurately.
+```DECIMAL``` is an appropriate type for an amount of money because it can handle money values just as easily as ```FLOAT``` and more accurately.
 
 ### FOREIGN KEY
 
-```FOREIGN KEY``` if a "key" to consistency.
+```FOREIGN KEY``` is a "key" to consistency.
 
 How to declare:
 ```sql
@@ -182,7 +182,7 @@ Use a specialized search engine, for instance: [Elasticsearch](https://www.elast
 
 #### CASCADE UPDATE/DELETE
 
-Allows to update or delete the parent row and lets the database takes care of any child rows that reference it.
+Allows you to update or delete the parent row and lets the database take care of any child rows that reference it.
 
 ```sql
 CREATE TABLE artwork (
@@ -196,13 +196,13 @@ CREATE TABLE artwork (
 
 Storing lists in a text field is a bad practice:
 
-- We are limited in number of items can be placed into text field (mostly because of performance degradation)
-- Foreign Key helps us to keep data consistency on database layer
+- We are limited in the number of items that can be placed into a text field (mostly because of performance degradation)
+- A Foreign Key helps us keep data consistent at the database layer
 - Additional validation, encoding/decoding logic may be required on the client side
-- Unable to use joins and ```IN``` statement (must use ```LIKE``` or regexp)
-- No chance to use the field as part of compound index
-- We can't use count (and other aggregation functions) to get number of value usages
-- Updates are much easier if you use Foreign Key
+- Unable to use joins and the ```IN``` statement (must use ```LIKE``` or regexp)
+- No chance to use the field as part of a compound index
+- We can't use count (and other aggregation functions) to get the number of value usages
+- Updates are much easier if you use a Foreign Key
 
 About regexp:
 > Some people, when confronted with a problem, think, "I know, I'll use regular expressions." Now they have two problems.
@@ -211,11 +211,11 @@ About regexp:
 
 If you are concerned about performance:
 
-- Joins must work fast enough if number of possible values is small (hundreds and even thousands)
+- Joins must work fast enough if the number of possible values is small (hundreds and even thousands)
 - Use caching to speed up your app
-- Remember about YAGNI, caching or denormalization may not worth time spent on their implementation (do it only if you have evidence that it will improve performance drastically)
+- Remember YAGNI: caching or denormalization may not be worth the time spent on their implementation (do it only if you have evidence that it will improve performance drastically)
 
-Example of Foreign Key constraint usage:
+An example of Foreign Key constraint usage:
 ```sql
 CREATE TABLE anime (
     anime_key CHAR(255) PRIMARY KEY,
@@ -240,7 +240,7 @@ SELECT genre.title FROM anime_genre LEFT JOIN genre USING (genre_key) WHERE anim
 
 ```anime_genre``` is an intersection table.
 
-Invalid data example:
+An example of invalid data:
 ```bash
 INSERT INTO anime_genre (anime_key, genre_key) VALUES ('unknown-anime', 'comedy');
 ERROR:  insert or update on table "anime_genre" violates foreign key constraint "anime_genre_anime_key_fkey"
@@ -264,9 +264,9 @@ Kill La Kill | 2
 >
 > SQL Antipatterns: Avoiding the Pitfalls of Database Programming  by Bill Karwin
 
-Sometimes I hear that the third state is bad, only True and False must be allowed. I don't agree with it, an unknown is a natural third state. Sometimes we not sure about something, and there is no right answer except "I don't know".
+Sometimes I hear that the third state is bad, only True and False must be allowed. I don't agree with that: an unknown is a natural third state. Sometimes we are not sure about something, and there is no right answer except "I don't know".
 
-```NULL``` in SQL is the best implementation of unknown I ever had seen:
+```NULL``` in SQL is the best implementation of unknown I have ever seen:
 ```sql
 DO language plpgsql $$
 BEGIN
@@ -295,9 +295,9 @@ NOTICE:  NULL == NULL = <NULL>
 NOTICE:  NULL != NULL = <NULL>
 ```
 
-In SQL ```NONE``` plays important role:
+In SQL ```NONE``` plays an important role:
 
-- Shows that there is no value was assigned (not available yet)
+- Shows that no value was assigned (not available yet)
 - No reference exists
 - An outer join uses ```NULL``` values as placeholders for the columns of an unmatched table in an outer join
 
@@ -334,10 +334,10 @@ SELECT artwork_id FROM artwork LIMIT 1 OFFSET FLOOR(RANDOM() * (SELECT COUNT(*) 
 
 PRIMARY KEY is a constraint.
 
-PRIMARY KEY needs to:
+A PRIMARY KEY is needed to:
 
 - Prevent a table from containing duplicate rows (as it creates ```UNIQUE INDEX```)
-- Support foreign key reference
+- Support foreign key references
 
 How to declare:
 ```sql
@@ -360,7 +360,7 @@ CREATE TABLE artwork (
 ALTER TABLE artwork ADD PRIMARY KEY (artwork_id);
 ```
 
-Result is the same:
+The result is the same:
 ```bash
 test=# \d+ artwork
                          Table "public.artwork"
@@ -373,12 +373,12 @@ Indexes:
 
 #### PRIMARY KEY name
 
-A good practice is to use next pattern:
+A good practice is to use the following pattern:
 ```
 {table name}_id
 ```
 
-Fields references the table must have the same name, it allows to use ```JOIN USING``` syntax:
+Fields that reference the table must have the same name; it allows using the ```JOIN USING``` syntax:
 ```sql
 SELECT artwork.title, author.name FROM artwork JOIN author USING (author_id);
 
@@ -387,11 +387,11 @@ SELECT artwork.title, author.name FROM artwork JOIN author USING (author_id);
 SELECT artwork.title, author.name FROM artwork JOIN author ON author.author_id = artwork.author_id;
 ```
 
-```artwork.artwork_id``` vs ```artwork.id```: ```artwork_id``` is more clear.
+```artwork.artwork_id``` vs ```artwork.id```: ```artwork_id``` is clearer.
 
 #### PRIMARY KEY value
 
-There are primary key value types:
+There are several primary key value types:
 
 - autoincrement field
 - natural id
@@ -402,7 +402,7 @@ Autoincrement and guid fields are known as pseudo keys or surrogate keys.
 
 Most databases provide a mechanism to generate unique integer values serially, outside the scope of transaction isolation.
 
-Autoincrement field example (PG):
+An autoincrement field example (PG):
 ```sql
 CREATE TABLE items (
     item_id SERIAL PRIMARY KEY,
@@ -420,11 +420,11 @@ SELECT * FROM items;
        2 | item2
 ```
 
-Natural id, if it is short and unique, usually the best solution for a primary key. For example, phone numbers, usernames, etc.
+A natural id, if it is short and unique, is usually the best solution for a primary key. For example, phone numbers, usernames, etc.
 
-GUID (uuid4 usually) is solution for distributed (horizontally) databases.
+GUID (uuid4 usually) is a solution for (horizontally) distributed databases.
 
-A compound key is a good solution for intersection table (there are a lot of cases where it may be used).
+A compound key is a good solution for an intersection table (there are a lot of cases where it may be used).
 
 ### Trees (hierarchical data)
 
@@ -435,13 +435,13 @@ The most obvious solution is to use a parent_key field (adjacency list). The sol
 
 Drawbacks:
 
-- leaf remove is complex (needs to find and remove all leaves in the subtree, ```ON DELETE CASCADE``` solves the problem)
+- leaf removal is complex (you need to find and remove all leaves in the subtree, ```ON DELETE CASCADE``` solves the problem)
 
-If You need to know how many children has the leave, how many descendants has the tree, etc., in most cases better just to use counters instead of query all the tree each time.
+If you need to know how many children a node has, how many descendants the tree has, etc., in most cases it is better just to use counters instead of querying the whole tree each time.
 
-But the simple parent_key solution fails if you need to select all descendants (for instance: get full replies tree).
+But the simple parent_key solution fails if you need to select all descendants (for instance: get the full reply tree).
 
-Exception is two level tree:
+An exception is a two-level tree:
 ```sql
 SELECT FROM nodes as n1 LEFT OUTER JOIN nodes as n2 ON n2.parent_id = n1.node_id;
 ```
@@ -449,9 +449,9 @@ SELECT FROM nodes as n1 LEFT OUTER JOIN nodes as n2 ON n2.parent_id = n1.node_id
 There are alternative solutions:
 
 - ```PostgreSQL>=8.4``` supports recursive queries
-- Path enumeration technique (drawbacks: no referral integrity)
-- Nested sets (drawbacks: hard to insert/delete, complex, no referral integrity)
-- Closure table (benefits: allow node to belong to multiple trees, drawback: requires additional table)
+- the path enumeration technique (drawbacks: no referral integrity)
+- nested sets (drawbacks: hard to insert/delete, complex, no referral integrity)
+- closure table (benefits: allows a node to belong to multiple trees, drawback: requires an additional table)
 
 ### UNION
 
@@ -461,10 +461,10 @@ Query results can be combined with ```UNION``` only if their columns are the sam
 
 The ```*``` symbol means every column (the list of columns is implicit).
 
-There are few thoughts why better to specify columns explicitly:
+Here are a few thoughts on why it is better to specify columns explicitly:
 
-- when we ask for only fields used in the index: request must be executed faster (no need to query the main table)
-- blob and text fields stored separately from the main table (it stores only references to them), if don't ask for these fields, we decrease response time and network usage
+- when we ask for only fields used in the index: the request must be executed faster (no need to query the main table)
+- blob and text fields are stored separately from the main table (it stores only references to them); if we don't ask for these fields, we decrease the response time and network usage
 
 ## Vocabulary
 
@@ -480,7 +480,7 @@ Stands for **E**ntity-**A**ttribute-**V**alue. Aka open schema, schemaless or na
 
 Aka a join table, many-to-many table or mapping table.
 
-Intersection table has foreign keys referencing two tables (implements many-to-many relationship).
+An intersection table has foreign keys referencing two tables (implements a many-to-many relationship).
 
 ### Normalization
 

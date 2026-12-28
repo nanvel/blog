@@ -26,12 +26,12 @@ Delivery mail for local mail: Maildir format in home directory
 Split configuration into small files?: No
 ```
 
-Test send email:
+Test sending an email:
 ```bash
 echo "This is a test." | mail -s Testing someone@somedomain.com
 ```
 
-Send email in django code:
+Send an email in django code:
 ```python
 from django.conf import settings
 from django.core.mail import EmailMultiAlternatives

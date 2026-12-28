@@ -26,7 +26,7 @@ create-react-app <app name>
 
 ### Props vs state
 
-**props** stores read-only data is passed from the parent.
+**props** stores read-only data that is passed from the parent.
 It belongs to the parent and cannot be changed by its children.
 This data should be considered immutable.
 
@@ -80,7 +80,7 @@ onChange(e) {
 
 ### Bindings
 
-The best place for methods bindings is class constructor:
+The best place for method bindings is the class constructor:
 ```js
 class User {
   constructor(fname, lname) {
@@ -94,7 +94,7 @@ class User {
 }
 ```
 
-Or use arrow function:
+Or use an arrow function:
 ```js
 class User {
   constructor(fname, lname) {
@@ -132,7 +132,7 @@ Mountilg:
 
 `constructor` - is called when an instance of the component is created and inserted in the DOM (component mounting).
 
-`render` - is called during the mount process and when the component updates (when state or props changes).
+`render` - is called during the mount process and when the component updates (when the state or props changes).
 
 `componentWillMount` - is called before the render method.
 
@@ -163,7 +163,7 @@ fetch("http://example.com").then(
 )
 ```
 
-Or axious.
+Or axios.
 
 ### ENV variables
 
@@ -193,7 +193,7 @@ src/
 
 ## Testing
 
-For unittests use Enzyme.
+For unit tests, use Enzyme.
 
 ## Redux
 
@@ -243,7 +243,7 @@ Where `someFunc` returns a promise.
 
 ### FB login
 
-A fb login redux action:
+An fb login redux action:
 ```js
 function fbLoginAction() {
 

@@ -35,9 +35,9 @@ Pattern: ```major.minor.patch```.
 Example:
 
 ```1.0.0``` - initial version.
-```1.0.1``` - minor bug fixes, there are no new features was added and interface exactly the same as in the previous version.
-```1.1.0``` - some new features was added, the interface were extended. The API is fully compatible with the previous version.
-```2.0.0``` - there are changes in the API interface made it incompatible with the previous version.
+```1.0.1``` - minor bug fixes, no new features were added and the interface is exactly the same as in the previous version.
+```1.1.0``` - some new features were added, the interface was extended. The API is fully compatible with the previous version.
+```2.0.0``` - there are changes in the API interface that make it incompatible with the previous version.
 
 Major version increment == backward incompatibility.
 Minor version increment == extended but fully compatible.
@@ -51,14 +51,14 @@ Use ```POST``` to create an object.
 Use ```PUT``` to modify an object.
 Use ```DELETE``` to delete an object.
 Use ```GET``` to retrieve data.
-Use ```HEAD``` to check object exists.
+Use ```HEAD``` to check that an object exists.
 
-Body for ```DELETE```, ```GET``` and ```HEAD``` must be empty because it does not supported by a lot of clients and proxies.
-But it can be used, for instance, Elasticsearch api accepts body in ```GET``` requests, and it looks more semantic and easier than using ```POST``` or complex url params encoding.
+The body for ```DELETE```, ```GET``` and ```HEAD``` must be empty because it is not supported by a lot of clients and proxies.
+But it can be used; for instance, the Elasticsearch API accepts a body in ```GET``` requests, and it looks more semantic and easier than using ```POST``` or complex URL parameter encoding.
 
 ## URL
 
-URL must represent a path to the object we going to modify or retrieve.
+The URL must represent a path to the object we are going to modify or retrieve.
 
 For example:
 ```
@@ -67,14 +67,14 @@ For example:
 /store/123/products/123
 ```
 
-It may be useful for large applications to prefix URL with module name:
+It may be useful for large applications to prefix the URL with the module name:
 ```
 /mymodule/myobjects/objid
 ```
 
 ### Underscore, dash or CamelCase
 
-There are a lot of ways to split words in an url making it more readable we can found on the Internet:
+There are a lot of ways to split words in a URL to make it more readable that can be found on the Internet:
 ```
 /products/myFavouriteProduct
 /products/my_vavourite_product
@@ -82,7 +82,7 @@ There are a lot of ways to split words in an url making it more readable we can 
 ```
 
 You can use even a colon as a splitter.
-Using dash looks the best practice. You are allowed to use what you think is right, but mixing them is a bad decision.
+Using a dash looks like the best practice. You are allowed to use what you think is right, but mixing them is a bad decision.
 
 Here are a few points in favor of the dashes ([source](https://stackoverflow.com/questions/119312/urls-dash-vs-underscore)):
 
@@ -94,27 +94,27 @@ Here are a few points in favor of the dashes ([source](https://stackoverflow.com
 
 ## Request body format
 
-HTML forms uses ```application/x-www-form-urlencoded``` (or ```multipart/form-data``` if contains binary data), a request body looks like:
+HTML forms use ```application/x-www-form-urlencoded``` (or ```multipart/form-data``` if it contains binary data), a request body looks like:
 ```
 parameter=value&also=another
 ```
 
-Using Python we can encode data into this format using urllib:
+Using Python, we can encode data into this format using urllib:
 ```bash
 >>> from urllib.parse import urlencode
 >>> urlencode({'parameter': 'value', 'also': 'another'})
 'parameter=value&also=another'
 ```
 
-JSON format is also popular same for request body and response. Use proper content type:
+The JSON format is also popular for both request bodies and responses. Use the proper content type:
 ```
 Content-Type: 'application/json; charset=UTF-8'
 ```
 
 ## Response
 
-If you use JSON format for response, **response must be an object**, not list. Object may be extended any time you need, you'll be able to add ```total```, ```next``` or other fields.
-In case if you need to return a list of results, use a ```results``` node:
+If you use the JSON format for the response, **the response must be an object**, not a list. An object may be extended any time you need: you'll be able to add ```total```, ```next``` or other fields.
+In case you need to return a list of results, use a ```results``` node:
 ```json
 {
    "results": [
@@ -143,7 +143,7 @@ See more: [List of HTTP status codes](https://en.wikipedia.org/wiki/List_of_HTTP
 
 ### Empty response
 
-Empty response must be empty. Bad practice:
+An empty response must be empty. Bad practice:
 ```json
 {
    "success": true,
@@ -151,11 +151,11 @@ Empty response must be empty. Bad practice:
 }
 ```
 
-Use status codes to show that transaction succeeded.
+Use status codes to show that the transaction succeeded.
 
 ### Error response
 
-May contains a ```title``` (to show as alert view title), ```message```, ```code```, ```errors``` and ```traceback``` nodes.
+May contain a ```title``` (to show as the alert view title), ```message```, ```code```, ```errors``` and ```traceback``` nodes.
 
 Example:
 ```json
@@ -174,7 +174,7 @@ Example:
 
 ## Pagination
 
-Don't mix offset and cursor pagination, better use cursor pagination everywhere.
+Don't mix offset and cursor pagination; it is better to use cursor pagination everywhere.
 
 ## Vocabulary
 

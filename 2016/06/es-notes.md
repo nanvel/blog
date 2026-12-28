@@ -13,10 +13,10 @@ Elasticsearch is a real-time distributed search and analytics engine built on to
 
 - Available under the Apache 2 license
 - Created by Shay Banon (the first public release came out in February 2010)
-- Provides simple, coherent, RESTful API
+- Provides a simple, coherent, RESTful API
 - A distributed document store / search engine
 - Horizontal scalability, high reliability
-- Uses by Wikipedia, The Guardian, Stack Overflow, GitHub, and many other
+- Used by Wikipedia, The Guardian, Stack Overflow, GitHub, and many others
 
 ## Installation
 
@@ -150,7 +150,7 @@ PUT /myindex/mytype/1
 }
 ```
 
-Elasticsearch creates an index and type automatically if they don't exist.
+Elasticsearch creates an index and a type automatically if they don't exist.
 
 ### Check whether a document exists
 
@@ -158,7 +158,7 @@ Elasticsearch creates an index and type automatically if they don't exist.
 HEAD /myindex/mytype/1
 ```
 
-Response status code == 200 if the document was found or 404 otherwise.
+The response status code == 200 if the document was found or 404 otherwise.
 
 ### Get a document
 
@@ -239,8 +239,8 @@ GET /myindex/mytype/_search?q=attr2:42
 
 ### Search with Query DSL
 
-Query DSL - the flexible, powerful query language used by Elasticsearch.
-Expects all search parameters to be passed in the body json.
+Query DSL is the flexible, powerful query language used by Elasticsearch.
+It expects all search parameters to be passed in the JSON body.
 
 ```text
 GET /myindex/mytype/_search
@@ -284,7 +284,7 @@ GET /myindex/mytype/_search
 There are two DSLs:
 
 - query DSL (asks: how well does this document match?)
-- filter DSL (yes or no for document, uses only with exact values, do not calculate relevance)
+- filter DSL (yes or no for a document, used only with exact values, does not calculate relevance)
 
 Filter examples:
 
@@ -295,22 +295,22 @@ Filter examples:
 Query examples:
 
 - full text search, best matching results
-- documents containing specified tags - the more tags, the more relevant the document
+- documents containing the specified tags - the more tags, the more relevant the document
 
-Filters are more efficient in the most cases, they are easy to calculate and cache.
+Filters are more efficient in most cases; they are easy to calculate and cache.
 
 !!! note "The goal of filters"
     The goal of filters is to reduce the number of documents that have to be examined by the query.
 
-As a general rule, use query clauses for full-text search or for any condition that should effect the relevance score, and use filter clauses for everything else.
+As a general rule, use query clauses for full-text search or for any condition that should affect the relevance score, and use filter clauses for everything else.
 
 Available filters:
 
 - term filter (filter by exact values)
-- terms filter (allows to specify multiple filters to match)
+- terms filter (allows specifying multiple filters to match)
 - range filter (find numbers or dates that fall into a specified range)
 - exists and missing filters (has one or more values or doesn't have any values)
-- bool filter (uses to combine multiple filter clauses)
+- bool filter (used to combine multiple filter clauses)
 
 Available queries:
 
@@ -419,7 +419,7 @@ Search type inside all indexes:
 GET /_all/mytype/_search
 ```
 
-equal to:
+Equal to:
 ```text
 GET /_search
 {
@@ -518,7 +518,7 @@ For language detection see [chromium-compact-language-detector](https://github.c
 }
 ```
 
-Same as:
+The same as:
 ```json
 {
   "query": {
@@ -647,7 +647,7 @@ Filtering multiple values:
 
 Practically, there is no simple formula for deciding on the "correct" boost value for a particular query clause. It's a matter of try-it-and-see.
 
-It id possible to [boost an index](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-index-boost.html). The boosting logic can be much more intelligent, refer the documentation for details.
+It is possible to [boost an index](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-index-boost.html). The boosting logic can be much more intelligent, refer to the documentation for details.
 
 ### Sorting / ordering
 
@@ -691,9 +691,9 @@ Multilevel sorting:
 
 ### Pagination
 
-Use ```size``` and ```from``` keywords.
-The ```size``` indicates the number of results that should be returned, default to 10.
-The ```from``` indicates the number of initial results that should be skipped, default to 0.
+Use the ```size``` and ```from``` keywords.
+The ```size``` indicates the number of results that should be returned, defaults to 10.
+The ```from``` indicates the number of initial results that should be skipped, defaults to 0.
 
 [Deep pagination](https://www.elastic.co/guide/en/elasticsearch/guide/current/pagination.html) is inefficient in Elasticsearch. Keep (from + size) under 1000.
 
@@ -723,11 +723,11 @@ Elasticsearch supports [nested aggregations](https://www.elastic.co/guide/en/ela
 
 ### Highlight
 
-Highlights fragments from the original text. See [Highlighting](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-highlighting.html) documentation for details.
+Highlights fragments from the original text. See the [Highlighting](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-highlighting.html) documentation for details.
 
 ### Aggregations
 
-[Aggregations](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations.html) allows to generate sophisticated analytics over your data.
+[Aggregations](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations.html) allow generating sophisticated analytics over your data.
 
 ### Geolocation
 
@@ -737,7 +737,7 @@ There are four geo-point filters available:
 
 - ```geo_bounding_box```: find geo-points that fall within the specified rectangle
 - ```geo_distance```: find geo-points within the specified distance of a central point
-- ```geo_distance_range```: find geo-points within specified minimum and maximum distance from a central point
+- ```geo_distance_range```: find geo-points within the specified minimum and maximum distance from a central point
 - ```geo_polygon```: find geo-points that fall within the specified polygon (very expensive)
 
 There are a lot of geolocation search optimizations including [geohashes](https://www.elastic.co/guide/en/elasticsearch/guide/current/geohashes.html) and [geoshapes](https://www.elastic.co/guide/en/elasticsearch/reference/1.4/mapping-geo-shape-type.html).
@@ -763,7 +763,7 @@ If relations are required, consider these techniques:
 
 ### Index per time period (for time based data)
 
-It may be one day or month for example.
+It may be one day or month, for example.
 
 ### Index templates
 
@@ -796,11 +796,11 @@ PUT /myindex
 }
 ```
 
-A search time solution also available.
+A search time solution is also available.
 
 ### Use scroll with deep pagination
 
-The scroll API can be used to retrieve large numbers of results (or even all results) from a single search request. See [Scroll documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-scroll.html).
+The scroll API can be used to retrieve large numbers of results (or even all results) from a single search request. See the [Scroll documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-scroll.html).
 
 ### Field-level index-time boost
 
@@ -849,9 +849,9 @@ Is a running instance of Elasticsearch.
 
 ### A shard
 
-A nodes container, holds a slice of all the data in the index.
+A container that holds a slice of all the data in the index.
 
-Algorithm uses to route documents to shards:
+The algorithm used to route documents to shards:
 ```python
 shard = hash(routing) % number_of_primary_shards
 ```
@@ -872,10 +872,10 @@ Analysis consists of:
 
 Built-in analyzers:
 
-- Standard analyzer (splits the text on word boundaries, removes most punctuation, and lowercase all items)
-- Simple analyzer (splits the text on anything that isn't a letter, and lowercase the items)
+- Standard analyzer (splits the text on word boundaries, removes most punctuation, and lowercases all items)
+- Simple analyzer (splits the text on anything that isn't a letter, and lowercases the items)
 - Whitespace analyzer (splits the text on whitespace, doesn't lowercase)
-- [Language analyzers](https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-lang-analyzer.html) (language specific analyzers)
+- [Language analyzers](https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-lang-analyzer.html) (language-specific analyzers)
 
 ```text
 GET /_analyze?analyzer=standard
@@ -903,7 +903,7 @@ GET /_analyze?analyzer=standard
 }
 ```
 
-Analyzer is a wrapper that combines three functions into a single package:
+An analyzer is a wrapper that combines three functions into a single package:
 
 - character filters (removes html tags, etc.)
 - tokenizers (breaks up a string into individual terms)
@@ -934,7 +934,7 @@ PUT /myindex
 
 ### Document id
 
-The ```id``` is a string that, when combined with the ```_index``` and ```_type```, uniquely identified a document in Elasticsearch.
+The ```id``` is a string that, when combined with the ```_index``` and ```_type```, uniquely identifies a document in Elasticsearch.
 
 ### Document type
 
@@ -958,7 +958,7 @@ Full-text search is a battle between precision - returning as few irrelevant doc
 
 ### How far apart
 
-How many times do you need to move a term in order to make the query and document match.
+How many times do you need to move a term in order to make the query and document match?
 
 ### Indexing
 
@@ -1014,8 +1014,8 @@ Relevance score - how well the document matches the query.
 ELK stack (for logging):
 
 - Elasticsearch
-- Logstash (collects, parses, and enriches logs before indexing them into Easticsearch)
-- Kibana (is a graphic frontend that makes it easy query and visualize what is happening across your network in near real-time)
+- Logstash (collects, parses, and enriches logs before indexing them into Elasticsearch)
+- Kibana (is a graphic frontend that makes it easy to query and visualize what is happening across your network in near real-time)
 
 Clients:
 [Elasticsearch Python client](https://elasticsearch-py.readthedocs.io/en/master/)

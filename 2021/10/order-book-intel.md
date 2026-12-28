@@ -7,11 +7,11 @@ place: Phuket, Thailand
 
 # Order book intelligence
 
-A small projects to monitor futures order book on Binance:
+A small project to monitor the futures order book on Binance:
 
-- list futures currently trading
+- lists futures currently trading
 - combines both spot and futures order books
-- order by weight calculated on order book condition
+- orders by weight calculated from the order book's condition
 - price alerts
 - persistent charting
 

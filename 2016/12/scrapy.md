@@ -24,7 +24,7 @@ Methods:
 
 ### Parse
 
-`response.urljoin` - same `urlparse.urljoin` but with `response.url` as the first argument:
+`response.urljoin` - same as `urlparse.urljoin` but with `response.url` as the first argument:
 ```python
 def parse(self.response):
     next_page = response.urljoin('/page/2/')
@@ -48,7 +48,7 @@ Also see [`from_response` method](https://doc.scrapy.org/en/latest/topics/reques
 
 ### Selectors
 
-Selectors are a higher level interface on top of lxml. It handles broken HTML and confusing encoding.
+Selectors are a higher level interface on top of lxml. They handle broken HTML and confusing encoding.
 
 ```bash
 >>> response.css('title::text').re(r'Quotes.*')
@@ -83,9 +83,9 @@ u'good'
 ```
 
 Conditions separated by `/` are known as steps.
-Condition inside `[]` is known as predicate.
-`//` allows to get all elements of a particular type, not only those belong to the current node.
-`@` allows to select attributes.
+A condition inside `[]` is known as a predicate.
+`//` allows getting all elements of a particular type, not only those belonging to the current node.
+`@` allows selecting attributes.
 
 More examples:
 ```
@@ -120,11 +120,11 @@ Parsing, sanitizing, and more: [w3lib - a Python library of web-related function
 
 ### Asynchronous IO
 
-We can't write asynchronous code in spiders. As parse methods can return on dicts, Request objects and None, not deferred. What if we need some extra io:
+We can't write asynchronous code in spiders, as parse methods can return only dicts, Request objects and None, not deferred. What if we need some extra io:
 
 - do it outside the spider (item pipeline)
-- if there are only a few requests, or connection is fast enough (e.g. redis on localhost) - use blocking client
-- do requests same way we request sites when scraping
+- if there are only a few requests, or the connection is fast enough (e.g. redis on localhost) - use a blocking client
+- make requests the same way we request sites when scraping
 
 S3 example:
 ```
@@ -209,15 +209,15 @@ class MySpider(Spider):
 
 [Items](https://doc.scrapy.org/en/1.2/topics/items.html) provide the container of scraped data, while [Item Loaders](https://doc.scrapy.org/en/1.2/topics/loaders.html) provide the mechanism for populating that container.
 
-### Items and ItemLoaders are sucks
+### Items and ItemLoaders suck
 
 IMHO.
 
 1. Fields don't have any validation (even `is_required`)
 2. Set/get values using getvalue: `item['myvalue'] = 0`
-`item.myvalue = 0` is shorter. And I can't use my editor autocomplete (works with attributes)
-3. ItemLoader's `in/out` methods are duplicate of `Field.input/output_processors`, and one needs to keep them in sync with Item fields
-4. I can pass a dict as a first argument to ItemLoader, and it will accept it same as an Item
+`item.myvalue = 0` is shorter. And I can't use my editor's autocomplete (works with attributes)
+3. ItemLoader's `in/out` methods are duplicates of `Field.input/output_processors`, and one needs to keep them in sync with Item fields
+4. I can pass a dict as a first argument to ItemLoader, and it will accept it the same as an Item
 5. Passing an item from one parser to another through request.meta looks like:
 ```python
 item = loader.load_item()
@@ -229,7 +229,7 @@ loader.add_value('myfield', 1)
 yield loader.load_item()
 ```
 `load_item` (and input/output processors) was called twice.
-6. I can't copy `response.xpath()` or `response.xpath().re_first()` from scrapy console (where I do debug) 1:1 into my code (must rewrite into `add_xpath(fieldname, xpath, re)`). Copying xpath and re doesn't make me sure that it will work the same way as there are input/output processors
+6. I can't copy `response.xpath()` or `response.xpath().re_first()` from the scrapy console (where I do debug) 1:1 into my code (must rewrite into `add_xpath(fieldname, xpath, re)`). Copying xpath and re doesn't guarantee that it will work the same way as there are input/output processors
 7. `add_value(None, {})` looks weird
 
 Solution: use [[2014/11/software-design-patterns#builder|builders]] instead. And schema validation.
@@ -276,15 +276,15 @@ class Builder(object):
 
 ## Item pipelines
 
-Use if the problem is domain specific and the pipeline can be reused across projects.
+Use if the problem is domain-specific and the pipeline can be reused across projects.
 
 ### Files pipeline
 
-Don't like s3 storage implementation: blocking botocore + threads. But it may be a good way to do it, efficient enough, reliable and stable.
+I don't like the s3 storage implementation: blocking botocore + threads. But it may be a good way to do it, efficient enough, reliable and stable.
 
 ## Spider middlewares
 
-Use if the problem is domain specific and the middleware can be reused across projects. Use to modify or drop items.
+Use if the problem is domain-specific and the middleware can be reused across projects. Use to modify or drop items.
 
 Useful middlewares:
 
@@ -339,7 +339,7 @@ Project commands:
 Running a spider:
 `scrapy crawl <spidername> -s CLOSESPIDER_ITEMCOUNT=10`
 
-Using proxy:
+Using a proxy:
 ```bash
 export http_proxy=<ip/host>:<port>
 scrapy crawl <spidername>
@@ -360,7 +360,7 @@ scrapy shell -s SOME_SETTING=VALUE
 [Twisted Introduction](http://krondo.com/an-introduction-to-asynchronous-programming-and-twisted/)
 [Introduction to Deferreds](https://twistedmatrix.com/documents/current/core/howto/defer-intro.html)
 
-`@defer.inlineCallback` accepts a function as an argument, that function can yield a deffered or call returnValue, essentially anywhere where you would normally block, you simply yield.
+`@defer.inlineCallback` accepts a function as an argument; that function can yield a deferred or call returnValue. Essentially anywhere where you would normally block, you simply yield.
 
 Deferred:
 ```
@@ -376,8 +376,8 @@ The reactor is the event loop mechanism for Twisted. It takes care of executing 
 
 ### treq
 
-[treq](https://github.com/twisted/treq) - an asynchronous equivalent for requests package.
-Simpler than scrapy's `Request/crowler.engine.download()`.
+[treq](https://github.com/twisted/treq) - an asynchronous equivalent for the requests package.
+Simpler than scrapy's `Request/crawler.engine.download()`.
 
 ```python
 from treq import post
@@ -438,9 +438,9 @@ class MongoDBPipeline(object):
 
 Use [twisted_connection adapter](http://pika.readthedocs.io/en/0.10.0/examples/twisted_example.html).
 
-!!! caution "A few problems with pika twisted adapter"
-    First: if you call `basic_publish` too often, some messages can be not delivered to the broker. There is no errors or warnings both on `basic_publish` and `connection.close()`. Waiting for delivery confirmation solved the problem.
-    Another one: there is no reconnection after connection was lost. And it loses connection after a few minutes of inactivity: [pika issue #820](https://github.com/pika/pika/issues/820).
+!!! caution "A few problems with the pika twisted adapter"
+    First: if you call `basic_publish` too often, some messages may not be delivered to the broker. There are no errors or warnings from either `basic_publish` or `connection.close()`. Waiting for the delivery confirmation solved the problem.
+    Another one: there is no reconnection after the connection is lost. And it loses the connection after a few minutes of inactivity: [pika issue #820](https://github.com/pika/pika/issues/820).
 
 ### Using threads
 
@@ -452,7 +452,7 @@ Run executables with `reactor.spawnProcess()`.
 
 ## Performance
 
-Use telnet console:
+Use the telnet console:
 
 ```bash
 telnet localhost 6023
@@ -461,22 +461,22 @@ est()  # get execution engine status
 
 See [Learning Scrapy by Dimitrius Kouzis-Loukas](https://www.amazon.com/Learning-Scrapy-Dimitris-Kouzis-Loukas-ebook/dp/B0166Y6Z70/), "Performance" chapter.
 
-Pipeline: scheduller -> throttler -> downloader -> spider -> item pipelines.
+Pipeline: scheduler -> throttler -> downloader -> spider -> item pipelines.
 
 ### Downloader
 
-Default downloader timeout is 3 minutes. So if some site has a lot of broken links, it may take hours instead of minutes for a spider to finish.
+The default downloader timeout is 3 minutes. So if some site has a lot of broken links, it may take hours instead of minutes for a spider to finish.
 
 ### Item pipeline
 
-Blocking code slows done items processing, and it may become a bottleneck. Example: blocking db connection + slow connection.
+Blocking code slows down item processing, and it may become a bottleneck. Example: blocking db connection + slow connection.
 
-See [How does scrapy react to a blocked Ppipeline?](http://www.leehodgkinson.com/blog/scrapy-pipelines/)
+See [How does scrapy react to a blocked Pipeline?](http://www.leehodgkinson.com/blog/scrapy-pipelines/)
 
-### How fast a single spider
+### How fast is a single spider
 
 It depends.
-I saw 20rps, but with `aiohttp` able to reach 100rps.
+I saw 20rps, but with `aiohttp` I was able to reach 100rps.
 
 ## Debug
 
@@ -488,7 +488,7 @@ from scrapy.shell import inspect_response
 inspect_response(response, self)
 ```
 
-It is possible to debug xpaths in Google Chrome browser console:
+It is possible to debug xpaths in the Google Chrome browser console:
 ```js
 $x('//h1/a/text()')
 ```
@@ -514,7 +514,7 @@ scrapy shell 'http://quotes.toscrape.com/page/1/'
 [s]   view(response)    View response in a browser
 ```
 
-`view` and `fetch` functions are very useful.
+The `view` and `fetch` functions are very useful.
 
 ### Logging
 
@@ -545,9 +545,9 @@ Logging levels:
 - `CRITICAL`
 - `SILENT` (no logging)
 
-Use `LOG_LEVEL` setting to specify desired logging level.
+Use the `LOG_LEVEL` setting to specify the desired logging level.
 
-Logs output tuning:
+Log output tuning:
 
 - `LOG_ENCODING`
 - `LOG_DATEFORMAT`
@@ -555,7 +555,7 @@ Logs output tuning:
 - `DUPEFILTER_DEBUG`
 - `COOKIES_DEBUG`
 
-Logs management:
+Log management:
 
 - Splunk
 - Logstash
@@ -596,32 +596,32 @@ scrapyd-deploy server1
 
 #### Priority
 
-Default task priority is 0.
-To set another priority use `priority` setting:
+The default task priority is 0.
+To set another priority, use the `priority` setting:
 ```
 curl http://localhost:6800/schedule.json -d project=myproject -d spider=myspider -d priority=1
 ```
 
 ### Scrapycloud
 
-Use [shub](http://shub.readthedocs.io/en/stable/deploying.html) utility.
+Use the [shub](http://shub.readthedocs.io/en/stable/deploying.html) utility.
 
 #### Performance
 
-Autothrottle addon is enabled by default on scrapycloud.
-It may cause a few times slower scraping rate, sometimes 5 times or more.
-use `AUTOTHROTTLE_ENABLED = false` setting to disable it.
+The Autothrottle addon is enabled by default on scrapycloud.
+It may cause the scraping rate to be a few times slower, sometimes 5 times or more.
+Use the `AUTOTHROTTLE_ENABLED = false` setting to disable it.
 
-Each spider execution requires extra ~30 seconds to start on scrapycloud. So 1 spider does 100 requests is much better than 100 spiders each sends only 1 requests.
+Each spider execution requires an extra ~30 seconds to start on scrapycloud. So 1 spider that makes 100 requests is much better than 100 spiders that each send only 1 request.
 
-In case if you use blocking db client, you'll, probably, see effect of it. Blocking db clients performs fine if connection is fast: db located on the same server or network.
-Example, a few db requests on local network vs the Internet: 57ms vs 1.19s.
+In case you use a blocking db client, you'll probably see the effect of it. Blocking db clients perform fine if the connection is fast: the db is located on the same server or network.
+For example, a few db requests on a local network vs the Internet: 57ms vs 1.19s.
 
 #### Custom images
 
 Use cases: add custom binaries, choose another framework for scraping (like use aiohttp).
 
-See [custom images contract](https://github.com/scrapinghub/shub/blob/master/docs/custom-images-contract.rst).
+See the [custom images contract](https://github.com/scrapinghub/shub/blob/master/docs/custom-images-contract.rst).
 
 ##### `Dockerfile`
 
@@ -729,7 +729,7 @@ shub image deploy <scrapycloud project name> --username=<docker hub username> --
 
 ##### Troubleshooting
 
-Run `build` with `--debug` key:
+Run `build` with the `--debug` flag:
 ```
 shub image build --debug
 ```
@@ -739,7 +739,7 @@ shub image build --debug
 docker run -it <container id> bash
 ```
 
-On OSX I have an error when I run `shub image build` for first time:
+On OSX, I get an error when I run `shub image build` for the first time:
 `Detected error connecting to Docker daemon's host.`
 
 Try this to solve it:
@@ -750,7 +750,7 @@ eval $(docker-machine env default)
 
 ## Best practices
 
-### Avoid denial-of-service attack
+### Avoid denial-of-service attacks
 
 Use throttling, watch response time.
 
@@ -766,7 +766,7 @@ Use `HttpProxyMiddleware` (enabled by default) and `http_proxy` (`https_proxy`) 
 
 ### Saving to a database
 
-Batch insert usually is more efficient way.
+Batch insert is usually a more efficient way.
 
 ### Spider name
 
@@ -774,18 +774,18 @@ If the spider scrapes a single domain, a common practice is to name the spider a
 
 ### User-Agent
 
-Set `User-Agent` header to something that identifies you.
+Set the `User-Agent` header to something that identifies you.
 
-### Crawling in large scale
+### Crawling at large scale
 
 Easy to grow horizontally, just add more spiders, more machines.
-But, in order to be able to crawl faster, we may need to scale vertically (more CPU, more bandwidth) or build a cluster with each spider effort coordinated (distribute requests to the same domain across many machines).
+But, in order to be able to crawl faster, we may need to scale vertically (more CPU, more bandwidth) or build a cluster with each spider's effort coordinated (distribute requests to the same domain across many machines).
 
-See [scrapy cluste](rhttp://scrapy-cluster.readthedocs.io/).
+See [scrapy cluster](http://scrapy-cluster.readthedocs.io/).
 
-### Scraping js generated content
+### Scraping js-generated content
 
-Use lightweight browsers without GUI.
+Use lightweight browsers without a GUI.
 
 See [Splash](http://www.scrapingauthority.com/scrapy-javascript).
 
@@ -811,9 +811,9 @@ UR2IM:
 
 ## Thoughts on scraping
 
-Headers may contain Last Modified or even ETag, so this must be enough to understand if a file was changed since last time, no need to download the file, only get headers.
+Headers may contain Last Modified or even ETag, so this should be enough to understand if a file was changed since the last time; there is no need to download the file, only to get the headers.
 
-If you persist raw responses or extracted data on s3, you may not need a database to store meta information, use s3 object meta only.
+If you persist raw responses or extracted data on s3, you may not need a database to store meta information; use s3 object meta only.
 
 ### Scraping data grouped in lists
 

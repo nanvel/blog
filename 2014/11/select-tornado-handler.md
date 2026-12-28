@@ -4,9 +4,9 @@ created: 2014-11-22T11:21
 place: Kyiv, Ukraine
 ---
 
-# Ways to select tornado handler depends on request content
+# Ways to select a tornado handler depending on the request content
 
-Looks like I can't easily select handler depends on request content in new tornado version.
+Looks like I can't easily select a handler depending on the request content in the new tornado version.
 
 ```TypeError: issubclass() arg 1 must be a class -> AttributeError: '_RequestDispatcher' object has no attribute 'stream_request_body'```
 

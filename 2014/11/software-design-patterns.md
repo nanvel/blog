@@ -22,7 +22,7 @@ Design patterns are solutions to recurring problems; guidelines on how to tackle
 
     Do not try to force them; bad things are supposed to happen, if done so. Keep in mind that design patterns are solutions to problems, not solutions finding problems; so don't overthink.
 
-    If used in a correct place in a correct manner, they can prove to be a savior; or else they can result in a horrible mess of a code.
+    If used in a correct place in a correct manner, they can prove to be a savior; or else they can result in a horrible mess of code.
 
 Do we need them all? Maybe there are a few principles we may use instead?
 
@@ -42,14 +42,14 @@ There are 3 groups of design patterns:
 
 ## How to create it
 
-Creational patterns are focused towards how to instantiate an object or group of related objects.
+Creational patterns are focused on how to instantiate an object or group of related objects.
 
 ### [Simple factory](https://github.com/kamranahmedse/design-patterns-for-humans#-simple-factory)
 
-Simple factory simply generates an instance for client without exposing any instantiation logic to the client.
+Simple factory simply generates an instance for the client without exposing any instantiation logic to the client.
 
 !!! tip "Real world example"
-    Consider, you are building a house and you need doors. It would be a mess if every time you need a door, you put on your carpenter clothes and start making a door in your house. Instead you get it made from a factory.
+    Consider that you are building a house and you need doors. It would be a mess if every time you need a door, you put on your carpenter clothes and start making a door in your house. Instead you get it made from a factory.
 
 Use when creating an object is not just a few assignments and involves some logic, it makes sense to put it in a dedicated factory instead of repeating the same code everywhere.
 
@@ -57,7 +57,7 @@ Use when creating an object is not just a few assignments and involves some logi
 
 Provides a way to delegate the instantiation logic to child classes.
 
-The essence of this pattern is to "Define an interface for creating an object, but let the classes that implement the interface decide which class to instantiate. The Factory method lets a class defer instantiation to subclasses [[Design Patterns: Elements of Reusable Object-Oriented Software from the Gang Of Four](http://en.wikipedia.org/wiki/Design_Patterns)].
+The essence of this pattern is to "Define an interface for creating an object, but let the classes that implement the interface decide which class to instantiate." The Factory method lets a class defer instantiation to subclasses [[Design Patterns: Elements of Reusable Object-Oriented Software from the Gang Of Four](http://en.wikipedia.org/wiki/Design_Patterns)].
 
 Example:
 ```python
@@ -113,7 +113,7 @@ if __name__ == '__main__':
 !!! tip "Real world example"
     Consider the case of a hiring manager. It is impossible for one person to interview for each of the positions. Based on the job opening, she has to decide and delegate the interview steps to different people.
 
-Useful when there is some generic processing in a class but the required sub-class is dynamically decided at runtime. Or putting it in other words, when the client doesn't know what exact sub-class it might need.
+Useful when there is some generic processing in a class but the required subclass is dynamically decided at runtime. Or putting it in other words, when the client doesn't know what exact subclass it might need.
 
 Links:
 
@@ -123,11 +123,11 @@ Links:
 
 A factory of factories; a factory that groups the individual but related/dependent factories together without specifying their concrete classes.
 
-Abstract Factory has more then one factory methods.
+An Abstract Factory has more than one factory method.
 Each of the methods creates a different kind of object.
-We can select methods behavior by selecting particular factory.
+We can select the methods' behavior by selecting a particular factory.
 
-Abstract Factory is used when you need to create a family of objects that do some work together.
+An Abstract Factory is used when you need to create a family of objects that do some work together.
 
 ```python
 class Obstacle:
@@ -217,13 +217,13 @@ if __name__ == '__main__':
 ```
 
 !!! tip "Real world example"
-    Based on your needs you might get a wooden door from a wooden door shop, iron door from an iron shop or a PVC door from the relevant shop. Plus you might need a guy with different kind of specialities to fit the door, for example a carpenter for wooden door, welder for iron door etc. As you can see there is a dependency between the doors now, wooden door needs carpenter, iron door needs a welder etc.
+    Based on your needs you might get a wooden door from a wooden door shop, an iron door from an iron shop or a PVC door from the relevant shop. Plus you might need a guy with a different kind of specialty to fit the door, for example a carpenter for a wooden door, a welder for an iron door, etc. As you can see, there is a dependency between the doors now: a wooden door needs a carpenter, an iron door needs a welder, etc.
 
 Use when there are interrelated dependencies with not-that-simple creation logic involved.
 
 ### [Builder](http://en.wikipedia.org/wiki/Builder_pattern)
 
-Allows you to create different flavors of an object while avoiding constructor pollution. Useful when there could be several flavors of an object. Or when there are a lot of steps involved in creation of an object.
+Allows you to create different flavors of an object while avoiding constructor pollution. Useful when there could be several flavors of an object. Or when there are a lot of steps involved in the creation of an object.
 
 Instead of using numerous constructors use only one + methods to modify it.
 
@@ -293,9 +293,9 @@ if __name__ == '__main__':
 ```
 
 !!! tip "Real world example"
-    Imagine you are at Hardee's and you order a specific deal, lets say, "Big Hardee" and they hand it over to you without any questions; this is the example of simple factory. But there are cases when the creation logic might involve more steps. For example you want a customized Subway deal, you have several options in how your burger is made e.g what bread do you want? what types of sauces would you like? What cheese would you want? etc. In such cases builder pattern comes to the rescue.
+    Imagine you are at Hardee's and you order a specific deal, let's say, "Big Hardee" and they hand it over to you without any questions; this is the example of a simple factory. But there are cases when the creation logic might involve more steps. For example, if you want a customized Subway deal, you have several options in how your burger is made e.g. what bread do you want? what types of sauces would you like? What cheese would you want? etc. In such cases the builder pattern comes to the rescue.
 
-Use when there could be several flavors of an object and to avoid the constructor telescoping. The key difference from the factory pattern is that; factory pattern is to be used when the creation is a one step process while builder pattern is to be used when the creation is a multi step process.
+Use when there could be several flavors of an object and to avoid the constructor telescoping. The key difference from the factory pattern is that the factory pattern is to be used when the creation is a one-step process, while the builder pattern is to be used when the creation is a multi-step process.
 
 Links:
 
@@ -303,22 +303,22 @@ Links:
 
 ### Prototype
 
-Create object based on an existing object through cloning.
+Create an object based on an existing object through cloning.
 
 !!! tip "Real world example"
-    Remember dolly? The sheep that was cloned! Lets not get into the details but the key point here is that it is all about cloning.
+    Remember Dolly? The sheep that was cloned! Let's not get into the details, but the key point here is that it is all about cloning.
 
-Use when an object is required that is similar to existing object or when the creation would be expensive as compared to cloning.
+Use when an object is required that is similar to an existing object or when the creation would be expensive as compared to cloning.
 
 ### [Singleton](http://en.wikipedia.org/wiki/Singleton_pattern)
 
 Ensures that only one object of a particular class is ever created.
 
 !!! tip "Real world example"
-    There can only be one president of a country at a time. The same president has to be brought to action, whenever duty calls. President here is singleton.
+    There can only be one president of a country at a time. The same president has to be brought into action whenever duty calls. The president here is a singleton.
 
 !!! warning "Use with caution"
-    Singleton pattern is actually considered an anti-pattern and overuse of it should be avoided. It is not necessarily bad and could have some valid use-cases but should be used with caution because it introduces a global state in your application and change to it in one place could affect in the other areas and it could become pretty difficult to debug. The other bad thing about them is it makes your code tightly coupled plus it mocking the singleton could be difficult.
+    The singleton pattern is actually considered an anti-pattern and overuse of it should be avoided. It is not necessarily bad and could have some valid use-cases but should be used with caution because it introduces global state in your application, and a change to it in one place could affect other areas and it could become pretty difficult to debug. The other bad thing about singletons is that they make your code tightly coupled, plus mocking a singleton could be difficult.
 
 ```python
 class Singleton(object):
@@ -424,48 +424,48 @@ if __name__ == '__main__':
 
 ## Structure of it
 
-Structural patterns are mostly concerned with object composition or in other words how the entities can use each other. Or yet another explanation would be, they help in answering "How to build a software component?"
+Structural patterns are mostly concerned with object composition, or in other words, how the entities can use each other. Or yet another explanation would be that they help in answering "How to build a software component?"
 
 ### Adapter
 
-Adapter pattern lets you wrap an otherwise incompatible object in an adapter to make it compatible with another class.
+The adapter pattern lets you wrap an otherwise incompatible object in an adapter to make it compatible with another class.
 
 !!! tip "Real world example"
-    Consider that you have some pictures in your memory card and you need to transfer them to your computer. In order to transfer them you need some kind of adapter that is compatible with your computer ports so that you can attach memory card to your computer. In this case card reader is an adapter. Another example would be the famous power adapter; a three legged plug can't be connected to a two pronged outlet, it needs to use a power adapter that makes it compatible with the two pronged outlet. Yet another example would be a translator translating words spoken by one person to another.
+    Consider that you have some pictures on your memory card and you need to transfer them to your computer. In order to transfer them, you need some kind of adapter that is compatible with your computer ports so that you can attach the memory card to your computer. In this case, the card reader is an adapter. Another example would be the famous power adapter: a three-legged plug can't be connected to a two-pronged outlet, it needs to use a power adapter that makes it compatible with the two-pronged outlet. Yet another example would be a translator translating words spoken by one person to another.
 
 ### Bridge
 
-Bridge pattern is about preferring composition over inheritance. Implementation details are pushed from a hierarchy to another object with a separate hierarchy.
+The bridge pattern is about preferring composition over inheritance. Implementation details are pushed from a hierarchy to another object with a separate hierarchy.
 
 !!! tip "Real world example"
-    Consider you have a website with different pages and you are supposed to allow the user to change the theme. What would you do? Create multiple copies of each of the pages for each of the themes or would you just create separate theme and load them based on the user's preferences? Bridge pattern allows you to do the second i.e.
+    Consider you have a website with different pages and you are supposed to allow the user to change the theme. What would you do? Create multiple copies of each of the pages for each of the themes or would you just create separate themes and load them based on the user's preferences? The bridge pattern allows you to do the latter.
 
 ### Composite
 
-Composite pattern lets clients treat the individual objects in a uniform manner.
+The composite pattern lets clients treat the individual objects in a uniform manner.
 
 !!! tip "Real world example"
-    Every organization is composed of employees. Each of the employees has the same features i.e. has a salary, has some responsibilities, may or may not report to someone, may or may not have some subordinates etc.
+    Every organization is composed of employees. Each of the employees has the same features, i.e. has a salary, has some responsibilities, may or may not report to someone, may or may not have some subordinates etc.
 
 ### Decorator
 
-Decorator pattern lets you dynamically change the behavior of an object at run time by wrapping them in an object of a decorator class.
+The decorator pattern lets you dynamically change the behavior of an object at run time by wrapping it in an object of a decorator class.
 
 !!! tip "Real world example"
-    Imagine you run a car service shop offering multiple services. Now how do you calculate the bill to be charged? You pick one service and dynamically keep adding to it the prices for the provided services till you get the final cost. Here each type of service is a decorator.
+    Imagine you run a car service shop offering multiple services. Now how do you calculate the bill to be charged? You pick one service and dynamically keep adding to it the prices for the provided services until you get the final cost. Here each type of service is a decorator.
 
 ### Facade (façade)
 
 > If something is ugly, hide it inside an object.
 
-Facade pattern provides a simplified interface to a complex subsystem.
+The facade pattern provides a simplified interface to a complex subsystem.
 
-This design pattern aggregates classes that implement the functionality of the subsystem but does not hide them completely. Should not add any new functionality, just simplify the access to a system.
+This design pattern aggregates classes that implement the functionality of the subsystem but does not hide them completely. It should not add any new functionality, just simplify the access to a system.
 
 Goal: make a software library easier to use, understand and test.
 
 !!! tip "Real world example"
-    How do you turn on the computer? "Hit the power button" you say! That is what you believe because you are using a simple interface that computer provides on the outside, internally it has to do a lot of stuff to make it happen. This simple interface to the complex subsystem is a facade.
+    How do you turn on the computer? "Hit the power button," you say! That is what you believe because you are using a simple interface that the computer provides on the outside; internally it has to do a lot of stuff to make it happen. This simple interface to the complex subsystem is a facade.
 
 ```python
 class WheelBuilder():
@@ -516,18 +516,18 @@ if __name__ == '__main__':
 It is used to minimize memory usage or computational expenses by sharing as much as possible with similar objects.
 
 !!! tip "Real world example"
-    Did you ever have fresh tea from some stall? They often make more than one cup that you demanded and save the rest for any other customer so to save the resources e.g. gas etc. Flyweight pattern is all about that i.e. sharing.
+    Did you ever have fresh tea from some stall? They often make more than the one cup that you demanded and save the rest for other customers so as to save resources, e.g. gas, etc. The flyweight pattern is all about that, i.e. sharing.
 
 ### Proxy
 
 Using the proxy pattern, a class represents the functionality of another class.
 
-Relates to: State (or State provider), Surrogate. Proxy is used to control access to its implementation, while State allows you to change the implementation dynamically. Surrogate - uses for both (controlling access to implementation).
+Relates to: State (or State provider), Surrogate. Proxy is used to control access to its implementation, while State allows you to change the implementation dynamically. Surrogate is used for both (controlling access to implementation).
 
-A Proxy is a design pattern that helps to decouple the client code from the object that the client code uses. Proxy acts like a real object but delegates all calls to the real object.
+A Proxy is a design pattern that helps to decouple the client code from the object that the client code uses. A proxy acts like a real object but delegates all calls to the real object.
 
 !!! tip "Real world example"
-    Have you ever used an access card to go through a door? There are multiple options to open that door i.e. it can be opened either using access card or by pressing a button that bypasses the security. The door's main functionality is to open but there is a proxy added on top of it to add some functionality. Let me better explain it using the code example below.
+    Have you ever used an access card to go through a door? There are multiple options to open that door, i.e. it can be opened either using an access card or by pressing a button that bypasses the security. The door's main functionality is to open, but there is a proxy added on top of it to add some functionality. Let me better explain it using the code example below.
 
 ```python
 class SomeImplementation:
@@ -570,23 +570,23 @@ Use cases:
 
 ## How it behaves
 
-It is concerned with assignment of responsibilities between the objects. What makes them different from structural patterns is they don't just specify the structure but also outline the patterns for message passing/communication between them. Or in other words, they assist in answering "How to run a behavior in software component?"
+It is concerned with the assignment of responsibilities between the objects. What makes them different from structural patterns is that they don't just specify the structure but also outline the patterns for message passing/communication between them. Or in other words, they assist in answering "How to run a behavior in a software component?"
 
 ### Chain of Responsibility
 
-It helps building a chain of objects. Request enters from one end and keeps going from object to object till it finds the suitable handler.
+It helps build a chain of objects. A request enters from one end and keeps going from object to object until it finds a suitable handler.
 
 !!! tip "Real world example"
-    For example, you have three payment methods (`A`, `B` and `C`) setup in your account; each having a different amount in it. `A` has 100 USD, `B` has 300 USD and `C` having 1000 USD and the preference for payments is chosen as `A` then `B` then `C`. You try to purchase something that is worth 210 USD. Using Chain of Responsibility, first of all account `A` will be checked if it can make the purchase, if yes purchase will be made and the chain will be broken. If not, request will move forward to account `B` checking for amount if yes chain will be broken otherwise the request will keep forwarding till it finds the suitable handler. Here `A`, `B` and `C` are links of the chain and the whole phenomenon is Chain of Responsibility.
+    For example, you have three payment methods (`A`, `B` and `C`) set up in your account; each having a different amount in it. `A` has 100 USD, `B` has 300 USD and `C` has 1000 USD and the preference for payments is chosen as `A`, then `B`, then `C`. You try to purchase something that is worth 210 USD. Using Chain of Responsibility, first of all account `A` will be checked to see if it can make the purchase; if yes, the purchase will be made and the chain will be broken. If not, the request will move forward to account `B`, checking the amount; if yes, the chain will be broken, otherwise the request will keep being forwarded until it finds a suitable handler. Here `A`, `B` and `C` are links of the chain and the whole phenomenon is Chain of Responsibility.
 
 ### Command
 
 Choosing the operation at runtime.
 
-Allows you to encapsulate actions in objects. The key idea behind this pattern is to provide the means to decouple client from receiver.
+Allows you to encapsulate actions in objects. The key idea behind this pattern is to provide the means to decouple the client from the receiver.
 
 !!! tip "Real world example"
-    A generic example would be you ordering a food at restaurant. You (i.e. Client) ask the waiter (i.e. Invoker) to bring some food (i.e. Command) and waiter simply forwards the request to Chef (i.e. Receiver) who has the knowledge of what and how to cook. Another example would be you (i.e. Client) switching on (i.e. Command) the television (i.e. Receiver) using a remote control (Invoker).
+    A generic example would be you ordering food at a restaurant. You (i.e. Client) ask the waiter (i.e. Invoker) to bring some food (i.e. Command) and the waiter simply forwards the request to the Chef (i.e. Receiver) who has the knowledge of what and how to cook. Another example would be you (i.e. Client) switching on (i.e. Command) the television (i.e. Receiver) using a remote control (Invoker).
 
 ```python
 import abc
@@ -642,48 +642,48 @@ TODO
 
 ### Iterator
 
-It presents a way to access the elements of an object without exposing the underlying presentation.
+It presents a way to access the elements of an object without exposing the underlying representation.
 
 !!! tip "Real world example"
-    An old radio set will be a good example of iterator, where user could start at some channel and then use next or previous buttons to go through the respective channels. Or take an example of MP3 player or a TV set where you could press the next and previous buttons to go through the consecutive channels or in other words they all provide an interface to iterate through the respective channels, songs or radio stations.
+    An old radio set will be a good example of an iterator, where the user could start at some channel and then use next or previous buttons to go through the respective channels. Or take an example of an MP3 player or a TV set where you could press the next and previous buttons to go through the consecutive channels; in other words, they all provide an interface to iterate through the respective channels, songs or radio stations.
 
 ### Mediator
 
-Mediator pattern adds a third party object (called mediator) to control the interaction between two objects (called colleagues). It helps reduce the coupling between the classes communicating with each other. Because now they don't need to have the knowledge of each other's implementation.
+The mediator pattern adds a third-party object (called mediator) to control the interaction between two objects (called colleagues). It helps reduce the coupling between the classes communicating with each other, because now they don't need to have the knowledge of each other's implementation.
 
 !!! tip "Real world example"
-    A general example would be when you talk to someone on your mobile phone, there is a network provider sitting between you and them and your conversation goes through it instead of being directly sent. In this case network provider is mediator.
+    A general example would be when you talk to someone on your mobile phone, there is a network provider sitting between you and them, and your conversation goes through it instead of being directly sent. In this case, the network provider is the mediator.
 
 ### Memento
 
-Memento pattern is about capturing and storing the current state of an object in a manner that it can be restored later on in a smooth manner.
+The memento pattern is about capturing and storing the current state of an object in a manner that it can be restored later on in a smooth manner.
 
 !!! tip "Real world example"
-    Take the example of calculator (i.e. originator), where whenever you perform some calculation the last calculation is saved in memory (i.e. memento) so that you can get back to it and maybe get it restored using some action buttons (i.e. caretaker).
+    Take the example of a calculator (i.e. originator), where whenever you perform some calculation, the last calculation is saved in memory (i.e. memento) so that you can get back to it and maybe get it restored using some action buttons (i.e. caretaker).
 
 Usually useful when you need to provide some sort of undo functionality.
 
 ### State
 
-Or State provide. See Proxy.
+Or State provider. See Proxy.
 
 It lets you change the behavior of a class when the state changes.
 
 !!! tip "Real world example"
-    Imagine you are using some drawing application, you choose the paint brush to draw. Now the brush changes its behavior based on the selected color i.e. if you have chosen red color it will draw in red, if blue then it will be in blue etc.
+    Imagine you are using some drawing application and you choose the paint brush to draw. Now the brush changes its behavior based on the selected color, i.e. if you have chosen red, it will draw in red; if blue, then it will be in blue etc.
 
 ### Strategy
 
 Aka policy.
 
-Strategy pattern allows you to switch the algorithm or strategy based upon the situation.
+The strategy pattern allows you to switch the algorithm or strategy based upon the situation.
 
 !!! tip "Real world example"
-    Consider the example of sorting, we implemented bubble sort but the data started to grow and bubble sort started getting very slow. In order to tackle this we implemented Quick sort. But now although the quick sort algorithm was doing better for large datasets, it was very slow for smaller datasets. In order to handle this we implemented a strategy where for small datasets, bubble sort will be used and for larger, quick sort.
+    Consider the example of sorting: we implemented bubble sort, but the data started to grow and bubble sort started getting very slow. In order to tackle this, we implemented quick sort. But now, although the quick sort algorithm was doing better for large datasets, it was very slow for smaller datasets. In order to handle this, we implemented a strategy where bubble sort will be used for small datasets and quick sort for larger ones.
 
 ### Template method
 
-Template method defines the skeleton of how a certain algorithm could be performed, but defers the implementation of those steps to the children classes.
+The template method defines the skeleton of how a certain algorithm could be performed but defers the implementation of those steps to the children classes.
 
 Defines the basis of an algorithm and enables successors to redefine some steps of the algorithm without changing its structure.
 
@@ -692,12 +692,12 @@ There is a method that calls some other methods. Some of these methods remain th
 !!! tip "Real world example"
     Suppose we are getting some house built. The steps for building might look like
 
-    - Prepare the base of house
+    - Prepare the base of the house
     - Build the walls
-    - Add roof
+    - Add a roof
     - Add other floors
 
-    The order of these steps could never be changed i.e. you can't build the roof before building the walls etc but each of the steps could be modified for example walls can be made of wood or polyester or stone
+    The order of these steps could never be changed i.e. you can't build the roof before building the walls, etc., but each of the steps could be modified, for example, walls can be made of wood or polyester or stone.
 
 Benefits:
 
@@ -758,27 +758,27 @@ if __name__ == '__main__':
 
 ### Visitor
 
-Visitor pattern lets you add further operations to objects without having to modify them.
+The visitor pattern lets you add further operations to objects without having to modify them.
 
 !!! tip "Real world example"
-    Consider someone visiting Dubai. They just need a way (i.e. visa) to enter Dubai. After arrival, they can come and visit any place in Dubai on their own without having to ask for permission or to do some leg work in order to visit any place here; just let them know of a place and they can visit it. Visitor pattern lets you do just that, it helps you add places to visit so that they can visit as much as they can without having to do any legwork.
+    Consider someone visiting Dubai. They just need a way (i.e. visa) to enter Dubai. After arrival, they can come and visit any place in Dubai on their own without having to ask for permission or to do some leg work in order to visit any place here; just let them know of a place and they can visit it. The visitor pattern lets you do just that: it helps you add places to visit so that they can visit as much as they can without having to do any legwork.
 
 ### [Observer](http://en.wikipedia.org/wiki/Observer_pattern)
 
 Defines a dependency between objects so that whenever an object changes its state, all its dependents are notified.
 
-Pattern in which an object, called the subject, maintains a list of its dependents, called observers, and notifies them automatically of any state changes, usually by calling one of their methods.
+A pattern in which an object, called the subject, maintains a list of its dependents, called observers, and notifies them automatically of any state changes, usually by calling one of their methods.
 
 !!! tip "Real world example"
-    A good example would be the job seekers where they subscribe to some job posting site and they are notified whenever there is a matching job opportunity.
+    A good example would be job seekers: they subscribe to some job posting site and they are notified whenever there is a matching job opportunity.
 
-Tries to facilitate one-to-many relationship in software engineering. Reduces coupling between objects.
+Tries to facilitate a one-to-many relationship in software engineering. Reduces coupling between objects.
 
-There are a Subject (aka Observable) and Observers:
+There is a Subject (aka Observable) and Observers:
 
-- a subject knows only a list observers and an interface
+- a subject knows only a list of observers and an interface
 - a subject can broadcast a message to all observers subscribed to it
-- number of subscriptions is not limited and can be changed at runtime
+- the number of subscriptions is not limited and can be changed at runtime
 
 ```python
 import abc
@@ -844,7 +844,7 @@ Also known as:
 
 - Signals and slots (Qt)
 - Target-Action pattern (iOS, IBOutlets/IBActions)
-- Publishing-subscriber pattern
+- Publisher-subscriber pattern
 
 Links:
 

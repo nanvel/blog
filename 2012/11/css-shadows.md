@@ -17,7 +17,7 @@ Attributes:
 - h-shadow - position of the horizontal shadow. Negative values are allowed
 - v-shadow - position of the vertical shadow. Negative values are allowed
 - blur - blur distance (optional)
-- spread - positive values increase the size of the shadow, negative values decrease the size. Default is 0 (the shadow is same size as blur, optional)
+- spread - positive values increase the size of the shadow, negative values decrease the size. Default is 0 (the shadow is the same size as blur, optional)
 - color - color of the shadow (optional)
 - inset - changes the shadow from an outer shadow (outset) to an inner shadow (optional)
 

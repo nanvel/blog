@@ -9,11 +9,11 @@ place: Bangkok, Thailand
 
 A grid bot with improved efficiency and safety.
 
-The bot was trading DOGEUSDT 2023-08-15 to 2024-04-03: 231 days.
+The bot was trading DOGEUSDT from 2023-08-15 to 2024-04-03: 231 days.
 
-Traded volume: 7k$.
+Traded volume: $7k.
 
-Total PNL: ~231$ - 5$ commission.
+Total PNL: ~$231 - $5 commission.
 
 Realised and unrealised PNL:
 ![realised and unrealised pnl](realised_and_unrealised_pnl.png)

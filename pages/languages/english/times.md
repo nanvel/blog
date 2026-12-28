@@ -16,7 +16,7 @@ Did you go shopping?
 I have already done it.
 I have just done it.
 I haven't done it yet.
-Have You done it yet?
+Have you done it yet?
 
 ## Other
 

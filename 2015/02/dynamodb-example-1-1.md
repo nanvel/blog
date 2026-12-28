@@ -6,7 +6,7 @@ place: Phuket, Thailand
 
 # DynamoDB in examples, Example 1.1: DDBTable class
 
-I refactored previous example into:
+I refactored the previous example into:
 ```python
 class DDBUserWallet(DDBTable):
 
@@ -52,7 +52,7 @@ if __name__ == '__main__':
     # {'user_id': '975ddae9-312e-472b-8aec-f7a3825132eb', 'balance': 100}
 ```
 
-DDBTable and fields classes:
+DDBTable and field classes:
 ```python
 import botocore.session
 import logging
@@ -254,9 +254,9 @@ class DDBTable(object):
         return data
 ```
 
-If You use tornado, try [tornado-botocore](https://github.com/nanvel/tornado-botocore):
+If you use tornado, try [tornado-botocore](https://github.com/nanvel/tornado-botocore):
 ```python
 # pip install tornado-botocore
 from tornado_botocore import Botocore
 ```
-to do requests asynchronously.
+to make requests asynchronously.

@@ -9,9 +9,9 @@ place: Bangkok, Thailand
 
 Futures trading terminal with:
 
-- Simple trade creating from chart
+- Simple trade creation from the chart
 - TA scanners
-- Daily divergences digest
+- Daily divergence digest
 
 ![TA monitor results](1_monitors.png)
 

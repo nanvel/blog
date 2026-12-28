@@ -21,7 +21,7 @@ Eliminate your competitors’ colors. If one of your main competitors has a stro
 
 ### Ideas for keywords
 
-Single word keywords are extremely competitive, use phrases.
+Single word keywords are extremely competitive; use phrases.
 "how to ...", "what are the best ..."
 "buy ... online"
 See which keywords your competitors use.
@@ -33,11 +33,11 @@ Services:
 
 Roadmap:
 
-- see which keywords your competitors use, pick up what is relewant to you
+- see which keywords your competitors use, pick up what is relevant to you
 - brainstorm your own keywords
 - combine keywords (using mergewords tool)
-- see how many traffic may bring each of the combinations (using Google Keyword planner / get search volume data and trends)
-- search by all the remaining keywords manually, analyze results
+- see how much traffic each of the combinations may bring (using Google Keyword planner / get search volume data and trends)
+- search for all the remaining keywords manually, analyze results
 
 Places for keywords:
 
@@ -46,20 +46,20 @@ Places for keywords:
 - navigation titles (limit: ~155)
 - headings
 - content text
-- bolded and italic texts
+- bolded and italic text
 - internal links
 - img url / alt / title
 
 If you don't fill out your meta tags, Google will automatically use text from your site to create your search listing.
 
-Don't relay on Open Directory Project and Yahoo Directory:
+Don't rely on the Open Directory Project and Yahoo Directory:
 ```html
 <meta name="robots" content="noodp, noydir" />
 ```
 
 ### On-page SEO
 
-Check list:
+Checklist:
 
 - site content is visible
 - search engines pick up the keywords
@@ -67,14 +67,14 @@ Check list:
 - keywords
 - site load speed (use [Google Page Speed Insights](https://developers.google.com/speed/pagespeed/insights/))
 - sitemap.xml and robots.txt (submit them to the Google Webmaster Tools)
-- watch duplicate content
+- watch out for duplicate content
 - optimized for mobile? ([Google Webmasters / Mobile Friendly Websites](https://www.google.com/webmasters/tools/mobile-friendly/))
 - content quality, unique/fresh content
 - valid html (use [w3 validator](http://validator.w3.org/))
 - no aggressive advertising
 - 404 / 500 error pages, watch them
 - readability, use simple language (see [Readability score](https://readability-score.com/))
-- social networks share
+- social network sharing
 - use [schema.org](http://schema.org/), [ogp](http://ogp.me/) and [app links](http://applinks.org/documentation/) meta
 - sitemap is available and submitted to Google
 
@@ -93,7 +93,7 @@ Freelance writers:
 
 Media resources:
 
-- [logos, cowers on fiverr.com](https://www.fiverr.com)
+- [logos, covers on fiverr.com](https://www.fiverr.com)
 
 ### Link building
 
@@ -149,7 +149,7 @@ See [iOS дайджест #12: Публікація в App Store та марке
 
 Be a growth hacker!
 
-Crowdfunding sites (allows to test an idea, get traction). Shows how many people willing to pay for it.
+Crowdfunding sites (allow you to test an idea and get traction). They show how many people are willing to pay for it.
 
 Viral.
 
@@ -161,7 +161,7 @@ See [[2016/06/business-terms#traction-channels|traction channels]].
 
 ### A keyword
 
-A keyword is any phrase you would like your site to rank for in a search engine results.
+A keyword is any phrase you would like your site to rank for in search engine results.
 
 ### Anchor text
 
@@ -171,4 +171,4 @@ Anchor text is the text contained in a link.
 
 [SEO 2016](https://www.amazon.com/SEO-2016-optimization-marketing-strategies-ebook/dp/B00NH0XZR0) by Adam Clarke
 [Moz blog](https://moz.com/blog)
-[Links building in 2019](https://www.earningguys.com/seo/link-building-strategies/)
+[Link building in 2019](https://www.earningguys.com/seo/link-building-strategies/)

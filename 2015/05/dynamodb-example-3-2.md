@@ -6,13 +6,13 @@ place: Phuket, Thailand
 
 # DynamoDB in examples, Example 3.2: FilterExpression and pagination issue
 
-You may noticed that in the Example 3 we used pretty weird index field: 'order_status_created'.
-I had two reasons to use it instead of [filter expression](http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_Query.html#DDB-Query-request-FilterExpression):
+You may have noticed that in Example 3 we used a pretty weird index field: 'order_status_created'.
+I had two reasons to use it instead of a [filter expression](http://docs.aws.amazon.com/amazondynamodb/latest/APIReference/API_Query.html#DDB-Query-request-FilterExpression):
 
 - it is more efficient
 - pagination issue
 
-In this example I am going to show that pagination doesn't work properly if You use filter expression.
+In this example I am going to show that pagination doesn't work properly if you use a filter expression.
 
 ```python
 import datetime
@@ -171,4 +171,4 @@ if __name__ == '__main__':
     # 9
 ```
 
-As we can see, ```get_user_orders``` returns only 7 results while limit set to 10.
+As we can see, ```get_user_orders``` returns only 7 results while the limit is set to 10.

@@ -15,9 +15,9 @@ Published 2013-07-07 at ```http://amvhub.com```.
 
 **UPD 2013-07-14**
 
-Implemented sorting by score.
+Implemented a sorting by score.
 
-For now score calculates as:
+For now, the score is calculated as:
 ```python
 score = 100 * views / period * ((likes - 2 * dislikes) / period)
 score = score if score > 0 else 0
@@ -25,7 +25,7 @@ score = score if score > 0 else 0
 
 **UPD 2013-07-16**
 
-Implemented tags feature (thanks to [tags manager](http://welldonethings.com/tags/manager) plugin).
+Implemented a tags feature (thanks to [tags manager](http://welldonethings.com/tags/manager) plugin).
 
 ![amvhub tags](amvhub_tags1.png)
 
@@ -35,7 +35,7 @@ Edit:
 
 **UPD 2013-07-18**
 
-Implemented search feature. Used haystack and elasticsearch.
+Implemented a search feature. Used haystack and elasticsearch.
 Used caching (redis as cache backend).
 
 **UPD 2014-07-09**

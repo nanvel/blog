@@ -51,7 +51,7 @@ modified: 2017-07-29T12:51
 >
 > Gregory Berns
 ---
-> Leaders are fascinated by future. You are a leader if and only if, you are restless for change, impatient for progress and deeply dissatisfied with status quo. Because in your head, you can see a better future. The friction between 'what is' and 'what could be' burns you, stirs you up, propels you. This is leadership.
+> Leaders are fascinated by the future. You are a leader if, and only if, you are restless for change, impatient for progress and deeply dissatisfied with the status quo. Because in your head, you can see a better future. The friction between 'what is' and 'what could be' burns you, stirs you up, propels you. This is leadership.
 >
 > Marcus Buckingham
 ---
@@ -111,7 +111,7 @@ modified: 2017-07-29T12:51
 >
 > Hiroshi Ishii
 ---
-> The 7 habits of highly hngineered people:
+> The 7 habits of highly engineered people:
 > - they will be selfish in their generousness, and they will attempt to look generous in their selfishness
 > - blindness improves their vision
 > - they’ll not only bite the hand that feeds them, but they’ll bite their own hand
@@ -196,7 +196,7 @@ modified: 2017-07-29T12:51
 >
 > Rosabeth Moss Kanter
 ---
-> The slowest person unless he does not lose the sight of the goal, is faster than the one who wanders aimlessly.
+> The slowest person, so long as he does not lose sight of the goal, is faster than the one who wanders aimlessly.
 >
 > Gotthold Ephraim Lessing
 ---
@@ -208,7 +208,7 @@ modified: 2017-07-29T12:51
 >
 > Kurt Cobain
 ---
-> From a virtual existance, to a devoid reality.
+> From a virtual existence, to a devoid reality.
 >
 > BPS
 ---
@@ -285,7 +285,7 @@ modified: 2017-07-29T12:51
 >
 > Richard Branson
 ---
-> Remeber this: Impatience is the mother of invention.
+> Remember this: Impatience is the mother of invention.
 >
 > Yoko Kajihara
 > A Japanese Schoolgirl
@@ -322,7 +322,7 @@ modified: 2017-07-29T12:51
 > George Samuel Clason
 > The Richest Man in Babylon
 ---
-> Sometimes the most ordinary things could be made extraordinary, simply by doin them with the right people.
+> Sometimes the most ordinary things could be made extraordinary, simply by doing them with the right people.
 >
 > Elizabeth Green
 ---
@@ -352,7 +352,7 @@ modified: 2017-07-29T12:51
 >
 > Tom Lehrer
 ---
-> Do You pilot Eva just for the praise of others?
+> Do you pilot Eva just for the praise of others?
 > No, I don't need anybody's approval but my own!
 >
 > Asuka Langley
@@ -411,7 +411,7 @@ modified: 2017-07-29T12:51
 >
 > Benjamin Franklin
 ---
-> From there to here, from here to there, funny things are everywhere!”
+> From there to here, from here to there, funny things are everywhere!
 >
 > Dr. Seuss
 > One Fish, Two Fish, Red Fish, Blue Fish
@@ -503,7 +503,7 @@ modified: 2017-07-29T12:51
 >
 > Joseph Chilton Pearce
 ---
-> No Matter how it looks at first, it’s always a people problem.
+> No matter how it looks at first, it’s always a people problem.
 >
 > Gerry Weinberg
 > The Second Law of Consulting
@@ -526,12 +526,12 @@ Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future
 >
 > Bertrand Russell
 ---
-> But don't worry about it. You need to be a little bit crazy. Crazy is the price you pay for having an imagination. It's your superpower. Tapping into the dream. It's a good thing, not bad thing.
+> But don't worry about it. You need to be a little bit crazy. Crazy is the price you pay for having an imagination. It's your superpower. Tapping into the dream. It's a good thing, not a bad thing.
 >
 > Ruth Ozeki
 > Oliver, A Tale for the Time Being
 ---
-> A moment is a very small particle of time. Is is so small that one day is made of 6,400,099,980 moments.
+> A moment is a very small particle of time. It is so small that one day is made of 6,400,099,980 moments.
 >
 > Ruth Ozeki
 > Jiko Yasutani, A Tale for the Time Being
@@ -573,7 +573,7 @@ Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future
 >
 > Charles Kettering
 ---
-> The Internet is good for letting off steam, but it can also be used to create new fires. > The danger we face in the future is that it will be far easier to be against something than for it.
+> The Internet is good for letting off steam, but it can also be used to create new fires. The danger we face in the future is that it will be far easier to be against something than for it.
 >
 > Lee Hsien Loong
 ---
@@ -645,7 +645,7 @@ Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future
 ---
 > As we know, there are known knowns; there are things we know we know. We also know there are known unknowns; that is to say we know there are some things we do not know. But there are also unknown unknowns - the ones we don't know we don't know.
 >
-> Donald Runsfeld
+> Donald Rumsfeld
 ---
 > Intellect distinguishes between the possible and the impossible; reason distinguishes between the sensible and the senseless. Even the possible can be senseless.
 >
@@ -721,14 +721,14 @@ Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future
 ---
 > Trust is like the air we breathe. When it is present, nobody really notices. But when it's absent, everybody notices.
 >
-> Warren Buffet
+> Warren Buffett
 ---
 > And, when you want something, all the universe conspires in helping you to achieve it.
 >
 > Paulo Coelho
 > The Alchemist
 ---
-> I thought I was pretty cool until I realized that plants can eat the sun and poor out air.
+> I thought I was pretty cool until I realized that plants can eat the sun and poop out air.
 >
 > Jim Bugg
 ---
@@ -741,15 +741,15 @@ Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future
 > Matthew Ginnard
 ---
 > What comes and goes within that innocent pair of eyes?
-> This is Shirase Akira, a rogue free programmer; a man who possesses a briliant mind.
+> This is Shirase Akira, a rogue free programmer; a man who possesses a brilliant mind.
 > While he is known as a legendary hacker, few people know of his true identity.
 > What he wanted, what he gained, and what he had seen in the infinite outskirts of the Internet.
-> What he seen within the virtual and true images behind his code.
+> What he has seen within the virtual and true images behind his code.
 > People called him "Battle Programmer Shirase" ...
 >
 > Battle Programmer Shirase
 ---
-> Creators newer follow.
+> Creators never follow.
 >
 > Unknown
 ---
@@ -839,7 +839,7 @@ Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future
 >
 > Jonathan Kozol
 ---
-> Your mind is for having ideas, not holding them.”
+> Your mind is for having ideas, not holding them.
 >
 > David Allen
 ---
@@ -871,7 +871,7 @@ Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future
 >
 > Stephen Bayne
 ---
-> I must create a system or be enslaved by another mans; I will not reason and compare: my business is to create.
+> I must create a system or be enslaved by another man's; I will not reason and compare: my business is to create.
 >
 > William Blake
 ---
@@ -886,7 +886,7 @@ Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future
 > By controlling the thoughts that you think and the way you respond to the events of your life, you begin to control your destiny.
 >
 > Robin Sharma
-> The Monk Who Sold his Ferrari
+> The Monk Who Sold His Ferrari
 ---
 > Well-arranged time is the surest mark of a well-arranged mind.
 >
@@ -908,7 +908,7 @@ Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future
 >
 > Linus Torvalds
 ---
-> I'd rather be a looser than a sucker.
+> I'd rather be a loser than a sucker.
 >
 > Unknown
 ---
@@ -920,9 +920,9 @@ Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future
 >
 > Thomas Edison
 ---
-> If eveything is under control, you are going too slow.
+> If everything is under control, you are going too slow.
 >
-> Mario Adretti
+> Mario Andretti
 ---
 > Men have become the tools of their tools.
 >

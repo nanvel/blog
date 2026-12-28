@@ -11,7 +11,7 @@ place: Phuket, Thailand
 
 ## Prefix
 
-Try `Ctrl + b`, `Cntrl + a`, `Ctrl + q`.
+Try `Ctrl + b`, `Ctrl + a`, `Ctrl + q`.
 
 ## Session
 

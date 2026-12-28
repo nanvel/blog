@@ -28,7 +28,7 @@ The benefits of asking why (according to [GTD](https://www.amazon.com/Getting-Th
 
 An **A**fter **A**ction **R**eview is a structured review or de-brief process for analyzing what happened, why it happened, and how it can be done better.
 
-To apply this tool ask yourself:
+To apply this tool, ask yourself:
 
 - What was supposed to happen?
 - What did happen?
@@ -45,9 +45,9 @@ Adding manpower to a late software project makes it later.
 
 A form of inversion of control, dependency injection aims to separate the concerns of constructing objects and using them, leading to loosely coupled programs.
 
-### Dependency vs Composition vs Agregation
+### Dependency vs Composition vs Aggregation
 
-If the contained object cannot exist without the existence of container object, then it is called composition (engine and a car).
+If the contained object cannot exist without the existence of the container object, then it is called composition (engine and a car).
 
 Aggregation: the child object can exist outside the parent object (driver and a car).
 
@@ -59,7 +59,7 @@ A software engineering principle stating that "Every piece of knowledge must hav
 
 > Every piece of knowledge must have a single, unambiguous, authoritative representation within a system.
 >
-> The Pragmatic Probrammer by Andy Hunt and Dave Thomas
+> The Pragmatic Programmer by Andy Hunt and Dave Thomas
 
 ## EAFP
 
@@ -82,14 +82,14 @@ Quality of output is determined by the quality of input.
 
 ## Imperative vs Declarative style of programming
 
-Declarative style of programming tells a computer what to do without specifying how, while an imperative style style of programming describes how to do it.
+The declarative style of programming tells a computer what to do without specifying how, while an imperative style of programming describes how to do it.
 
 ## KISS
 
 Stands for "**K**eep **I**t **S**imple, **S**tupid."
-Simplest solution is often the best.
+The simplest solution is often the best.
 
-This calls for seeking the simplest possible solution, with the fewest moving parts. The phrase was coined by Kelly Johnson, a highly accomplished aerospace engineer who worked in the real Area 51 designing some of the most advanced aircraft of the 20th centure.
+This calls for seeking the simplest possible solution, with the fewest moving parts. The phrase was coined by Kelly Johnson, a highly accomplished aerospace engineer who worked in the real Area 51 designing some of the most advanced aircraft of the 20th century.
 
 ## Live and die by documentation
 
@@ -97,7 +97,7 @@ This calls for seeking the simplest possible solution, with the fewest moving pa
 >
 > Matthew Ginnard
 
-Software design, decisions, plans have to be documented.
+Software design, decisions, and plans have to be documented.
 
 ## Minimum viable product
 
@@ -131,7 +131,7 @@ In programming languages, encapsulation is used to refer to one of two related b
 
 ### Abstraction
 
-Abstraction is a technique for managing complexity of computer systems. It works by establishing a level of complexity on which a person interacts with the system, suppressing the more complex details below the current level.
+Abstraction is a technique for managing the complexity of computer systems. It works by establishing a level of complexity on which a person interacts with the system, suppressing the more complex details below the current level.
 
 ### Inheritance
 
@@ -148,9 +148,9 @@ For many events, roughly 80% of the effects come from 20% of the causes.
 80 percent of results will come from just 20 percent of the action.
 Vilfredo Federico Damaso Pareto one day noticed that 20 percent of the pea plants in his garden generated 80 percent of the healthy peapods. Then he discovered that 80 percent of the land in Italy was owned by just 20 percent of the population, 80 percent of production typically came from just 20 percent of the companies.
 
-## Pastel's law
+## Postel's law
 
-Or robustness principle.
+Or the robustness principle.
 
 Be conservative in what you do, be liberal in what you accept from others.
 
@@ -168,7 +168,7 @@ Simpler is better.
 
 ## Reinventing the wheel
 
-Do something again, from the beginning, especially in a needless or inefficient effort.
+Doing something again, from the beginning, especially in a needless or inefficient effort.
 
 ## Rubber duck debugging
 
@@ -204,9 +204,9 @@ Links:
 
 Software entities (classes, modules, functions, etc.) should be open for extension, but closed for modification.
 
-### Liskov substitution (LCP)
+### Liskov substitution (LSP)
 
-States that, in a computer program, if S is a subtype of T, then objects of type T may be replaced with objects of type S (i.e., objects of type S may substitute objects of type T) without altering any of the desirable properties of that program (correctness, task performed, etc.)
+States that, in a computer program, if S is a subtype of T, then objects of type T may be replaced with objects of type S (i.e., objects of type S may substitute objects of type T) without altering any of the desirable properties of that program (correctness, task performed, etc.).
 
 ### Interface segregation (ISP)
 
@@ -223,17 +223,17 @@ or SOS - [Eclectic Thoughts on Shiny Distractions](https://myshinyobjectsyndrome
 
 ## TDD
 
-**T**est-**d**riven **d**esign (also seen test-driven development).
+**T**est-**d**riven **d**esign (also seen as test-driven development).
 
 ## The next action
 
-A powerful principle from [GTD](https://en.wikipedia.org/wiki/Getting_Things_Done) technique: Next action must be defined.
+A powerful principle from the [GTD](https://en.wikipedia.org/wiki/Getting_Things_Done) technique: the next action must be defined.
 
 > The secret of getting ahead is getting started. The secret of getting started is breaking your complex overwhelming tasks into small, manageable tasks, and then starting on the first one.
 >
 > Mark Twain
 
-Next action - the next physical, visible activity that progress something toward completion. It is specific enough so that you know where it happens, and with what tools (if any). What "doing" looks like.
+Next action - the next physical, visible activity that progresses something toward completion. It is specific enough so that you know where it happens, and with what tools (if any). What "doing" looks like.
 
 ## [The twelve-factor app](http://12factor.net/)
 
@@ -271,7 +271,7 @@ Your common sense is your natural ability to make good judgments and to behave i
 
 A software development methodology intended to improve software quality and responsiveness to changing customer requirements.
 
-Consistes of:
+Consists of:
 
 - extensive code review
 - unit testing of all code

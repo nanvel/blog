@@ -25,7 +25,7 @@ The important stuff - what we think will be difficult to change without signific
 
 "... significant design decisions (where significant is measured by the cost of change)" (Grady Booch).
 
-Turns a big problem into smaller, more manageable.
+Turns a big problem into smaller, more manageable ones.
 Shows developers how to work together.
 Provides a vocabulary for talking about complex ideas.
 Enables agility: software is like water, able to take any shape, and architecture is a container that holds it.
@@ -38,13 +38,13 @@ The primary purpose of architecture is to support the life of the system. Good a
 
 ## Async frameworks
 
-Async frameworks use a single thread as much as possible. Uses modern operation system's IO multiplexing functions: `select()`, `poll()` and `epoll()`. If we are single-threaded, we don't suffer the costs of context switches and save resources that extra thread requires.
+Async frameworks use a single thread as much as possible. They use modern operating systems' IO multiplexing functions: `select()`, `poll()` and `epoll()`. If we are single-threaded, we don't suffer the costs of context switches and save resources that extra threads require.
 
-The largest benefit of single thread is code simplicity, writing thread-safe code is more difficult.
+The largest benefit of a single thread is code simplicity: writing thread-safe code is more difficult.
 
 ## Code smell
 
-Code smell - a symptom of bad OO design. Smells are certain structures in the code that indicate violation of fundamental design principles and negatively impact design quality.
+Code smell - a symptom of bad OO design. Smells are certain structures in the code that indicate violations of fundamental design principles and negatively impact design quality.
 
 ## Complex universal vs simple specific
 
@@ -67,7 +67,7 @@ Complicated systems are dense and obscure, but knowable with enough inspection.
 > Parallelism is about doing lots of things at once.
 > Not the same, but related.
 > One is about structure, one is about execution.
-> Concurrency provides a way to structure a solution to solve a problem that may (but not necessary) be parallelizable.
+> Concurrency provides a way to structure a solution to solve a problem that may (but not necessarily) be parallelizable.
 >
 > Rob Pike, Co-inventor of the Go language
 
@@ -106,7 +106,7 @@ A hacker - someone who strives to solve problems in elegant and ingenious ways.
 There are two schools of thought about teaching computer science. We might caricature the two views this way:
 
 - The conservative view: Computer programs have become too large and complex to encompass in a human mind. Therefore, the job of computer science education is to teach people how to discipline their work in such a way that 500 mediocre programmers can join together and produce a program that correctly meets its specification.
-- The radical view: Computer programs have become too large and complex to encompass in a human mind. Therefore, the job of computer science education is to teach people how to expand their minds so that  the programs can fit, by learning to think in a vocabulary of larger, more powerful, more flexible ideas than the obvious ones. Each unit of programming thought must have a big payoff in the capabilities of the program.
+- The radical view: Computer programs have become too large and complex to encompass in a human mind. Therefore, the job of computer science education is to teach people how to expand their minds so that the programs can fit, by learning to think in a vocabulary of larger, more powerful, more flexible ideas than the obvious ones. Each unit of programming thought must have a big payoff in the capabilities of the program.
 
 Brian Harvey and Matthew Wright, Preface by [Simply Scheme](https://people.eecs.berkeley.edu/~bh/ss-toc2.html)
 
@@ -124,7 +124,7 @@ A lazy implementation postpones producing values to the last possible moment. Th
 
 ## Technical debt
 
-> Technical debt is the gap between your software system's current design and the disign you need it to have so you can continue to deliver value.
+> Technical debt is the gap between your software system's current design and the design you need it to have so you can continue to deliver value.
 >
 > Design It! by Michael Keeling
 

@@ -4,7 +4,7 @@ created: 2014-03-22T00:00
 place: Starobilsk, Ukraine
 ---
 
-# Show thumbnails instead of youtube video player
+# Show thumbnails instead of the YouTube video player
 
 ![Video thumbnail vs video player](thumbnail_and_video.png)
 

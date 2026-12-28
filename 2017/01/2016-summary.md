@@ -19,7 +19,7 @@ place: Phuket, Thailand
 
 ![New York 2016](newyork2016.jpg)
 
-## Read some books
+## I read some books
 
 ~[36 books](http://localhost:5000/pages/books#2016).
 
@@ -35,12 +35,12 @@ Visited Starobil's'k.
 
 ## Sport studio until July
 
-Yoga with Troickaya Olga was awesome. And thanks to Vika I made a great progress in gym.
-Miss [Sport Studio](http://sportstudio.com.ua/).
+Yoga with Troickaya Olga was awesome. And thanks to Vika I made great progress in the gym.
+I miss [Sport Studio](http://sportstudio.com.ua/).
 
 ## Great time at Bkstg
 
-Amazing 2+ years journey.
+An amazing 2+ year journey.
 
 ![tshirt](tshirt.jpg)
 
@@ -50,7 +50,7 @@ August 2-17.
 
 Tokyo
 
-- Spent one night in Haneda airport
+- Spent one night at Haneda airport
 ![Haneda airport sunrise](haneda.jpg)
 - Mt. Fuji (5th station)
 - Onsens (Yamanakako onsen and an onsen in Shirahama)
@@ -91,11 +91,11 @@ Next time:
 
 ## NEET
 
-Since August I had a vacation.
+I have been on vacation since August.
 
 ## Phuket
 
-3-rd time.
+3rd time.
 
 ![Phuket 2016](phuket2016.jpg)
 
@@ -115,7 +115,7 @@ Published my first iOS application: [Kana memorize](https://itunes.apple.com/us/
 
 ![Kana memorize](kanamemo.png)
 
-## Was studying
+## What I was studying
 
 ES6, React, Node.js, Swift, iOS.
 Software development principles and patterns.

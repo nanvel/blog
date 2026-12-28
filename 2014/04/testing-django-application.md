@@ -19,15 +19,15 @@ place: Starobilsk, Ukraine
 
 ![Test Drived Development on image](tests_tdd.jpg)
 
-The most efficient way is to write tests and feature in parallel, part by part. For example: create url entry, add view and then write test that checks access rights, fix view, extend test to check what view returns, extend view, ...
+The most efficient way is to write tests and features in parallel, part by part. For example: create a url entry, add a view and then write a test that checks access rights, fix the view, extend the test to check what the view returns, extend the view, ...
 
-## Do I need 100% tests coverage?
+## Do I need 100% test coverage?
 
 > Extreme reliability comes at a cost: maximizing stability limits how quickly products can be delivered to users, and dramatically increases their cost, which in turn reduces the numbers of features a team can afford to offer.
 >
 > Mark Alvidrez, Site Reliability Engineering: How Google Runs Production Systems
 
-## Place for tests code
+## Place for test code
 
 Split tests into files by entity type:
 ```text
@@ -43,16 +43,16 @@ myapp
 -- test_views.py
 ```
 
-Prefix ```test_``` is useful when I try to find files with tests in sublime text using mutual search. And this splits tests from tests utils and factories files.
+The ```test_``` prefix is useful when I try to find files with tests in Sublime Text using fuzzy search. It also separates tests from test utils and factories files.
 
-```tests/__init__.py``` have to looks like:
+```tests/__init__.py``` has to look like:
 ```python
 from .test_models import *
 from .test_forms import *
 from .test_views import *
 ```
 
-From here I want to strongly recommend to use relative imports to refer to files from current app:
+Here I want to strongly recommend using relative imports to refer to files from the current app:
 ```diff
 + from ..models import MyModel
 - from myproject.myapp.models import MyModel
@@ -81,18 +81,18 @@ class MyAppTagsTestCase(TestCase):
         ...
 ```
 
-So, if I want to run test for certain app models, I enter in shell:
+So, if I want to run tests for certain app models, I enter in the shell:
 ```bash
 python manage.py test myapp.MyAppModelsTestCase
 ```
 
-I should not remember complex names or open tests file and see name of TestCase, I just remember the rule how to build names.
+I don't have to remember complex names or open the tests file to see the name of the TestCase; I just remember the rule for building names.
 
-## Inside TestCase
+## Inside a TestCase
 
-A single test have to assert behavior of a single view, model, form, middlewar, templatetag or function.
-If particular code migrates from one test case to another, then we have to use base ```TestCase``` class or ```factories/utils```.
-For example, create user and login using his credentials. We can place this code into helper function:
+A single test has to assert the behavior of a single view, model, form, middleware, templatetag or function.
+If particular code migrates from one test case to another, then we have to use a base ```TestCase``` class or ```factories/utils```.
+For example, create a user and log in using their credentials. We can place this code into a helper function:
 
 ```python
 from django.contrib.auth.models import User
@@ -107,7 +107,7 @@ class MyAppBaseTestCase(TestCase):
             password='kanata')
 ```
 
-Bad thing here is that we hard coded username and password. But, a trick is to use password == username, so password are always available:
+The bad thing here is that we hard-coded the username and password. But a trick is to use password == username, so the password is always available:
 ```python
 class MyViewTestCase(BaseTestCase):
 
@@ -120,12 +120,12 @@ class MyViewTestCase(BaseTestCase):
 
 ## Factories
 
-Factories allows to fill models with automatically generated data.
+Factories allow us to fill models with automatically generated data.
 
 factory_boy is a good choice for large projects.
-Another one - dajngo-any.
+Another one - django-any.
 
-Example of test without and with django-any:
+An example of a test without and with django-any:
 
 ```python
 # example models
@@ -176,7 +176,7 @@ class AnimeModelsTest(TestCase):
             unicode(Anime.objects.last()), 'anime (2012)')
 ```
 
-django-any fills fields with valid data automatically:
+django-any fills the fields with valid data automatically:
 ```text
 slag = ltqltDNuEhBOEiFMmPCsdFTIhQOCiocoOykr
 ganre.caption = hbgZlPrrXMCQjYhxJZqKAoZCSwbboh
@@ -216,15 +216,15 @@ Usage:
 user = UserFactory.create()
 ```
 
-I store factories code inside ```tests/factories.py``` file.
+I store the factories code inside the ```tests/factories.py``` file.
 
-One more way to fill models with necessary data is fixtures. But using fixtures is a bad practice. You'll need to edit/regenerate fixture after every schema migration, this is annoying.
+One more way to fill models with the necessary data is fixtures. But using fixtures is a bad practice. You'll need to edit/regenerate the fixtures after every schema migration; this is annoying.
 
-## Using Client
+## Using the Client
 
-Use it only if no other alternatives. Client executes a lot of code we don't want to test in this particular test. Tempate tags and filters, context processors, middlewares are examples of things to test where Client absolutely redundant.
+Use it only if there are no other alternatives. The Client executes a lot of code we don't want to test in this particular test. Template tags and filters, context processors, middlewares are examples of things to test where the Client is absolutely redundant.
 
-Don't do like this:
+Don't do it like this:
 ```python
 from django.test import TestCase
 from django.test.client import Client
@@ -236,9 +236,9 @@ class MyTestCase(TestCase):
         self.c = Client()
 ```
 
-```self.client``` already available in django TestCase!
+```self.client``` is already available in the Django TestCase!
 
-Sometimes Client can't be used and we have to find alternative ways to test our code, for example, my test for error pages:
+Sometimes the Client can't be used and we have to find alternative ways to test our code, for example, my test for error pages:
 ```python
 # urls.py
 
@@ -290,9 +290,9 @@ class TestErrorPages(TestCase):
 
 ## ImageField with null == False in tests
 
-A lot of times I seen when developers save an image inside project folder, opens it and passes to form. But better way is to generate image.
+Many times I have seen developers save an image inside the project folder, open it and pass it to a form. But a better way is to generate the image.
 
-This is a factory for images I use:
+This is a factory for images that I use:
 ```python
 import Image
 
@@ -318,14 +318,14 @@ class ImageFactory(object):
         return f
 ```
 
-Or even easier way:
+Or an even easier way:
 ```python
 imgfile = StringIO('GIF87a\x01\x00\x01\x00\x80\x01\x00\x00\x00\x00ccc,\x00'
     '\x00\x00\x00\x01\x00\x01\x00\x00\x02\x02D\x01\x00;')
 imgfile.name = 'img.gif'
 ```
 
-Don't forget to remove saved files from media folder:
+Don't forget to remove saved files from the media folder:
 ```python
 path = my_mode_instance.image.path
 os.remove(path)
@@ -333,12 +333,12 @@ os.remove(path)
 
 ## Patch/Mock
 
-If briefly:
+Briefly:
 
-- to Patch == replace some code with some another code
-- to Mock == replace some code with mock object
+- to Patch == replace some code with some other code
+- to Mock == replace some code with a mock object
 
-Mock is a black box that have every (roughly) methods and every properties we ask for. If method does not exists, mock just returns another mock instance instead this method/property. Another feature in mock is memory, it remember all interactions with it. Example:
+A mock is a black box that has (roughly) every method and every property we ask for. If a method does not exist, the mock just returns another mock instance instead of this method/property. Another feature of a mock is memory: it remembers all interactions with it. Example:
 
 ```python
 >>> from mock import Mock
@@ -357,13 +357,13 @@ Mock is a black box that have every (roughly) methods and every properties we as
 # type help(Mock) to see all available features
 ```
 
-In some tests there is not necessary to run particular parts of code (because their were already tested by another tests), we just need:
+In some tests it is not necessary to run particular parts of the code (because they were already tested by other tests), we just need:
 
-- method/property returns value we expected and not actually executes
-- to know that method was executed specified number of times
-- to know that method was executed with specified args
+- the method/property to return the value we expect without actually executing
+- to know that the method was executed a specified number of times
+- to know that the method was executed with the specified args
 
-```mock.patch``` allows to do patching with easy, there are two ways to use it, as decorator and as context manager:
+```mock.patch``` allows us to do patching with ease; there are two ways to use it: as a decorator and as a context manager:
 ```python
 import datetime
 
@@ -413,7 +413,7 @@ def test_ga_event(self, TrackerMock):
     TrackerMock.assert_called_once_with(mobile_analytics_code, site.domain)
 ```
 
-Not necessary to use ```mock.patch``` for patching, you can write your own context manager to patch your code:
+It is not necessary to use ```mock.patch``` for patching, you can write your own context manager to patch your code:
 ```python
 from contextlib import contextmanager
 
@@ -438,8 +438,8 @@ def my_patch(value=1):
 
 ## Testing models
 
-First I test ```__unicode__``` method (just to create initial test case for model), and then add test for every new method.
-Don't save data to database when testing model methods:
+First I test the ```__unicode__``` method (just to create an initial test case for the model), and then add a test for every new method.
+Don't save data to the database when testing model methods:
 
 ```python
 # Bad
@@ -454,7 +454,7 @@ self.assertEqual(mymodel.some_method_uses_only_field3(), ...)
 
 ## Testing forms
 
-Form is a place where mistakes frequently appears, and find them with test cost much less then if user find them on production.
+A form is a place where mistakes frequently appear, and finding them with tests costs much less than if users find them in production.
 Form test example:
 ```python
 from django.test import TestCase
@@ -509,7 +509,7 @@ class ProfileFormTest(TestCase):
 
 ## Testing context processors
 
-Use RequestContext:
+Use a RequestContext:
 ```python
 from django.template import RequestContext
 from django.test.client import RequestFactory
@@ -524,8 +524,8 @@ self.assertIn('MyVar', context)
 
 ## Testing middlewares
 
-Create request using RequestFactory and pass it to middleware.
-Or create mock and pass it to middleware instead request.
+Create a request using RequestFactory and pass it to the middleware.
+Or create a mock and pass it to the middleware instead of a request.
 
 ```python
 from django.test.client import RequestFactory
@@ -539,7 +539,7 @@ middleware = MyMiddleware()
 middleware.process_request(request)
 ```
 
-Also you can check that middleware was included to ```MIDDLEWARE_CLASSES``` settings variable.
+You can also check that the middleware was included in the ```MIDDLEWARE_CLASSES``` settings variable.
 
 ## Testing template tags
 
@@ -555,7 +555,7 @@ self.assertEqual(result, ...)
 
 ## Testing template filters
 
-Think about it like about function:
+Think about it like a function:
 ```python
 from .templatetags.myapp_tags import myfilter
 
@@ -566,7 +566,7 @@ self.assertEqual(result, ...)
 
 ## Testing management commands
 
-Use call_command to execute command.
+Use call_command to execute the command.
 Use StringIO to obtain stdout/stderr.
 
 ```python

@@ -5,10 +5,10 @@ modified: 2022-02-13T14:35
 place: Phuket, Thailand
 ---
 
-# Jobs runner
+# Job runner
 
-Ansible scripts to deploy/start/stop/remove jobs using command line.
-Includes library for logging/reporting status/messaging/db/persistent state.
+Ansible scripts to deploy/start/stop/remove jobs using the command line.
+Includes a library for logging/reporting status/messaging/db/persistent state.
 
 ![Rio index](rio_index.png)
 

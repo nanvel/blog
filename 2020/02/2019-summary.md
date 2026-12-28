@@ -11,7 +11,7 @@ place: Phuket, Thailand
 
 ## The place
 
-Another year on Phuket.
+Another year in Phuket.
 
 ## Run
 
@@ -31,4 +31,4 @@ Budapest, Hungary in August.
 
 Building a trading machine.
 
-More execrcise, yoga.
+More exercise, yoga.

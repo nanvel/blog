@@ -9,7 +9,7 @@ place: Starobilsk, Ukraine
 
 ![Analytics letter](ga_letter.png)
 
-Today I published ```django-ga-mail``` app on pypi. This app just sends analytics to my email box few times a week, so I don't need to open Google Analytics site to view analytics.
+Today I published the ```django-ga-mail``` app on PyPI. This app just sends analytics to my email box a few times a week, so I don't need to open the Google Analytics site to view analytics.
 
 GitHub: [https://github.com/nanvel/django-ga-mail](https://github.com/nanvel/django-ga-mail)
 
@@ -29,7 +29,7 @@ INSTALLED_APPS = (
 )
 ```
 
-Set next variables in settings:
+Set the following variables in settings:
 ```python
 GA_PROFILE_ID = 12345678
 GA_USERNAME = 'some.user@gmail.com'
@@ -43,7 +43,7 @@ ANALYTICS_BLOCKS = (
     'pageviews_7days_today')
 ```
 
-Check that ```MANAGERS``` variable contains necessary emails.
+Check that the ```MANAGERS``` variable contains the necessary emails.
 
 Available blocks:
 
@@ -55,13 +55,13 @@ Available blocks:
 - ```pageviews_7days_today```
 - ```countries_30days_today```
 
-Call ```python manage.py ga_mail``` to send analytics report.
+Call ```python manage.py ga_mail``` to send an analytics report.
 
-I added next line to ```/etc/crontab``` to send analytics one time a week:
+I added the following line to ```/etc/crontab``` to send analytics once a week:
 ```text
 22 5    * * 2   deploy  cd /home/deploy/envs/mysite/ && .env/bin/python manage.py ga_mail
 ```
 
 **UPD 2013-08-27**
 
-Updated letter templates. Added ```countries_30days_today``` block.
+Updated the letter templates. Added the ```countries_30days_today``` block.
